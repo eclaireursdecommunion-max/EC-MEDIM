@@ -1,0 +1,121 @@
+
+
+  <!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Éclaireurs de Communion - Demander de l'aide</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- EN-TÊTE -->
+  <header>
+    <div class="logo">🕊 Éclaireurs de Communion</div>
+    <button class="burger-btn" onclick="toggleMenu()">☰</button>
+    <nav id="main-nav">
+      <ul class="main-menu">
+        <li>
+          <a href="index.html">Accueil ▾</a>
+          <ul class="dropdown">
+            <li><a href="index.html#qui-sommes-nous">Qui sommes-nous ?</a></li>
+            <li><a href="actions.html">Nos Actions</a></li>
+            <li><a href="temoignages.html">Témoignages</a></li>
+          </ul>
+        </li>
+        <li><a href="benevoles.html">Bénévoles</a></li>
+        <li><a href="aide.html">Demander de l'aide</a></li>
+        <li><a href="partenaires.html">Partenaires</a></li>
+        <li>
+          <a href="actions.html">Nos Actions ▾</a>
+          <ul class="dropdown">
+            <li><a href="actions.html#jeunes-familles">Jeunes & Familles</a></li>
+            <li><a href="actions.html#seniors">Soutien aux Seniors</a></li>
+            <li><a href="actions.html#entraide">Entraide Globale</a></li>
+          </ul>
+        </li>
+        <li>
+          <a href="temoignages.html">Témoignages ▾</a>
+          <ul class="dropdown">
+            <li><a href="temoignages.html#beneficiaires">Paroles de bénéficiaires</a></li>
+            <li><a href="temoignages.html#benevoles">Récits de bénévoles</a></li>
+          </ul>
+        </li>
+        <li><a href="annonces.html">Annonces</a></li>
+        <li>
+          <a href="contact.html">Contact ▾</a>
+          <ul class="dropdown">
+            <li><a href="contact.html?sujet=aide">Demander de l'aide</a></li>
+            <li><a href="contact.html?sujet=benevole">Devenir bénévole</a></li>
+            <li><a href="contact.html?sujet=partenaire">Devenir partenaire</a></li>
+            <li><a href="contact.html?sujet=autre">Suggestion / Poser un problème</a></li>
+          </ul>
+        </li>
+      </ul>
+    </nav>
+    <div class="language-selector">
+      <span>Langue :</span>
+      <div id="google_translate_element"></div>
+    </div>
+  </header>
+
+  <!-- CONTENU PRINCIPAL -->
+  <main>
+    <h1>Demander de l'aide</h1>
+    <p>Vous traversez un moment difficile, vous vous sentez isolé ou vous avez besoin d'un coup de main pratique au quotidien ? Nos bénévoles sont à votre écoute en toute bienveillance et discrétion.</p>
+
+    <div style="margin: 25px 0;">
+      <a href="contact.html?sujet=aide" class="btn">🤝 Faire une demande d'aide</a>
+    </div>
+
+    <section class="card">
+      <h2>Un accompagnement gratuit et fraternel</h2>
+      <p>Toutes les interventions des <strong>Éclaireurs de Communion</strong> sont entièrement gratuites. Vous pouvez faire une demande pour vous-même ou pour un proche (un voisin, un parent âgé, une famille) avec son accord.</p>
+    </section>
+
+    <section class="card">
+      <h2>Comment pouvons-nous vous soutenir ?</h2>
+      <ul>
+        <li><strong>Rompre la solitude (Seniors) :</strong> visites amicales à domicile, lecture, discussions et sorties accompagnées.</li>
+        <li><strong>Aide aux tâches du quotidien :</strong> courses de proximité, petits travaux de bricolage ou soutien logistique ponctuel.</li>
+        <li><strong>Démarches administratives et numériques :</strong> aide pour remplir un dossier en ligne, utiliser un téléphone ou communiquer avec sa famille.</li>
+        <li><strong>Soutien aux jeunes et aux familles :</strong> conseils d'orientation, écoute et accompagnement dans les étapes importantes.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Les étapes de votre demande</h2>
+      <p>1. Cliquez sur le bouton ci-dessous pour décrire brièvement votre besoin.<br>
+      2. Notre équipe étudie votre demande en toute confidentialité.<br>
+      3. Un responsable vous rappelle rapidement pour organiser la mise en relation avec un bénévole près de chez vous.</p>
+      <a href="contact.html?sujet=aide" class="btn">Ouvrir le formulaire de demande</a>
+    </section>
+  </main>
+
+  <!-- PIED DE PAGE -->
+  <footer>
+    🕊 Éclaireurs de Communion — Initiative d'entraide bénévole et solidaire.<br>
+    © 2026 — Tous droits réservés.
+  </footer>
+
+  <!-- SCRIPTS : MENU MOBILE & GOOGLE TRANSLATE -->
+  <script>
+    function toggleMenu() {
+      document.getElementById('main-nav').classList.toggle('active');
+    }
+  </script>
+
+  <script type="text/javascript">
+    function googleTranslateElementInit() {
+      new google.translate.TranslateElement({
+        pageLanguage: 'fr',
+        layout: google.translate.TranslateElement.InlineLayout.SIMPLE,
+        autoDisplay: false
+      }, 'google_translate_element');
+    }
+  </script>
+  <script type="text/javascript" src="https://google.com"></script>
+
+</body>
+</html>
