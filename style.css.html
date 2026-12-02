@@ -1,0 +1,570 @@
+/* --- CHARTE GRAPHIQUE : BLEU NUIT, OR & LUMIÈRE --- */
+:root {
+    --bleu-nuit: #0f1e36;
+    --bleu-doux: #1d3557;
+    --or-lumiere: #d4af37;
+    --or-clair: #f4e8c1;
+    --fond-page: #f9fafb;
+    --blanc: #ffffff;
+    --texte-principal: #2b303a;
+    --texte-gris: #5a6577;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+body {
+    background-color: var(--fond-page);
+    color: var(--texte-principal);
+    line-height: 1.6;
+}
+
+/* --- MENU PRINCIPAL --- */
+header {
+    background-color: var(--bleu-nuit);
+    color: var(--blanc);
+    padding: 15px 5%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.15);
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;Créez un nouveau fichier nommé exactement style.css et collez-y l'intégralité de ce code :
+css
+/* --- CHARTE GRAPHIQUE : BLEU NUIT, OR & LUMIÈRE --- */
+:root {
+    --bleu-nuit: #0f1e36;
+    --bleu-doux: #1d3557;
+    --or-lumiere: #d4af37;
+    --or-clair: #f4e8c1;
+    --fond-page: #f9fafb;
+    --blanc: #ffffff;
+    --texte-principal: #2b303a;
+    --texte-gris: #5a6577;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+body {
+    background-color: var(--fond-page);
+    color: var(--texte-principal);
+    line-height: 1.6;
+}
+
+/* --- MENU PRINCIPAL --- */
+header {
+    background-color: var(--bleu-nuit);
+    color: var(--blanc);
+    padding: 15px 5%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.15);
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: var(--blanc);
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.logo span {
+    color: var(--or-lumiere);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: var(--blanc);
+    text-decoration: none;
+    font-size: 0.95rem;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+nav a:hover, nav a.active {
+    color: var(--or-lumiere);
+}
+
+/* Bouton Spécial Don dans le Menu */
+.btn-don-menu {
+    background-color: var(--or-lumiere);
+    color: var(--bleu-nuit) !important;
+    padding: 10px 18px;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: transform 0.2s, background-color 0.3s;
+}
+
+.btn-don-menu:hover {
+    background-color: #e5c158;
+    transform: translateY(-2px);
+}
+
+/* --- SECTION HERO (BANNIÈRE D'ACCUEIL) --- */
+.hero {
+    background: linear-gradient(135deg, var(--bleu-nuit) 0%, var(--bleu-doux) 100%);
+    color: var(--blanc);
+    text-align: center;
+    padding: 80px 20px;
+    border-bottom: 4px solid var(--or-lumiere);
+}
+
+.hero h1 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    max-width: 850px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.hero p {
+    font-size: 1.15rem;
+    max-width: 700px;
+    margin: 0 auto 30px auto;
+    color: #e2e8f0;
+}
+
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+/* --- BOUTONS GÉNÉRAUX --- */
+.btn-primary {
+    background-color: var(--or-lumiere);
+    color: var(--bleu-nuit);
+    padding: 14px 28px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: #e5c158;
+}
+
+.btn-secondary {
+    background-color: transparent;
+    color: var(--blanc);
+    border: 2px solid var(--or-lumiere);
+    padding: 12px 26px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+.btn-secondary:hover {
+    background-color: var(--or-lumiere);
+    color: var(--bleu-nuit);
+}
+
+/* --- CONTENEURS & SECTIONS --- */
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 60px 20px;
+}
+
+.section-title {
+    text-align: center;
+    color: var(--bleu-nuit);
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+.section-subtitle {
+    text-align: center;
+    color: var(--texte-gris);
+    max-width: 700px;
+    margin: 0 auto 45px auto;
+}
+
+/* --- MANIFESTE / POLITIQUE DU CENTIMÈTRE --- */
+.manifeste-box {
+    background-color: var(--blanc);
+    border-left: 5px solid var(--or-lumiere);
+    padding: 35px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    margin-bottom: 40px;
+}
+
+.manifeste-box h3 {
+    color: var(--bleu-nuit);
+    margin-bottom: 12px;
+    font-size: 1.4rem;
+}
+
+/* --- GRILLE DE CARTES (ACTIONS & ENTRAIDE) --- */
+.grid-3 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background-color: var(--blanc);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    border-top: 3px solid var(--bleu-nuit);
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-top-color: var(--or-lumiere);
+}
+
+.card-icon {
+    font-size: 2.2rem;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    color: var(--bleu-nuit);
+    margin-bottom: 12px;
+}
+
+.card-link {
+    display: inline-block;
+    margin-top: 15px;
+    color: var(--bleu-doux);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.card-link:hover {
+    color: var(--or-lumiere);
+}
+
+/* --- BANDEAU ENTRAIDE & SERVICE --- */
+.entraide-banner {
+    background-color: var(--bleu-nuit);
+    color: var(--blanc);
+    padding: 50px 30px;
+    border-radius: 12px;
+    text-align: center;
+    margin-top: 40px;
+}
+
+.entraide-banner h2 {
+    color: var(--or-lumiere);
+    margin-bottom: 15px;
+}
+
+/* --- PIED DE PAGE --- */
+footer {
+    background-color: #091322;
+    color: #cbd5e1;
+    text-align: center;
+    padding: 40px 20px;
+    margin-top: 60px;
+}
+
+.footer-links {
+    margin: 20px 0;
+}
+
+.footer-links a {
+    color: var(--or-lumiere);
+    text-decoration: none;
+    margin: 0 12px;
+    font-size: 0.9rem;
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
+}
+
+/* --- ADAPTATION MOBILE --- */
+@media (max-width: 768px) {
+    .hero h1 { font-size: 1.9rem; }
+    .nav-container { flex-direction: column; }
+    nav ul { justify-content: center; gap: 12px; }
+}
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: var(--blanc);
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.logo span {
+    color: var(--or-lumiere);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: var(--blanc);
+    text-decoration: none;
+    font-size: 0.95rem;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+nav a:hover, nav a.active {
+    color: var(--or-lumiere);
+}
+
+/* Bouton Spécial Don dans le Menu */
+.btn-don-menu {
+    background-color: var(--or-lumiere);
+    color: var(--bleu-nuit) !important;
+    padding: 10px 18px;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: transform 0.2s, background-color 0.3s;
+}
+
+.btn-don-menu:hover {
+    background-color: #e5c158;
+    transform: translateY(-2px);
+}
+
+/* --- SECTION HERO (BANNIÈRE D'ACCUEIL) --- */
+.hero {
+    background: linear-gradient(135deg, var(--bleu-nuit) 0%, var(--bleu-doux) 100%);
+    color: var(--blanc);
+    text-align: center;
+    padding: 80px 20px;
+    border-bottom: 4px solid var(--or-lumiere);
+}
+
+.hero h1 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    max-width: 850px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.hero p {
+    font-size: 1.15rem;
+    max-width: 700px;
+    margin: 0 auto 30px auto;
+    color: #e2e8f0;
+}
+
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+/* --- BOUTONS GÉNÉRAUX --- */
+.btn-primary {
+    background-color: var(--or-lumiere);
+    color: var(--bleu-nuit);
+    padding: 14px 28px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: #e5c158;
+}
+
+.btn-secondary {
+    background-color: transparent;
+    color: var(--blanc);
+    border: 2px solid var(--or-lumiere);
+    padding: 12px 26px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+.btn-secondary:hover {
+    background-color: var(--or-lumiere);
+    color: var(--bleu-nuit);
+}
+
+/* --- CONTENEURS & SECTIONS --- */
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 60px 20px;
+}
+
+.section-title {
+    text-align: center;
+    color: var(--bleu-nuit);
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+.section-subtitle {
+    text-align: center;
+    color: var(--texte-gris);
+    max-width: 700px;
+    margin: 0 auto 45px auto;
+}
+
+/* --- MANIFESTE / POLITIQUE DU CENTIMÈTRE --- */
+.manifeste-box {
+    background-color: var(--blanc);
+    border-left: 5px solid var(--or-lumiere);
+    padding: 35px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    margin-bottom: 40px;
+}
+
+.manifeste-box h3 {
+    color: var(--bleu-nuit);
+    margin-bottom: 12px;
+    font-size: 1.4rem;
+}
+
+/* --- GRILLE DE CARTES (ACTIONS & ENTRAIDE) --- */
+.grid-3 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background-color: var(--blanc);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    border-top: 3px solid var(--bleu-nuit);
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-top-color: var(--or-lumiere);
+}
+
+.card-icon {
+    font-size: 2.2rem;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    color: var(--bleu-nuit);
+    margin-bottom: 12px;
+}
+
+.card-link {
+    display: inline-block;
+    margin-top: 15px;
+    color: var(--bleu-doux);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.card-link:hover {
+    color: var(--or-lumiere);
+}
+
+/* --- BANDEAU ENTRAIDE & SERVICE --- */
+.entraide-banner {
+    background-color: var(--bleu-nuit);
+    color: var(--blanc);
+    padding: 50px 30px;
+    border-radius: 12px;
+    text-align: center;
+    margin-top: 40px;
+}
+
+.entraide-banner h2 {
+    color: var(--or-lumiere);
+    margin-bottom: 15px;
+}
+
+/* --- PIED DE PAGE --- */
+footer {
+    background-color: #091322;
+    color: #cbd5e1;
+    text-align: center;
+    padding: 40px 20px;
+    margin-top: 60px;
+}
+
+.footer-links {
+    margin: 20px 0;
+}
+
+.footer-links a {
+    color: var(--or-lumiere);
+    text-decoration: none;
+    margin: 0 12px;
+    font-size: 0.9rem;
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
+}
+
+/* --- ADAPTATION MOBILE --- */
+@media (max-width: 768px) {
+    .hero h1 { font-size: 1.9rem; }
+    .nav-container { flex-direction: column; }
+    nav ul { justify-content: center; gap: 12px; }
+}
