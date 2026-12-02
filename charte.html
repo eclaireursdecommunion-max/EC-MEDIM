@@ -1,0 +1,115 @@
+
+ <!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Éclaireurs de Communion - Charte de bonne conduite</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- EN-TÊTE MIS À JOUR -->
+  <header>
+    <div class="logo">🕊 Éclaireurs de Communion</div>
+    <button class="burger-btn" onclick="toggleMenu()">☰</button>
+    <nav id="main-nav">
+      <ul class="main-menu">
+        <li>
+          <a href="index.html">Accueil ▾</a>
+          <ul class="dropdown">
+            <li><a href="index.html#qui-sommes-nous">Qui sommes-nous ?</a></li>
+            <li><a href="actions.html">Nos Actions</a></li>
+            <li><a href="temoignages.html">Témoignages</a></li>
+            <li><a href="annonces.html">Annonces</a></li>
+          </ul>
+        </li>
+        <li><a href="benevoles.html">Bénévoles</a></li>
+        <li><a href="aide.html">Demander de l'aide</a></li>
+        <li><a href="partenaires.html">Partenaires</a></li>
+        <li>
+          <a href="actions.html">Nos Actions ▾</a>
+          <ul class="dropdown">
+            <li><a href="actions.html#jeunes-familles">Jeunes & Familles</a></li>
+            <li><a href="actions.html#seniors">Soutien aux Seniors</a></li>
+            <li><a href="actions.html#entraide">Entraide Globale</a></li>
+          </ul>
+        </li>
+        <li>
+          <a href="temoignages.html">Témoignages ▾</a>
+          <ul class="dropdown">
+            <li><a href="temoignages.html#beneficiaires">Paroles de bénéficiaires</a></li>
+            <li><a href="temoignages.html#benevoles">Récits de bénévoles</a></li>
+          </ul>
+        </li>
+        <li><a href="annonces.html">Annonces</a></li>
+        <li>
+          <a href="contact.html">Contact ▾</a>
+          <ul class="dropdown">
+            <li><a href="contact.html?sujet=aide">Demander de l'aide</a></li>
+            <li><a href="contact.html?sujet=benevole">Devenir bénévole</a></li>
+            <li><a href="contact.html?sujet=partenaire">Devenir partenaire</a></li>
+            <li><a href="contact.html?sujet=autre">Suggestion / Poser un problème</a></li>
+          </ul>
+        </li>
+      </ul>
+    </nav>
+    <div class="language-selector">
+      <span>Langue :</span>
+      <div id="google_translate_element"></div>
+    </div>
+  </header>
+
+  <!-- CONTENU PRINCIPAL -->
+  <main>
+    <h1>Charte de bonne conduite</h1>
+    <p>Chaque membre, bénévole ou partenaire des <strong>Éclaireurs de Communion</strong> s'engage à respecter ces principes fondamentaux lors de ses interventions.</p>
+
+    <section class="card">
+      <h2>1. Bienveillance, respect et dignité</h2>
+      <p>Chaque personne accompagnée est accueillie sans jugement, avec écoute et respect de son histoire, de ses convictions et de son intimité.</p>
+    </section>
+
+    <section class="card">
+      <h2>2. Gratuité et désintéressement</h2>
+      <p>Toutes les actions d'entraide sont strictement bénévoles et gratuites. Aucun bénévole ne peut accepter de rémunération ou de don personnel de la part des bénéficiaires.</p>
+    </section>
+
+    <section class="card">
+      <h2>3. Confidentialité absolue</h2>
+      <p>Les informations personnelles, situations familiales ou difficultés confiées aux bénévoles restent strictement confidentielles et ne sont jamais divulguées à des tiers.</p>
+    </section>
+
+    <section class="card">
+      <h2>4. Fiabilité et engagement</h2>
+      <p>Le bénévole s'engage à honorer les visites ou missions acceptées, et à prévenir rapidement l'équipe de coordination en cas d'imprévu.</p>
+    </section>
+  </main>
+
+  <!-- PIED DE PAGE AVEC LIENS ACTIFS -->
+  <footer>
+    🕊 Éclaireurs de Communion — Initiative d'entraide bénévole et solidaire.<br>
+    <a href="charte.html" style="color: #1a4d2e;">Charte de bonne conduite</a> | 
+    <a href="statuts.html" style="color: #1a4d2e;">Statuts de l'association</a><br>
+    © 2026 — Tous droits réservés.
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById('main-nav').classList.toggle('active');
+    }
+  </script>
+  <script type="text/javascript">
+    function googleTranslateElementInit() {
+      new google.translate.TranslateElement({
+        pageLanguage: 'fr',
+        layout: google.translate.TranslateElement.InlineLayout.SIMPLE,
+        autoDisplay: false
+      }, 'google_translate_element');
+    }
+  </script>
+  <script type="text/javascript" src="https://google.com"></script>
+
+</body>
+</html>
+
