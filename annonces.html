@@ -1,0 +1,114 @@
+
+
+  <!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Éclaireurs de Communion - Annonces</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- EN-TÊTE -->
+  <header>
+    <div class="logo">🕊 Éclaireurs de Communion</div>
+    <button class="burger-btn" onclick="toggleMenu()">☰</button>
+    <nav id="main-nav">
+      <ul class="main-menu">
+        <li>
+          <a href="index.html">Accueil ▾</a>
+          <ul class="dropdown">
+            <li><a href="index.html#qui-sommes-nous">Qui sommes-nous ?</a></li>
+            <li><a href="actions.html">Nos Actions</a></li>
+            <li><a href="temoignages.html">Témoignages</a></li>
+          </ul>
+        </li>
+        <li><a href="benevoles.html">Bénévoles</a></li>
+        <li><a href="aide.html">Demander de l'aide</a></li>
+        <li><a href="partenaires.html">Partenaires</a></li>
+        <li>
+          <a href="actions.html">Nos Actions ▾</a>
+          <ul class="dropdown">
+            <li><a href="actions.html#jeunes-familles">Jeunes & Familles</a></li>
+            <li><a href="actions.html#seniors">Soutien aux Seniors</a></li>
+            <li><a href="actions.html#entraide">Entraide Globale</a></li>
+          </ul>
+        </li>
+        <li>
+          <a href="temoignages.html">Témoignages ▾</a>
+          <ul class="dropdown">
+            <li><a href="temoignages.html#beneficiaires">Paroles de bénéficiaires</a></li>
+            <li><a href="temoignages.html#benevoles">Récits de bénévoles</a></li>
+          </ul>
+        </li>
+        <li><a href="annonces.html">Annonces</a></li>
+        <li>
+          <a href="contact.html">Contact ▾</a>
+          <ul class="dropdown">
+            <li><a href="contact.html?sujet=aide">Demander de l'aide</a></li>
+            <li><a href="contact.html?sujet=benevole">Devenir bénévole</a></li>
+            <li><a href="contact.html?sujet=partenaire">Devenir partenaire</a></li>
+            <li><a href="contact.html?sujet=autre">Suggestion / Poser un problème</a></li>
+          </ul>
+        </li>
+      </ul>
+    </nav>
+    <div class="language-selector">
+      <span>Langue :</span>
+      <div id="google_translate_element"></div>
+    </div>
+  </header>
+
+  <!-- CONTENU PRINCIPAL -->
+  <main>
+    <h1>Annonces & Actualités</h1>
+    <p>Retrouvez ici les prochains ateliers, nos appels à bénévoles urgents et les informations importantes de la communauté.</p>
+
+    <section class="card">
+      <h2>📢 Appel à bénévoles : Atelier numérique pour nos aînés</h2>
+      <p><strong>Date :</strong> Samedi prochain de 10h00 à 12h00</p>
+      <p>Nous recherchons 3 bénévoles à l'aise avec les smartphones et ordinateurs pour aider nos seniors à utiliser la messagerie vidéo et effectuer leurs démarches administratives en ligne.</p>
+      <a href="contact.html?sujet=benevole" class="btn">Je me porte volontaire</a>
+    </section>
+
+    <section class="card">
+      <h2>🎓 Cercle d'orientation scolaire et professionnelle</h2>
+      <p><strong>Public :</strong> Collégiens, lycéens et étudiants</p>
+      <p>Inscription ouverte pour notre prochaine session d'échange et de conseil avec des professionnels bénévoles afin d'aider les jeunes à préparer leur avenir.</p>
+      <a href="contact.html?sujet=aide" class="btn">Inscrire un jeune</a>
+    </section>
+
+    <section class="card">
+      <h2>📦 Collecte solidaire de matériel informatique</h2>
+      <p>Vous disposez d'un ordinateur portable ou d'une tablette fonctionnelle dont vous ne vous servez plus ? Nous les reconditionnons pour les familles et étudiants dans le besoin.</p>
+      <a href="contact.html?sujet=partenaire" class="btn">Proposer un don matériel</a>
+    </section>
+  </main>
+
+  <!-- PIED DE PAGE -->
+  <footer>
+    🕊 Éclaireurs de Communion — Initiative d'entraide bénévole et solidaire.<br>
+    © 2026 — Tous droits réservés.
+  </footer>
+
+  <!-- SCRIPTS : MENU MOBILE & GOOGLE TRANSLATE -->
+  <script>
+    function toggleMenu() {
+      document.getElementById('main-nav').classList.toggle('active');
+    }
+  </script>
+
+  <script type="text/javascript">
+    function googleTranslateElementInit() {
+      new google.translate.TranslateElement({
+        pageLanguage: 'fr',
+        layout: google.translate.TranslateElement.InlineLayout.SIMPLE,
+        autoDisplay: false
+      }, 'google_translate_element');
+    }
+  </script>
+  <script type="text/javascript" src="https://google.com"></script>
+
+</body>
+</html>
