@@ -3,113 +3,120 @@
   <!DOCTYPE html>
 <html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Rejoignez les Éclaireurs de Communion — Bénévoles</title>
-    <style>
-        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; margin: 0; padding: 0; color: #333; background-color: #f9f9f9; }
-        header { background-color: #1a1a1a; box-shadow: 0 2px 5px rgba(0,0,0,0.1); padding: 15px 20px; }
-        nav { display: flex; flex-direction: column; gap: 10px; max-width: 1100px; margin: 0 auto; align-items: center; }
-        @media(min-width: 992px) { nav { flex-direction: row; justify-content: space-between; } }
-        .logo { font-weight: bold; font-size: 1.3rem; color: #ffffff; text-decoration: none; }
-        .nav-links { list-style: none; display: flex; flex-wrap: wrap; gap: 12px; margin: 0; padding: 0; justify-content: center; }
-        .nav-links a { text-decoration: none; color: #ccc; font-size: 0.9rem; transition: color 0.2s; }
-        .nav-links a:hover { color: #ffffff; }
-        .nav-links .active { color: #ffffff; font-weight: bold; border-bottom: 2px solid #ffffff; }
-        
-        .container { max-width: 800px; margin: 40px auto; padding: 30px; background: #fffdf5; border-radius: 8px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); border-left: 5px solid #1a1a1a; }
-        h1 { color: #1a1a1a; font-size: 2rem; margin-top: 0; }
-        h4 { color: #1a1a1a; border-bottom: 2px solid #eedebe; padding-bottom: 8px; }
-        
-        /* Style du Bandeau Premium et du Rebond */
-        .premium-banner { background: linear-gradient(135deg, #1a1a1a, #333333); color: white; padding: 25px; border-radius: 8px; margin-top: 30px; text-align: center; position: relative; overflow: hidden; }
-        .premium-banner::before { content: ''; position: absolute; top: 0; left: -100%; width: 50%; height: 100%; background: linear-gradient(90deg, transparent, rgba(255,255,255,0.15), transparent); animation: shine 4s infinite; }
-        @keyframes shine { 0% { left: -100%; } 100% { left: 200%; } }
-        
-        .btn-tally { display: inline-block; background-color: #ffffff; color: #1a1a1a; text-decoration: none; padding: 14px 28px; font-weight: bold; border-radius: 4px; margin: 15px 0; box-shadow: 0 4px 10px rgba(0,0,0,0.2); transition: transform 0.2s; }
-        .btn-tally:hover { transform: scale(1.03); }
-        
-        .rebond-box { background-color: rgba(255,255,255,0.08); padding: 15px; border-radius: 6px; margin-top: 20px; border-top: 1px solid rgba(255,255,255,0.2); }
-        .rebond-links { display: flex; gap: 15px; justify-content: center; margin-top: 10px; flex-wrap: wrap; }
-        .rebond-links a { color: #fff; background-color: rgba(255,255,255,0.15); padding: 6px 12px; text-decoration: none; border-radius: 4px; font-size: 0.85rem; }
-        .rebond-links a:hover { background-color: rgba(255,255,255,0.3); }
-        
-        footer { background-color: #1a1a1a; color: #ffffff; padding: 20px; text-align: center; font-size: 0.9rem; margin-top: 60px; }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Éclaireurs de Communion - Bénévoles</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <header>
-        <nav class="navbar">
-        <div class="nav-logo">
-	    <a href="index.html" class="logo">Éclaireurs de Communion</a>
-             </div>
-       	     <div class="nav-container-right">
-		 <ul class="nav-links">
-                <li><a href="index.html">Accueil</a></li>
-                <li><a href="benevoles.html">Bénévoles</a></li>
-                <li><a href="demande_d_aide.html">Demander de l'aide</a></li>
-                <li><a href="partenaires.html">Partenaires</a></li>
-                <li><a href="actions.html">Nos Actions</a></li>
-                <li><a href="actualites.html">Actualités</a></li>              
-                <li><a href="contact.html">Contact</a></li>
-            </ul>
-       
-	 <!-- Menu de traduction écrit en clair dans le code -->
-            <div class="custom-translator" style="margin-left: 15px; border-left: 1px solid #ccc; padding-left: 15px;">
-                <span style="font-size: 0.9rem; color: #555; font-weight: bold; margin-right: 5px;">Langue :</span>
-                <div id="google_translate_element" style="display: inline-block; vertical-align: middle;"></div>
-            </div>
-        </div>
-	</nav>
-    </header>
+  <!-- EN-TÊTE -->
+  <header>
+    <div class="logo">🕊 Éclaireurs de Communion</div>
+    <button class="burger-btn" onclick="toggleMenu()">☰</button>
+    <nav id="main-nav">
+      <ul class="main-menu">
+        <li>
+          <a href="index.html">Accueil ▾</a>
+          <ul class="dropdown">
+            <li><a href="index.html#qui-sommes-nous">Qui sommes-nous ?</a></li>
+            <li><a href="actions.html">Nos Actions</a></li>
+            <li><a href="temoignages.html">Témoignages</a></li>
+          </ul>
+        </li>
+        <li><a href="benevoles.html">Bénévoles</a></li>
+        <li><a href="aide.html">Demander de l'aide</a></li>
+        <li><a href="partenaires.html">Partenaires</a></li>
+        <li>
+          <a href="actions.html">Nos Actions ▾</a>
+          <ul class="dropdown">
+            <li><a href="actions.html#jeunes-familles">Jeunes & Familles</a></li>
+            <li><a href="actions.html#seniors">Soutien aux Seniors</a></li>
+            <li><a href="actions.html#entraide">Entraide Globale</a></li>
+          </ul>
+        </li>
+        <li>
+          <a href="temoignages.html">Témoignages ▾</a>
+          <ul class="dropdown">
+            <li><a href="temoignages.html#beneficiaires">Paroles de bénéficiaires</a></li>
+            <li><a href="temoignages.html#benevoles">Récits de bénévoles</a></li>
+          </ul>
+        </li>
+        <li><a href="annonces.html">Annonces</a></li>
+        <li>
+          <a href="contact.html">Contact ▾</a>
+          <ul class="dropdown">
+            <li><a href="contact.html?sujet=aide">Demander de l'aide</a></li>
+            <li><a href="contact.html?sujet=benevole">Devenir bénévole</a></li>
+            <li><a href="contact.html?sujet=partenaire">Devenir partenaire</a></li>
+            <li><a href="contact.html?sujet=autre">Suggestion / Poser un problème</a></li>
+          </ul>
+        </li>
+      </ul>
+    </nav>
+    <div class="language-selector">
+      <span>Langue :</span>
+      <div id="google_translate_element"></div>
+    </div>
+  </header>
 
-    <div class="container">
-        <h1>Rejoignez les Éclaireurs de Communion</h1>
-        <p>Être Éclaireur de Communion, c'est choisir de rompre l'isolement et de tendre la main de manière concrète à ceux qui traversent une période difficile. Votre présence peut tout changer.</p>
+  <!-- CONTENU PRINCIPAL -->
+  <main>
+    <h1>Devenir Bénévole</h1>
+    <p>Offrir un peu de son temps, une écoute attentive ou un savoir-faire peut transformer le quotidien d'une personne isolée. Rejoignez notre réseau fraternel et solidaire.</p>
 
-        <h4>Comment pouvez-vous agir ?</h4>
-        <ul>
-            <li><strong>Écoute et Présence :</strong> Visiter les personnes isolées ou âgées.</li>
-            <li><strong>Soutien Pratique :</strong> Partage de compétences et entraide fraternelle.</li>
-            <li><strong>Logistique :</strong> Participer à l'organisation de nos actions et événements.</li>
-	</ul>
-
-        <!-- BANDEAU PREMIUM ANIME AVEC REBOND -->
-        <div class="premium-banner">
-            <h3>Prêt à faire rayonner la communion ?</h3>
-            <p>Cliquez ci-dessous pour ouvrir votre fiche d'engagement bénévole sécurisée.</p>
-            
-            <a href="https://tally.so/r/eqXXEl" target="_blank" class="btn-tally">Ouvrir le formulaire Bénévole ↗</a>
-            
-            <div class="rebond-box">
-                <p style="margin: 0 0 10px 0; font-size: 0.95rem; font-style: italic;">"Merci pour votre engagement. Ensemble, nous renforçons la solidarité au sein de notre communauté."</p>
-                <p style="font-size: 0.85rem; color: #ccc; margin: 0;">Pendant que vous complétez le formulaire, découvrez également :</p>
-                <div class="rebond-links">
-                    <a href="charte.html">Notre Charte d'Éthique</a>
-                    <a href="actions.html">Nos Actions de Terrain</a>
-                </div>
-            </div>
-        </div>
+    <div style="margin: 25px 0;">
+      <a href="contact.html?sujet=benevole" class="btn">🌟 Remplir le formulaire bénévole</a>
     </div>
 
-    <!-- 3. Pied de page -->
-    <footer>
-        <p>🕊 Éclaireurs de Communion — Initiative d'entraide bénévole et solidaire.</p>
-        <p style="margin-top: 10px; font-size: 0.85rem; color: #bdc3c7;">© 2026 — Tous droits réservés.</p>
-    </footer>
+    <section class="card">
+      <h2>Pourquoi rejoindre les Éclaireurs de Communion ?</h2>
+      <p>Notre engagement repose sur la bienveillance, le respect et la gratuité totale de nos actions. Que vous disposiez d'une heure par semaine ou d'une demi-journée par mois, votre présence compte.</p>
+    </section>
 
-    <!-- 4. Moteur Google Traduction (Français, Anglais, Hébreu, Russe) -->
-    <script type="text/javascript">
+    <section class="card">
+      <h2>Les missions possibles sur le terrain</h2>
+      <ul>
+        <li><strong>Visites et écoute auprès des seniors :</strong> partage de lecture, promenades, compagnie et aide aux petites courses.</li>
+        <li><strong>Accompagnement des jeunes et des familles :</strong> soutien scolaire, orientation et animation de cercles de partage.</li>
+        <li><strong>Aide numérique et administrative :</strong> accompagner ceux qui rencontrent des difficultés avec internet ou les démarches en ligne.</li>
+        <li><strong>Coups de main ponctuels :</strong> petits travaux de bricolage ou soutien logistique lors de nos actions locales.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Comment ça se passe ?</h2>
+      <p>1. Vous remplissez le formulaire de candidature en indiquant vos disponibilités.<br>
+      2. Un responsable de l'association vous contacte pour un échange convivial.<br>
+      3. Vous signez notre charte de bonne conduite et démarrez votre première mission accompagné d'un bénévole référent.</p>
+      <a href="contact.html?sujet=benevole" class="btn">Je me lance maintenant</a>
+    </section>
+  </main>
+
+  <!-- PIED DE PAGE -->
+  <footer>
+    🕊 Éclaireurs de Communion — Initiative d'entraide bénévole et solidaire.<br>
+    © 2026 — Tous droits réservés.
+  </footer>
+
+  <!-- SCRIPTS : MENU MOBILE & GOOGLE TRANSLATE -->
+  <script>
+    function toggleMenu() {
+      document.getElementById('main-nav').classList.toggle('active');
+    }
+  </script>
+
+  <script type="text/javascript">
     function googleTranslateElementInit() {
       new google.translate.TranslateElement({
-        pageLanguage: 'fr', 
-        includedLanguages: 'en,he,ru,fr', 
-        layout: google.translate.TranslateElement.InlineLayout.SIMPLE
+        pageLanguage: 'fr',
+        layout: google.translate.TranslateElement.InlineLayout.SIMPLE,
+        autoDisplay: false
       }, 'google_translate_element');
     }
-    </script>
-    <script type="text/javascript" src="//://google.com"></script>
+  </script>
+  <script type="text/javascript" src="https://google.com"></script>
 
 </body>
 </html>
+
