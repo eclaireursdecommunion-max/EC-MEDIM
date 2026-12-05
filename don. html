@@ -1,139 +1,81 @@
-  <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Éclaireurs de Communion - Faire un don</title>
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Faire un Don — Éclaireurs de Communion</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <!-- EN-TÊTE UNIFORMISÉ -->
-  <header>
-  <div class="logo">🕊 Éclaireurs de Communion</div>
-  <button class="burger-btn" onclick="toggleMenu()">☰</button>
-  <nav id="main-nav">
-    <ul class="main-menu">
-      <li>
-        <a href="index.html">Accueil ▾</a>
-        <ul class="dropdown">
-          <li><a href="index.html#qui-sommes-nous">Qui sommes-nous ?</a></li>
-          <li><a href="actions.html">Nos Actions</a></li>
-          <li><a href="temoignages.html">Témoignages</a></li>
-          <li><a href="annonces.html">Annonces</a></li>
-        </ul>
-      </li>
-      <li><a href="benevoles.html">Bénévoles</a></li>
-      <li><a href="aide.html">Demander de l'aide</a></li>
-      <li>
-        <a href="partenaires.html">Soutenir ▾</a>
-        <ul class="dropdown">
-          <li><a href="partenaires.html">Devenir partenaire</a></li>
-          <li><a href="don.html">Faire un don</a></li>
-          <li><a href="boutique-solidaire.html">Boutique solidaire</a></li>
-        </ul>
-      </li>
-      <li>
-        <a href="actions.html">Nos Actions ▾</a>
-        <ul class="dropdown">
-          <li><a href="actions.html#jeunes-familles">Jeunes & Familles</a></li>
-          <li><a href="actions.html#seniors">Soutien aux Seniors</a></li>
-          <li><a href="actions.html#entraide">Entraide Globale</a></li>
-        </ul>
-      </li>
-      <li>
-        <a href="temoignages.html">Témoignages ▾</a>
-        <ul class="dropdown">
-          <li><a href="temoignages.html#beneficiaires">Paroles de bénéficiaires</a></li>
-          <li><a href="temoignages.html#benevoles">Récits de bénévoles</a></li>
-        </ul>
-      </li>
-      <li><a href="annonces.html">Annonces</a></li>
-      <li>
-        <a href="contact.html">Contact ▾</a>
-        <ul class="dropdown">
-          <li><a href="contact.html?sujet=aide">Demander de l'aide</a></li>
-          <li><a href="contact.html?sujet=benevole">Devenir bénévole</a></li>
-          <li><a href="contact.html?sujet=partenaire">Devenir partenaire</a></li>
-          <li><a href="contact.html?sujet=autre">Suggestion / Poser un problème</a></li>
-        </ul>
-      </li>
-    </ul>
-  </nav>
-  <div class="language-selector">
-    <span>Langue :</span>
-    <div id="google_translate_element"></div>
-  </div>
-</header>
+    <!-- MENU PRINCIPAL -->
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo">🕊 <span>Éclaireurs</span> de Communion</a>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="medim.html">Qui sommes-nous ? (MEDIM)</a></li>
+                    <li><a href="devenir-eclaireur.html">Devenir Éclaireur</a></li>
+                    <li><a href="boutique.html">Boutique</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="don.html" class="btn-don-menu">🤍 FAIRE UN DON</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
 
-  <!-- CONTENU PRINCIPAL -->
-  <main>
-    <h1>Faire un don solidaire</h1>
-    <p>Votre générosité permet de financer directement nos actions d'urgence, l'achat de fournitures scolaires pour les jeunes et le soutien matériel auprès des familles et seniors isolés.</p>
-
-    <!-- OPTION 1 : MOBILE MONEY DIRECT (LOCAL & INTERNATIONAL) -->
-    <section class="card">
-      <h2>📱 1. Don direct par Mobile Money (Bénin & International)</h2>
-      <p>Vous pouvez envoyer votre contribution directement sur nos numéros officiels (par transfert local Mobile Money ou depuis l'étranger via <strong>TapTap Send, Sendwave, WorldRemit ou Western Union Mobile</strong>) :</p>
-      <ul>
-        <li><strong>MTN Mobile Money :</strong> +229 01 XX XX XX XX <em>(Nom : Éclaireurs de Communion)</em></li>
-        <li><strong>Moov Money :</strong> +229 01 XX XX XX XX <em>(Nom : Éclaireurs de Communion)</em></li>
-        <li><strong>Celtiis Cash :</strong> +229 01 XX XX XX XX <em>(Nom : Éclaireurs de Communion)</em></li>
-      </ul>
-      <p style="font-size: 0.95rem; color: #555555;">
-        💡 <em>Après votre envoi, vous pouvez nous laisser un court message via le <a href="contact.html?sujet=partenaire" style="color: #1a4d2e; font-weight: bold;">formulaire de contact</a> afin de recevoir votre reçu de remerciement.</em>
-      </p>
+    <!-- EN-TÊTE DE PAGE -->
+    <section class="hero" style="padding: 60px 20px;">
+        <h1>🤍 Soutenir l'Œuvre par un Don</h1>
+        <p>Votre générosité permet à l'association MEDIM d'agir chaque jour auprès des familles en détresse et des personnes âgées isolées.</p>
     </section>
 
-    <!-- OPTION 2 : PAIEMENT EN LIGNE (FEDAPAY / KKIAPAY) & DONS MATÉRIELS -->
-    <section class="card">
-      <h2>💳 2. Paiement par Carte Internationale (Visa / Mastercard) ou Don Matériel</h2>
-      <p>Pour contribuer par carte bancaire internationale ou proposer un don matériel (ordinateurs, livres, denrées, vêtements), utilisez les options ci-dessous :</p>
-      <div style="display: flex; gap: 15px; flex-wrap: wrap; margin-top: 15px;">
-        <!-- Remplacez l'URL ci-dessous par votre lien FedaPay ou Kkiapay dès que votre compte sera validé -->
-        <a href="https://fedapay.com" target="_blank" class="btn">💛 Donner par Carte / Mobile Money en ligne</a>
-        <a href="contact.html?sujet=partenaire" class="btn btn-outline">📦 Proposer un don matériel</a>
-      </div>
+    <!-- OPTIONS DE DON -->
+    <section class="container">
+        <div class="manifeste-box">
+            <h3>✨ L'Impact de Votre Générosité</h3>
+            <p>Selon notre <strong>politique du centimètre</strong>, il n'y a pas de petit don. Chaque contribution, même modeste, se transforme immédiatement en aide alimentaire, en soutien scolaire ou en visite fraternelle.</p>
+        </div>
+
+        <div class="grid-3">
+            <!-- OPTION 1 : MOBILE MONEY -->
+            <div class="card">
+                <div class="card-icon">📱</div>
+                <h3>Don par Mobile Money</h3>
+                <p>Pour un soutien rapide et direct depuis l'Afrique de l'Ouest (MTN MoMo, Moov Money, Celtiis).</p>
+                <p style="margin-top: 12px; font-weight: bold; color: var(--bleu-nuit);">Numéro officiel MEDIM :<br>[À compléter avec votre numéro]</p>
+            </div>
+
+            <!-- OPTION 2 : CARTE BANCAIRE / EN LIGNE -->
+            <div class="card">
+                <div class="card-icon">🌍</div>
+                <h3>Don International en Ligne</h3>
+                <p>Depuis l'Europe, l'Amérique ou le reste du monde par carte bancaire sécurisée.</p>
+                <a href="contact.html" class="btn-primary" style="margin-top: 15px; width: 100%; text-align: center;">Demander le lien sécurisé</a>
+            </div>
+
+            <!-- OPTION 3 : DON MATÉRIEL -->
+            <div class="card">
+                <div class="card-icon">📦</div>
+                <h3>Don en Nature & Matériel</h3>
+                <p>Vous souhaitez offrir des vivres, des vêtements, des fournitures scolaires ou du matériel médical ?</p>
+                <a href="contact.html" class="btn-primary" style="margin-top: 15px; width: 100%; text-align: center;">Organiser un dépôt</a>
+            </div>
+        </div>
     </section>
 
-    <!-- IMPACT DES DONS -->
-    <section class="card">
-      <h2>❤️ À quoi sert votre soutien ?</h2>
-      <ul>
-        <li><strong>Aide alimentaire et d'urgence :</strong> paniers solidaires et soutien immédiat aux foyers en difficulté.</li>
-        <li><strong>Éducation & Jeunesse :</strong> fournitures scolaires, livres et matériel informatique pour les ateliers numériques.</li>
-        <li><strong>Soutien aux Seniors :</strong> visites régulières, petits travaux d'entretien et aide aux courses.</li>
-      </ul>
-      <p>Conformément à nos <a href="statuts.html" style="color: #1a4d2e;">statuts</a>, 100 % des fonds reçus sont exclusivement affectés aux actions solidaires sur le terrain.</p>
-    </section>
-  </main>
-
-  <!-- PIED DE PAGE UNIFORMISÉ -->
-  <footer>
-    🕊 Éclaireurs de Communion — Initiative d'entraide bénévole et solidaire.<br>
-    <a href="don.html" style="color: #1a4d2e;">Faire un don</a> | 
-    <a href="boutique-solidaire.html" style="color: #1a4d2e;">Boutique solidaire</a> | 
-    <a href="charte.html" style="color: #1a4d2e;">Charte de bonne conduite</a> | 
-    <a href="statuts.html" style="color: #1a4d2e;">Statuts de l'association</a><br>
-    © 2026 — Tous droits réservés.
-  </footer>
-
-  <!-- SCRIPTS : MENU MOBILE & GOOGLE TRANSLATE -->
-  <script>
-    function toggleMenu() {
-      document.getElementById('main-nav').classList.toggle('active');
-    }
-  </script>
-  <script type="text/javascript">
-    function googleTranslateElementInit() {
-      new google.translate.TranslateElement({
-        pageLanguage: 'fr',
-        layout: google.translate.TranslateElement.InlineLayout.SIMPLE,
-        autoDisplay: false
-      }, 'google_translate_element');
-    }
-  </script>
-  <script type="text/javascript" src="https://google.com"></script>
+    <!-- PIED DE PAGE -->
+    <footer>
+        <p><strong>🕊 Éclaireurs de Communion</strong> — Une œuvre portée par l'association <strong>MEDIM</strong> (Mission d'Entraide La Divine Miséricorde).</p>
+        <div class="footer-links">
+            <a href="medim.html">Identité & Mentions légales</a>
+            <a href="devenir-eclaireur.html">Charte Universelle</a>
+            <a href="contact.html">Contact & Prière</a>
+            <a href="don.html">Soutenir l'Œuvre</a>
+        </div>
+        <p style="font-size: 0.85rem; margin-top: 15px; opacity: 0.7;">© 2026 Éclaireurs de Communion — Tous droits réservés.</p>
+    </footer>
 
 </body>
 </html>
