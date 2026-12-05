@@ -1,259 +1,86 @@
-
-
-  <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Éclaireurs de Communion - Contact & Formulaires</title>
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact & Entraide — Éclaireurs de Communion</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <!-- EN-TÊTE -->
-  <header>
-  <div class="logo">🕊 Éclaireurs de Communion</div>
-  <button class="burger-btn" onclick="toggleMenu()">☰</button>
-  <nav id="main-nav">
-    <ul class="main-menu">
-      <li>
-        <a href="index.html">Accueil ▾</a>
-        <ul class="dropdown">
-          <li><a href="index.html#qui-sommes-nous">Qui sommes-nous ?</a></li>
-          <li><a href="actions.html">Nos Actions</a></li>
-          <li><a href="temoignages.html">Témoignages</a></li>
-          <li><a href="annonces.html">Annonces</a></li>
-        </ul>
-      </li>
-      <li><a href="benevoles.html">Bénévoles</a></li>
-      <li><a href="aide.html">Demander de l'aide</a></li>
-      <li>
-        <a href="partenaires.html">Soutenir ▾</a>
-        <ul class="dropdown">
-          <li><a href="partenaires.html">Devenir partenaire</a></li>
-          <li><a href="don.html">Faire un don</a></li>
-          <li><a href="boutique-solidaire.html">Boutique solidaire</a></li>
-        </ul>
-      </li>
-      <li>
-        <a href="actions.html">Nos Actions ▾</a>
-        <ul class="dropdown">
-          <li><a href="actions.html#jeunes-familles">Jeunes & Familles</a></li>
-          <li><a href="actions.html#seniors">Soutien aux Seniors</a></li>
-          <li><a href="actions.html#entraide">Entraide Globale</a></li>
-        </ul>
-      </li>
-      <li>
-        <a href="temoignages.html">Témoignages ▾</a>
-        <ul class="dropdown">
-          <li><a href="temoignages.html#beneficiaires">Paroles de bénéficiaires</a></li>
-          <li><a href="temoignages.html#benevoles">Récits de bénévoles</a></li>
-        </ul>
-      </li>
-      <li><a href="annonces.html">Annonces</a></li>
-      <li>
-        <a href="contact.html">Contact ▾</a>
-        <ul class="dropdown">
-          <li><a href="contact.html?sujet=aide">Demander de l'aide</a></li>
-          <li><a href="contact.html?sujet=benevole">Devenir bénévole</a></li>
-          <li><a href="contact.html?sujet=partenaire">Devenir partenaire</a></li>
-          <li><a href="contact.html?sujet=autre">Suggestion / Poser un problème</a></li>
-        </ul>
-      </li>
-    </ul>
-  </nav>
-  <div class="language-selector">
-    <span>Langue :</span>
-    <div id="google_translate_element"></div>
-  </div>
-</header>
+    <!-- MENU PRINCIPAL -->
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo">🕊 <span>Éclaireurs</span> de Communion</a>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="medim.html">Qui sommes-nous ? (MEDIM)</a></li>
+                    <li><a href="devenir-eclaireur.html">Devenir Éclaireur</a></li>
+                    <li><a href="boutique.html">Boutique</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                    <li><a href="don.html" class="btn-don-menu">🤍 FAIRE UN DON</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
 
-  <main>
-    <h1>Nous contacter</h1>
-    <p>Sélectionnez le formulaire correspondant à votre démarche ci-dessous :</p>
-
-    <!-- ONGLETS DE SÉLECTION RAPIDE -->
-    <div class="form-tabs">
-      <button class="btn btn-outline" onclick="ouvrirFormulaire('aide')">🤝 Demander de l'aide</button>
-      <button class="btn btn-outline" onclick="ouvrirFormulaire('benevole')">🌟 Devenir bénévole</button>
-      <button class="btn btn-outline" onclick="ouvrirFormulaire('partenaire')">🏢 Devenir partenaire</button>
-      <button class="btn btn-outline" onclick="ouvrirFormulaire('autre')">💬 Suggestion / Problème</button>
-    </div>
-
-    <!-- 1. FORMULAIRE DEMANDE D'AIDE -->
-    <section id="form-aide" class="form-section">
-      <h2>🤝 Demander de l'aide</h2>
-      <form action="https://formspree.io" method="POST">
-        <input type="hidden" name="_subject" value="Nouvelle Demande d'Aide - Éclaireurs de Communion">
-        <div class="form-group">
-          <label>Nom et Prénom *</label>
-          <input type="text" name="nom" required>
-        </div>
-        <div class="form-group">
-          <label>Téléphone ou Email *</label>
-          <input type="text" name="contact" required>
-        </div>
-        <div class="form-group">
-          <label>Type d'aide souhaitée *</label>
-          <select name="type_aide">
-            <option value="seniors">Visite / Soutien aux Seniors</option>
-            <option value="jeunes">Accompagnement Jeunes & Familles</option>
-            <option value="numerique">Démarches administratives / Numérique</option>
-            <option value="urgence">Besoin matériel urgent</option>
-          </select>
-        </div>
-        <div class="form-group">
-          <label>Expliquez votre besoin *</label>
-          <textarea name="message" rows="4" required></textarea>
-        </div>
-        <button type="submit" class="btn">Envoyer ma demande</button>
-      </form>
+    <!-- EN-TÊTE DE PAGE -->
+    <section class="hero" style="padding: 60px 20px;">
+        <h1>La Porte Ouverte</h1>
+        <p>Un espace bienveillant et confidentiel pour déposer une demande d'aide, proposer vos services ou nous confier une intention de prière.</p>
     </section>
 
-    <!-- 2. FORMULAIRE DEVENIR BÉNÉVOLE -->
-    <section id="form-benevole" class="form-section">
-      <h2>🌟 Devenir Bénévole</h2>
-      <form action="https://formspree.io" method="POST">
-        <input type="hidden" name="_subject" value="Candidature Bénévole - Éclaireurs de Communion">
-        <div class="form-group">
-          <label>Nom et Prénom *</label>
-          <input type="text" name="nom" required>
+    <!-- CARREFOUR DES FORMULAIRES -->
+    <section class="container">
+        <h2 class="section-title">Comment pouvons-nous vous accompagner ?</h2>
+        <p class="section-subtitle">Choisissez la démarche qui correspond à votre situation. L'équipe de la MEDIM traite chaque message avec respect et discrétion.</p>
+
+        <div class="grid-3">
+            <!-- CARTE 1 : DEMANDER DE L'AIDE -->
+            <div class="card">
+                <div class="card-icon">🆘</div>
+                <h3>Demander de l'Aide</h3>
+                <p>Vous traversez une difficulté matérielle, administrative ou morale ? Faites-nous signe en toute confidentialité.</p>
+                <a href="LIEN_FORMULAIRE_AIDE" target="_blank" class="btn-primary" style="margin-top: 15px; width: 100%; text-align: center;">Remplir le formulaire</a>
+            </div>
+
+            <!-- CARTE 2 : DEVENIR BÉNÉVOLE -->
+            <div class="card">
+                <div class="card-icon">🤝</div>
+                <h3>Devenir Bénévole</h3>
+                <p>Vous souhaitez rejoindre les Sentinelles, les Bâtisseurs ou les Ambassadeurs ? Inscrivez-vous ici.</p>
+                <a href="LIEN_FORMULAIRE_BENEVOLE" target="_blank" class="btn-primary" style="margin-top: 15px; width: 100%; text-align: center;">Rejoindre l'équipe</a>
+            </div>
+
+            <!-- CARTE 3 : DEVENIR PARTENAIRE / PRIÈRE -->
+            <div class="card">
+                <div class="card-icon">🕊️</div>
+                <h3>Partenariat & Prière</h3>
+                <p>Vous êtes une paroisse, une entreprise ou vous souhaitez simplement nous confier une intention de prière.</p>
+                <a href="LIEN_FORMULAIRE_CONTACT" target="_blank" class="btn-primary" style="margin-top: 15px; width: 100%; text-align: center;">Nous écrire</a>
+            </div>
         </div>
-        <div class="form-group">
-          <label>Email *</label>
-          <input type="email" name="email" required>
+
+        <!-- COORDONNÉES DIRECTES -->
+        <div class="manifeste-box" style="margin-top: 50px;">
+            <h3>📬 Échange Direct & Fraternel</h3>
+            <p>Vous préférez nous écrire directement par courrier électronique ? Notre secrétariat fraternel vous répond dans les meilleurs délais.</p>
+            <p style="margin-top: 10px;"><strong>Email officiel :</strong> contact@eclaireursdecommunion.org</p>
         </div>
-        <div class="form-group">
-          <label>Téléphone *</label>
-          <input type="tel" name="telephone" required>
-        </div>
-        <div class="form-group">
-          <label>Domaine d'action souhaité</label>
-          <select name="domaine">
-            <option value="seniors">Soutien aux Seniors</option>
-            <option value="jeunes">Jeunes & Familles</option>
-            <option value="entraide">Entraide Globale & Numérique</option>
-            <option value="polyvalent">Partout où il y a besoin</option>
-          </select>
-        </div>
-        <div class="form-group">
-          <label>Vos disponibilités et motivations *</label>
-          <textarea name="message" rows="4" required></textarea>
-        </div>
-        <button type="submit" class="btn">Rejoindre l'équipe bénévole</button>
-      </form>
     </section>
 
-    <!-- 3. FORMULAIRE DEVENIR PARTENAIRE -->
-    <section id="form-partenaire" class="form-section">
-      <h2>🏢 Devenir Partenaire</h2>
-      <form action="https://formspree.io" method="POST">
-        <input type="hidden" name="_subject" value="Proposition de Partenariat - Éclaireurs de Communion">
-        <div class="form-group">
-          <label>Nom de l'organisation / Entreprise / Association *</label>
-          <input type="text" name="organisation" required>
-        </div>
-        <div class="form-group">
-          <label>Nom du contact référent *</label>
-          <input type="text" name="nom_contact" required>
-        </div>
-        <div class="form-group">
-          <label>Email professionnel *</label>
-          <input type="email" name="email" required>
-        </div>
-        <div class="form-group">
-          <label>Téléphone *</label>
-          <input type="tel" name="telephone" required>
-        </div>
-        <div class="form-group">
-          <label>Comment souhaitez-vous collaborer avec nous ? *</label>
-          <textarea name="message" rows="4" required></textarea>
-        </div>
-        <button type="submit" class="btn">Proposer un partenariat</button>
-      </form>
-    </section>
-
-    <!-- 4. FORMULAIRE SUGGESTION / PROBLÈME -->
-    <section id="form-autre" class="form-section active">
-      <h2>💬 Rédiger une suggestion ou signaler un problème</h2>
-      <form action="https://formspree.io" method="POST">
-        <input type="hidden" name="_subject" value="Suggestion ou Message - Éclaireurs de Communion">
-        <div class="form-group">
-          <label>Votre Nom *</label>
-          <input type="text" name="nom" required>
-        </div>
-        <div class="form-group">
-          <label>Votre Email *</label>
-          <input type="email" name="email" required>
-        </div>
-        <div class="form-group">
-          <label>Objet *</label>
-          <select name="categorie">
-            <option value="suggestion">Faire une suggestion d'amélioration</option>
-            <option value="probleme">Signaler un problème</option>
-            <option value="renseignement">Autre renseignement</option>
-          </select>
-        </div>
-        <div class="form-group">
-          <label>Votre message *</label>
-          <textarea name="message" rows="4" required></textarea>
-        </div>
-        <button type="submit" class="btn">Envoyer le message</button>
-      </form>
-    </section>
-  </main>
-
+    <!-- PIED DE PAGE -->
     <footer>
-  🕊 Éclaireurs de Communion — Initiative d'entraide bénévole et solidaire.<br>
-  <a href="don.html" style="color: #1a4d2e;">Faire un don</a> | 
-  <a href="boutique-solidaire.html" style="color: #1a4d2e;">Boutique solidaire</a> | 
-  <a href="charte.html" style="color: #1a4d2e;">Charte de bonne conduite</a> | 
-  <a href="statuts.html" style="color: #1a4d2e;">Statuts de l'association</a><br>
-  © 2026 — Tous droits réservés.
-</footer>
-
-  <!-- SCRIPTS : MENU MOBILE, OUVERTURE AUTOMATIQUE DES FORMULAIRES ET GOOGLE TRANSLATE -->
-  <script>
-    // Ouvrir / fermer le menu sur mobile
-    function toggleMenu() {
-      document.getElementById('main-nav').classList.toggle('active');
-    }
-
-    // Afficher le formulaire demandé
-    function ouvrirFormulaire(sujet) {
-      document.querySelectorAll('.form-section').forEach(section => {
-        section.classList.remove('active');
-      });
-      const cible = document.getElementById('form-' + sujet);
-      if (cible) {
-        cible.classList.add('active');
-      } else {
-        document.getElementById('form-autre').classList.add('active');
-      }
-    }
-
-    // Détecter le paramètre ?sujet=... dans l'URL au chargement de la page
-    window.addEventListener('DOMContentLoaded', () => {
-      const params = new URLSearchParams(window.location.search);
-      const sujet = params.get('sujet');
-      if (sujet) {
-        ouvrirFormulaire(sujet);
-      }
-    });
-  </script>
-
-  <script type="text/javascript">
-    function googleTranslateElementInit() {
-      new google.translate.TranslateElement({
-        pageLanguage: 'fr',
-        layout: google.translate.TranslateElement.InlineLayout.SIMPLE,
-        autoDisplay: false
-      }, 'google_translate_element');
-    }
-  </script>
-  <script type="text/javascript" src="https://google.com"></script>
+        <p><strong>🕊 Éclaireurs de Communion</strong> — Une œuvre portée par l'association <strong>MEDIM</strong> (Mission d'Entraide La Divine Miséricorde).</p>
+        <div class="footer-links">
+            <a href="medim.html">Identité & Mentions légales</a>
+            <a href="devenir-eclaireur.html">Charte Universelle</a>
+            <a href="contact.html">Contact & Prière</a>
+            <a href="don.html">Soutenir l'Œuvre</a>
+        </div>
+        <p style="font-size: 0.85rem; margin-top: 15px; opacity: 0.7;">© 2026 Éclaireurs de Communion — Tous droits réservés.</p>
+    </footer>
 
 </body>
 </html>
-
-    
