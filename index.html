@@ -1,137 +1,147 @@
-
-  <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Éclaireurs de Communion - Accueil</title>
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accueil — Éclaireurs de Communion (MEDIM)</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Ajustement discret du sélecteur de langue dans le menu */
+        .lang-box {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            background-color: rgba(255, 255, 255, 0.1);
+            padding: 4px 10px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+        }
+        .goog-te-gadget {
+            font-size: 0 !important;
+        }
+        .goog-te-gadget .goog-te-combo {
+            background-color: #0f1e36;
+            color: #ffffff;
+            border: 1px solid #d4af37;
+            border-radius: 4px;
+            padding: 3px 6px;
+            font-size: 0.85rem;
+            cursor: pointer;
+        }
+        .goog-te-banner-frame.skiptranslate {
+            display: none !important;
+        }
+        body {
+            top: 0px !important;
+        }
+    </style>
 </head>
 <body>
 
-  <!-- EN-TÊTE UNIFORMISÉ -->
-  <header>
-  <div class="logo">🕊 Éclaireurs de Communion</div>
-  <button class="burger-btn" onclick="toggleMenu()">☰</button>
-  <nav id="main-nav">
-    <ul class="main-menu">
-      <li>
-        <a href="index.html">Accueil ▾</a>
-        <ul class="dropdown">
-          <li><a href="index.html#qui-sommes-nous">Qui sommes-nous ?</a></li>
-          <li><a href="actions.html">Nos Actions</a></li>
-          <li><a href="temoignages.html">Témoignages</a></li>
-          <li><a href="annonces.html">Annonces</a></li>
-        </ul>
-      </li>
-      <li><a href="benevoles.html">Bénévoles</a></li>
-      <li><a href="aide.html">Demander de l'aide</a></li>
-      <li>
-        <a href="partenaires.html">Soutenir ▾</a>
-        <ul class="dropdown">
-          <li><a href="partenaires.html">Devenir partenaire</a></li>
-          <li><a href="don.html">Faire un don</a></li>
-          <li><a href="boutique-solidaire.html">Boutique solidaire</a></li>
-        </ul>
-      </li>
-      <li>
-        <a href="actions.html">Nos Actions ▾</a>
-        <ul class="dropdown">
-          <li><a href="actions.html#jeunes-familles">Jeunes & Familles</a></li>
-          <li><a href="actions.html#seniors">Soutien aux Seniors</a></li>
-          <li><a href="actions.html#entraide">Entraide Globale</a></li>
-        </ul>
-      </li>
-      <li>
-        <a href="temoignages.html">Témoignages ▾</a>
-        <ul class="dropdown">
-          <li><a href="temoignages.html#beneficiaires">Paroles de bénéficiaires</a></li>
-          <li><a href="temoignages.html#benevoles">Récits de bénévoles</a></li>
-        </ul>
-      </li>
-      <li><a href="annonces.html">Annonces</a></li>
-      <li>
-        <a href="contact.html">Contact ▾</a>
-        <ul class="dropdown">
-          <li><a href="contact.html?sujet=aide">Demander de l'aide</a></li>
-          <li><a href="contact.html?sujet=benevole">Devenir bénévole</a></li>
-          <li><a href="contact.html?sujet=partenaire">Devenir partenaire</a></li>
-          <li><a href="contact.html?sujet=autre">Suggestion / Poser un problème</a></li>
-        </ul>
-      </li>
-    </ul>
-  </nav>
-  <div class="language-selector">
-    <span>Langue :</span>
-    <div id="google_translate_element"></div>
-  </div>
-</header>
+    <!-- MENU PRINCIPAL UNIFORMISÉ -->
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo">🕊 <span>Éclaireurs</span> de Communion</a>
+            <nav>
+                <ul>
+                    <li><a href="index.html" class="active">Accueil</a></li>
+                    <li><a href="medim.html">Qui sommes-nous ? (MEDIM)</a></li>
+                    <li><a href="devenir-eclaireur.html">Devenir Éclaireur</a></li>
+                    <li><a href="boutique.html">Boutique</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="don.html" class="btn-don-menu">🤍 FAIRE UN DON</a></li>
+                    <li class="lang-box">
+                        <span>🌍</span>
+                        <div id="google_translate_element"></div>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
 
-  <!-- CONTENU PRINCIPAL DE L'ACCUEIL -->
-  <main>
-    <section style="text-align: center; padding: 30px 10px;">
-      <h1>Bienvenue chez les Éclaireurs de Communion</h1>
-      <p style="font-size: 1.15rem; max-width: 750px; margin: 15px auto;">
-        Créer des liens forts, soutenir et accompagner ceux qui nous entourent à travers des projets fraternels et solidaires.
-      </p>
-      <div style="display: flex; justify-content: center; gap: 15px; flex-wrap: wrap; margin-top: 25px;">
-        <a href="contact.html?sujet=benevole" class="btn">Devenir Bénévole</a>
-        <a href="contact.html?sujet=aide" class="btn btn-outline">Demander de l'Aide</a>
-        <a href="don.html" class="btn" style="background-color: #2e7d32;">🤍 Soutenir l'Œuvre</a>
-      </div>
+    <!-- BANNIÈRE D'ACCUEIL (HERO) -->
+    <section class="hero">
+        <h1>Bienvenue chez les Éclaireurs de Communion</h1>
+        <p>Créer des liens forts, soutenir et accompagner ceux qui nous entourent à travers des projets fraternels, discrets et solidaires.</p>
+        <div class="hero-buttons">
+            <a href="devenir-eclaireur.html" class="btn-primary">Devenir Bénévole</a>
+            <a href="contact.html#formulaire-contact" class="btn-secondary">Demander de l'Aide</a>
+            <a href="don.html" class="btn-secondary">🤍 Soutenir l'Œuvre</a>
+        </div>
     </section>
 
-    <section id="qui-sommes-nous" class="card" style="margin-top: 30px;">
-      <h2>Qui sommes-nous ?</h2>
-      <p>
-        Né d'une volonté de briser l'isolement, le projet <strong>« Éclaireurs de communion »</strong> organise des actions d'entraide gratuites et solidaires pour connecter bénévoles et personnes dans le besoin.
-      </p>
-      <a href="actions.html" style="color: #1a4d2e; font-weight: bold; text-decoration: none;">▶ En savoir plus</a>
-    </section>
+    <!-- CONTENU PRINCIPAL -->
+    <main class="container">
+        <!-- QUI SOMMES-NOUS -->
+        <div id="qui-sommes-nous" class="manifeste-box">
+            <h3>🕊️ Qui sommes-nous ?</h3>
+            <p>
+                Né d'une volonté de briser l'isolement, le mouvement <strong>« Éclaireurs de Communion »</strong> — porté par l'association <strong>MEDIM</strong> (Mission d'Entraide La Divine Miséricorde) — organise des actions d'entraide gratuites et solidaires pour relier les personnes de bonne volonté à celles qui traversent une épreuve.
+            </p>
+            <a href="medim.html" class="card-link">Découvrir la MEDIM et notre mission →</a>
+        </div>
 
-    <section style="margin-top: 40px;">
-      <h2 style="text-align: center;">Comment nous agissons</h2>
+        <!-- COMMENT NOUS AGISSONS -->
+        <h2 class="section-title" style="margin-top: 50px;">Comment nous agissons</h2>
+        <p class="section-subtitle">Une présence bienveillante et concrète au service de la dignité humaine, centimètre par centimètre.</p>
 
-      <div class="card">
-        <h3>🤝 Jeunes & Familles</h3>
-        <p>Accompagnement, orientation scolaire/professionnelle et cercles de partage pour fortifier les foyers.</p>
-        <a href="actions.html#jeunes-familles" style="color: #1a4d2e; font-weight: bold; text-decoration: none;">▶ En savoir plus</a>
-      </div>
+        <div class="grid-3">
+            <div class="card">
+                <div class="card-icon">🤝</div>
+                <h3>Jeunes & Familles</h3>
+                <p>Accompagnement, orientation scolaire ou professionnelle et cercles de partage pour fortifier les foyers dans la paix.</p>
+                <a href="devenir-eclaireur.html" class="card-link">Rejoindre l'action →</a>
+            </div>
 
-      <div class="card">
-        <h3>🏡 Soutien aux Seniors</h3>
-        <p>Visites fraternelles, aide aux courses et aux petits travaux pour rompre l'isolement des aînés.</p>
-        <a href="actions.html#seniors" style="color: #1a4d2e; font-weight: bold; text-decoration: none;">▶ En savoir plus</a>
-      </div>
+            <div class="card">
+                <div class="card-icon">🏡</div>
+                <h3>Soutien aux Seniors</h3>
+                <p>Visites fraternelles, appels d'encouragement et aide aux petits services du quotidien pour rompre la solitude des aînés.</p>
+                <a href="devenir-eclaireur.html" class="card-link">Devenir Sentinelle →</a>
+            </div>
 
-      <div class="card">
-        <h3>💻 Entraide Globale</h3>
-        <p>Assistance pour les démarches administratives en ligne et soutien matériel de proximité.</p>
-        <a href="actions.html#entraide" style="color: #1a4d2e; font-weight: bold; text-decoration: none;">▶ En savoir plus</a>
-      </div>
-    </section>
-  </main>
+            <div class="card">
+                <div class="card-icon">💻</div>
+                <h3>Entraide Globale</h3>
+                <p>Assistance confidentielle pour les démarches administratives, écoute fraternelle et soutien matériel d'urgence.</p>
+                <a href="contact.html#formulaire-contact" class="card-link">Demander un accompagnement →</a>
+            </div>
+        </div>
 
-  <!-- PIED DE PAGE UNIFORMISÉ -->
-  <footer>
-    🕊 Éclaireurs de Communion — Initiative d'entraide bénévole et solidaire.<br>
-    <a href="don.html" style="color: #1a4d2e;">Faire un don</a> | 
-    <a href="boutique-solidaire.html" style="color: #1a4d2e;">Boutique solidaire</a> | 
-    <a href="charte.html" style="color: #1a4d2e;">Charte de bonne conduite</a> | 
-    <a href="statuts.html" style="color: #1a4d2e;">Statuts de l'association</a><br>
-    © 2026 — Tous droits réservés.
-  </footer>
+        <!-- BANDEAU ENTRAIDE & SERVICE -->
+        <div class="entraide-banner">
+            <h2>Donner Aux Suivants pour la Paix</h2>
+            <p style="max-width: 700px; margin: 0 auto 25px auto; color: #e2e8f0;">
+                Que vous ayez besoin d'une main tendue ou que vous souhaitiez offrir un peu de votre temps, notre porte vous est toujours ouverte.
+            </p>
+            <a href="contact.html#formulaire-contact" class="btn-primary">Ouvrir la porte & Nous écrire</a>
+        </div>
+    </main>
 
-  <!-- SCRIPTS : MENU MOBILE & GOOGLE TRANSLATE -->
-  <script>
-    function toggleMenu() {
-      document.getElementById('main-nav').classList.toggle('active');
-    }
-    function googleTranslateElementInit() {
-      new google.translate.TranslateElement({ pageLanguage: 'fr', autoDisplay: false }, 'google_translate_element');
-    }
-  </script>
-  <script type="text/javascript" src="https://google.com"></script>
+    <!-- PIED DE PAGE UNIFORMISÉ -->
+    <footer>
+        <p><strong>🕊 Éclaireurs de Communion</strong> — Une œuvre portée par l'association <strong>MEDIM</strong> (Mission d'Entraide La Divine Miséricorde) avec le slogan Donner Aux Suivants pour la Paix.</p>
+        <div class="footer-links">
+            <a href="medim.html">Identité & Mentions légales</a>
+            <a href="devenir-eclaireur.html">Charte Universelle</a>
+            <a href="contact.html">Contact & Prière</a>
+            <a href="don.html">Soutenir l'Œuvre</a>
+        </div>
+        <p style="font-size: 0.85rem; margin-top: 15px; opacity: 0.7;">© 2026 Éclaireurs de Communion — Tous droits réservés.</p>
+    </footer>
+
+    <!-- SCRIPT GOOGLE TRADUCTION OFFICIEL -->
+    <script type="text/javascript">
+        function googleTranslateElementInit() {
+            new google.translate.TranslateElement({
+                pageLanguage: 'fr',
+                includedLanguages: 'fr,en,ru,iw,es,ar,pt',
+                layout: google.translate.TranslateElement.InlineLayout.SIMPLE,
+                autoDisplay: false
+            }, 'google_translate_element');
+        }
+    </script>
+    <script type="text/javascript" src="https://google.com"></script>
+
 </body>
 </html>
-
