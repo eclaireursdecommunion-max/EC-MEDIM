@@ -308,32 +308,39 @@ footer {
     background-color: #e5c158 !important;
 }
 
-/* --- SÉLECTEUR DE LANGUE GOOGLE TRADUCTION --- */
+/* --- SÉLECTEUR DE LANGUE GOOGLE TRADUCTION FIABLE --- */
 .lang-box {
     display: flex;
     align-items: center;
     gap: 6px;
-    background-color: rgba(255, 255, 255, 0.1);
+    background-color: rgba(255, 255, 255, 0.12);
     padding: 4px 10px;
     border-radius: 20px;
-    font-size: 0.85rem;
 }
 
 .goog-te-gadget {
-    font-size: 0 !important;
+    color: transparent !important;
+    font-size: 0px !important;
+}
+
+.goog-te-gadget span {
+    display: none !important;
 }
 
 .goog-te-gadget .goog-te-combo {
-    background-color: #0f1e36;
-    color: #ffffff;
-    border: 1px solid #d4af37;
-    border-radius: 4px;
-    padding: 3px 6px;
-    font-size: 0.85rem;
-    cursor: pointer;
+    background-color: #0f1e36 !important;
+    color: #ffffff !important;
+    border: 1px solid #d4af37 !important;
+    border-radius: 4px !important;
+    padding: 4px 8px !important;
+    font-size: 0.85rem !important;
+    margin: 0 !important;
+    cursor: pointer !important;
+    display: inline-block !important;
 }
 
-.goog-te-banner-frame.skiptranslate {
+.goog-te-banner-frame.skiptranslate,
+.VIpgJd-ZVi9od-ORHb-OEVmcd {
     display: none !important;
 }
 
