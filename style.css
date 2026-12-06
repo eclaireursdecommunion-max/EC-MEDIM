@@ -292,9 +292,10 @@ footer {
     opacity: 1 !important;
 }
 
-.btn-primary {
-    background-color: #1a2a4a !important;
-    color: #ffffff !important;
+.btn-primary,
+.hero .btn-primary {
+    background-color: var(--or-lumiere) !important;
+    color: var(--bleu-nuit) !important;
     font-weight: bold !important;
     display: inline-block;
     padding: 12px 20px;
@@ -302,7 +303,7 @@ footer {
     text-decoration: none;
 }
 
-.hero .btn-primary {
-    background-color: #ffffff !important;
-    color: #1a2a4a !important;
+.btn-primary:hover,
+.hero .btn-primary:hover {
+    background-color: #e5c158 !important;
 }
