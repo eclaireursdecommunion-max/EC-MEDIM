@@ -7,7 +7,6 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
     <!-- MENU PRINCIPAL -->
     <header>
         <div class="nav-container">
@@ -31,7 +30,7 @@
         <p>Un espace bienveillant et confidentiel pour déposer une demande d'aide, proposer vos services ou nous confier une intention de prière.</p>
     </section>
 
-    <!-- CARREFOUR DES FORMULAIRES -->
+    <!-- CARREFOUR DES DÉMARCHES -->
     <section class="container">
         <h2 class="section-title">Comment pouvons-nous vous accompagner ?</h2>
         <p class="section-subtitle">Choisissez la démarche qui correspond à votre situation. L'équipe de la MEDIM traite chaque message avec respect et discrétion.</p>
@@ -42,7 +41,7 @@
                 <div class="card-icon">🆘</div>
                 <h3>Demander de l'Aide</h3>
                 <p>Vous traversez une difficulté matérielle, administrative ou morale ? Faites-nous signe en toute confidentialité.</p>
-                <a href="https://formspree.io/f/maeqpreb" target="_blank" class="btn-primary" style="margin-top: 15px; width: 100%; text-align: center;">Remplir le formulaire</a>
+                <a href="#formulaire-contact" class="btn-primary" style="margin-top: 15px; width: 100%; text-align: center; display: inline-block;">Remplir le formulaire</a>
             </div>
 
             <!-- CARTE 2 : DEVENIR BÉNÉVOLE -->
@@ -50,7 +49,7 @@
                 <div class="card-icon">🤝</div>
                 <h3>Devenir Bénévole</h3>
                 <p>Vous souhaitez rejoindre les Sentinelles, les Bâtisseurs ou les Ambassadeurs ? Inscrivez-vous ici.</p>
-                <a href="https://formspree.io/f/maeqpreb" target="_blank" class="btn-primary" style="margin-top: 15px; width: 100%; text-align: center;">Rejoindre l'équipe</a>
+                <a href="#formulaire-contact" class="btn-primary" style="margin-top: 15px; width: 100%; text-align: center; display: inline-block;">Rejoindre l'équipe</a>
             </div>
 
             <!-- CARTE 3 : DEVENIR PARTENAIRE / PRIÈRE -->
@@ -58,12 +57,53 @@
                 <div class="card-icon">🕊️</div>
                 <h3>Partenariat & Prière</h3>
                 <p>Vous êtes une paroisse, une entreprise ou vous souhaitez simplement nous confier une intention de prière.</p>
-                <a href="https://formspree.io/f/maeqpreb" target="_blank" class="btn-primary" style="margin-top: 15px; width: 100%; text-align: center;">Nous écrire</a>
+                <a href="#formulaire-contact" class="btn-primary" style="margin-top: 15px; width: 100%; text-align: center; display: inline-block;">Nous écrire</a>
             </div>
         </div>
 
+        <!-- FORMULAIRE FORMSPREE INTÉGRÉ -->
+        <div id="formulaire-contact" class="manifeste-box" style="margin-top: 50px; max-width: 700px; margin-left: auto; margin-right: auto;">
+            <h3 style="text-align: center; margin-bottom: 10px;">✍️ Écrire à l'équipe MEDIM</h3>
+            <p style="text-align: center; margin-bottom: 25px;">Remplissez les champs ci-dessous. Votre message nous parviendra directement.</p>
+
+            <form action="https://formspree.io/f/maeqpreb" method="POST" style="display: flex; flex-direction: column; gap: 15px;">
+                <div>
+                    <label for="nom" style="display: block; font-weight: bold; margin-bottom: 5px;">Votre nom ou prénom *</label>
+                    <input type="text" id="nom" name="nom" required placeholder="Ex : Jean Dupont" style="width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 5px; box-sizing: border-box;">
+                </div>
+
+                <div>
+                    <label for="email" style="display: block; font-weight: bold; margin-bottom: 5px;">Votre adresse email *</label>
+                    <input type="email" id="email" name="email" required placeholder="Ex : jean@exemple.com" style="width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 5px; box-sizing: border-box;">
+                </div>
+
+                <div>
+                    <label for="telephone" style="display: block; font-weight: bold; margin-bottom: 5px;">Votre téléphone / WhatsApp (facultatif)</label>
+                    <input type="tel" id="telephone" name="telephone" placeholder="Ex : +229 00 00 00 00" style="width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 5px; box-sizing: border-box;">
+                </div>
+
+                <div>
+                    <label for="objet" style="display: block; font-weight: bold; margin-bottom: 5px;">Objet de votre démarche *</label>
+                    <select id="objet" name="objet" required style="width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 5px; box-sizing: border-box; background-color: #fff;">
+                        <option value="Demande d'aide">🆘 Demander de l'aide</option>
+                        <option value="Devenir bénévole">🤝 Devenir bénévole (Éclaireur)</option>
+                        <option value="Partenariat">🏛️ Proposer un partenariat</option>
+                        <option value="Intention de prière">🕊️ Confier une intention de prière</option>
+                        <option value="Autre message">📬 Autre demande</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label for="message" style="display: block; font-weight: bold; margin-bottom: 5px;">Votre message *</label>
+                    <textarea id="message" name="message" rows="5" required placeholder="Écrivez votre message ici en toute confiance..." style="width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 5px; box-sizing: border-box;"></textarea>
+                </div>
+
+                <button type="submit" class="btn-primary" style="padding: 12px 20px; border: none; cursor: pointer; font-size: 1rem; width: 100%;">Envoyer mon message</button>
+            </form>
+        </div>
+
         <!-- COORDONNÉES DIRECTES -->
-        <div class="manifeste-box" style="margin-top: 50px;">
+        <div class="manifeste-box" style="margin-top: 30px; text-align: center;">
             <h3>📬 Échange Direct & Fraternel</h3>
             <p>Vous préférez nous écrire directement par courrier électronique ? Notre secrétariat fraternel vous répond dans les meilleurs délais.</p>
             <p style="margin-top: 10px;"><strong>Email officiel :</strong> contact@eclaireursdecommunion.org</p>
@@ -72,7 +112,7 @@
 
     <!-- PIED DE PAGE -->
     <footer>
-        <p><strong>🕊 Éclaireurs de Communion</strong> — Une œuvre portée par l'association <strong>MEDIM</strong> (Mission d'Entraide La Divine Miséricorde) -avec le slogan Donner Aux Suivants pour la Paix.</p>
+        <p><strong>🕊 Éclaireurs de Communion</strong> — Une œuvre portée par l'association <strong>MEDIM</strong> (Mission d'Entraide La Divine Miséricorde) avec le slogan Donner Aux Suivants pour la Paix.</p>
         <div class="footer-links">
             <a href="medim.html">Identité & Mentions légales</a>
             <a href="devenir-eclaireur.html">Charte Universelle</a>
@@ -81,6 +121,5 @@
         </div>
         <p style="font-size: 0.85rem; margin-top: 15px; opacity: 0.7;">© 2026 Éclaireurs de Communion — Tous droits réservés.</p>
     </footer>
-
 </body>
 </html>
