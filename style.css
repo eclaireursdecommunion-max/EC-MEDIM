@@ -284,3 +284,25 @@ footer {
     .nav-container { flex-direction: column; }
     nav ul { justify-content: center; gap: 12px; }
 }
+
+/* CORRECTION DE LISIBILITÉ GLOBALE (BANNIÈRES ET BOUTONS) */
+.hero h1,
+.hero p {
+    color: #ffffff !important;
+    opacity: 1 !important;
+}
+
+.btn-primary {
+    background-color: #1a2a4a !important;
+    color: #ffffff !important;
+    font-weight: bold !important;
+    display: inline-block;
+    padding: 12px 20px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+.hero .btn-primary {
+    background-color: #ffffff !important;
+    color: #1a2a4a !important;
+}
