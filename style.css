@@ -340,3 +340,31 @@ footer {
 body {
     top: 0px !important;
 }
+
+/* CORRECTION BOUTONS SECONDAIRES ET TITRE ACCUEIL */
+.hero {
+    background: linear-gradient(135deg, #0f1e36 0%, #1d3557 100%) !important;
+    color: #ffffff !important;
+}
+
+.hero h1 {
+    color: #ffffff !important;
+    display: block !important;
+    visibility: visible !important;
+}
+
+.btn-secondary {
+    background-color: transparent !important;
+    color: #ffffff !important;
+    border: 2px solid #d4af37 !important;
+    padding: 12px 24px !important;
+    border-radius: 6px !important;
+    font-weight: bold !important;
+    text-decoration: none !important;
+    display: inline-block !important;
+}
+
+.btn-secondary:hover {
+    background-color: #d4af37 !important;
+    color: #0f1e36 !important;
+}
