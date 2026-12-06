@@ -307,3 +307,36 @@ footer {
 .hero .btn-primary:hover {
     background-color: #e5c158 !important;
 }
+
+/* --- SÉLECTEUR DE LANGUE GOOGLE TRADUCTION --- */
+.lang-box {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    background-color: rgba(255, 255, 255, 0.1);
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+}
+
+.goog-te-gadget {
+    font-size: 0 !important;
+}
+
+.goog-te-gadget .goog-te-combo {
+    background-color: #0f1e36;
+    color: #ffffff;
+    border: 1px solid #d4af37;
+    border-radius: 4px;
+    padding: 3px 6px;
+    font-size: 0.85rem;
+    cursor: pointer;
+}
+
+.goog-te-banner-frame.skiptranslate {
+    display: none !important;
+}
+
+body {
+    top: 0px !important;
+}
