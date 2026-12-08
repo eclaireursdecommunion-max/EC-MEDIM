@@ -1,5 +1,3 @@
-
-  html
 <!DOCTYPE html>
 <html lang="fr">
 <head>
@@ -7,79 +5,193 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Qui sommes-nous ? (MEDIM) — Éclaireurs de Communion</title>
     <link rel="stylesheet" href="style.css">
+    <style>
+        /* Styles spécifiques à la page MEDIM & Espace Médias */
+        .page-banner {
+            background: linear-gradient(135deg, var(--bleu-nuit) 0%, var(--bleu-doux) 100%);
+            color: var(--blanc);
+            text-align: center;
+            padding: 60px 20px;
+            border-bottom: 4px solid var(--or-lumiere);
+        }
+        .page-banner h1 { font-size: 2.2rem; margin-bottom: 12px; }
+        .page-banner p { max-width: 720px; margin: 0 auto; color: #e2e8f0; font-size: 1.1rem; }
+
+        .vision-quote {
+            background-color: var(--blanc);
+            border-left: 5px solid var(--or-lumiere);
+            padding: 35px;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            margin-bottom: 50px;
+            font-size: 1.1rem;
+        }
+        .vision-quote strong { color: var(--bleu-nuit); }
+
+        .media-section {
+            background-color: var(--blanc);
+            padding: 40px 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 18px rgba(0,0,0,0.06);
+            margin-bottom: 45px;
+            border-top: 4px solid var(--or-lumiere);
+        }
+        .media-header {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 15px;
+            color: var(--bleu-nuit);
+        }
+        .media-header h2 { font-size: 1.6rem; }
+
+        .live-box {
+            background-color: #f1f5f9;
+            border: 1px solid #cbd5e1;
+            padding: 25px;
+            border-radius: 8px;
+            margin-top: 20px;
+            text-align: center;
+        }
+        .btn-live {
+            background-color: #b91c1c;
+            color: var(--blanc);
+            padding: 15px 30px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: bold;
+            display: inline-block;
+            margin-top: 15px;
+            box-shadow: 0 4px 10px rgba(185, 28, 28, 0.3);
+            transition: transform 0.2s, background-color 0.3s;
+        }
+        .btn-live:hover {
+            background-color: #991b1b;
+            transform: translateY(-2px);
+        }
+
+        .defis-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 20px;
+            margin: 25px 0;
+        }
+        .defi-card {
+            background-color: var(--fond-page);
+            padding: 22px;
+            border-radius: 8px;
+            border-left: 4px solid var(--bleu-doux);
+        }
+        .defi-card h4 { color: var(--bleu-nuit); margin-bottom: 8px; font-size: 1.1rem; }
+
+        .mentions-box {
+            background-color: #f1f5f9;
+            padding: 30px;
+            border-radius: 8px;
+            font-size: 0.92rem;
+            color: var(--texte-gris);
+            margin-top: 40px;
+        }
+        .mentions-box h3 { color: var(--bleu-nuit); margin-bottom: 12px; }
+    </style>
 </head>
 <body>
 
+    <!-- MENU PRINCIPAL -->
     <header>
         <div class="nav-container">
             <a href="index.html" class="logo">🕊 <span>Éclaireurs</span> de Communion</a>
-                        <nav>
+            <nav>
                 <ul>
                     <li><a href="index.html">Accueil</a></li>
-                    <li><a href="medim.html">Qui sommes-nous ? (MEDIM)</a></li>
+                    <li><a href="medim.html" class="active">Qui sommes-nous ? (MEDIM)</a></li>
                     <li><a href="devenir-eclaireur.html">Devenir Éclaireur</a></li>
                     <li><a href="boutique.html">Boutique</a></li>
                     <li><a href="contact.html">Contact</a></li>
                     <li><a href="don.html" class="btn-don-menu">🤍 FAIRE UN DON</a></li>
-                    <li class="lang-box">
-                        <span>🌍</span>
-                        <div id="google_translate_element"></div>
-                    </li>
                 </ul>
             </nav>
-
         </div>
     </header>
 
-    <section class="hero">
-        <h1>Qui sommes-nous ?</h1>
-        <p>Découvrez l'identité, la vocation spirituelle et les fondations juridiques de la Mission d'Entraide La Divine Miséricorde (MEDIM) avec son slogan Donner Aux Suivants pour la Paix.</p>
+    <!-- BANNIÈRE DE LA PAGE -->
+    <section class="page-banner">
+        <h1>L'Association MEDIM</h1>
+        <p>Mission d'Entraide La Divine Miséricorde — Porter secours à toute forme de pauvreté humaine, relationnelle et spirituelle.</p>
     </section>
 
-    <section class="container">
-        <div class="manifeste-box">
-            <h3>🏛️ L'Association MEDIM</h3>
-            <p>Le projet <strong>« Éclaireurs de Communion »</strong> est porté par l'association <strong>MEDIM (Mission d'Entraide La Divine Miséricorde)</strong> avec son slogan <strong> Donner Aux Suivants pour la Paix.</strong> Née d'un appel à vivre l'Évangile en actes concrets, notre mission rassemble des hommes et des femmes de bonne volonté décidés à rompre l'isolement humain et spirituel.</p>
-            <p style="margin-top: 12px;">Nous agissons dans un esprit de gratuité totale, de discrétion et de respect de la dignité de chaque personne, sans distinction d'origine.</p>
+    <main class="container">
+
+        <!-- NOTRE CONVICTION FONDAMENTALE -->
+        <div class="vision-quote">
+            <h2 style="color: var(--bleu-nuit); margin-bottom: 15px;">Notre Raison d'Être</h2>
+            <p>Nous croyons que <strong>la pauvreté la plus terrible n'est pas seulement matérielle, elle est aussi relationnelle et spirituelle : c'est l'isolement.</strong></p>
+            <p style="margin-top: 12px;">C'est pour répondre à ce défi vital que l'association <strong>MEDIM</strong> a donné naissance à l'action de proximité des <strong>Éclaireurs de Communion</strong>, ainsi qu'à des espaces de partage culturel et spirituel ouverts au monde entier.</p>
         </div>
+        <!-- NOUVELLE SECTION : ESPACE MÉDIAS & DÉFIS DE LA PAROLE -->
+        <h2 class="section-title">🎬 🎮 L'Espace Médias & Défis de la Parole</h2>
+        <p class="section-subtitle">Parce que la communion fraternelle se vit aussi à travers la culture, la joie et la créativité, MEDIM rassemble petits et grands autour de deux rendez-vous majeurs.</p>
 
-        <h2 class="section-title">Nos Trois Piliers</h2>
-        <p class="section-subtitle">Ce qui guide chacune de nos décisions sur le terrain.</p>
-
-        <div class="grid-3">
-            <div class="card">
-                <div class="card-icon">✝️</div>
-                <h3>La Parole de Dieu</h3>
-                <p>Notre boussole intérieure. Elle inspire notre bienveillance, notre écoute fraternelle et notre espérance face aux épreuves de la vie.</p>
+        <!-- 1. CINÉ-PARTAGE & VISIOCONFÉRENCE -->
+        <div class="media-section">
+            <div class="media-header">
+                <span style="font-size: 2rem;">🎬</span>
+                <h2>1. Le Ciné-Club des Éclaireurs (Les Écrans de la Communion)</h2>
             </div>
+            <p><strong>Le concept :</strong> Une fois par mois (ou par quinzaine), nous nous rassemblons sur place à la paroisse et en simultané par visioconférence (Zoom ou Google Meet) pour les Éclaireurs du monde entier, autour d'un film chrétien, d'un documentaire inspirant ou d'un enseignement vidéo.</p>
+            <p style="margin-top: 10px;"><strong>Le but :</strong> Après la diffusion, nous ouvrons un espace d'échange et de partage fraternel pour voir comment ce film fait écho à nos vies et à la Parole de Dieu.</p>
 
-            <div class="card">
-                <div class="card-icon">📏</div>
-                <h3>La Politique du Centimètre</h3>
-                <p>La fidélité dans les petites choses. Nous privilégions l'aide de proximité réelle et durable plutôt que les promesses lointaines.</p>
-            </div>
-
-            <div class="card">
-                <div class="card-icon">🛡️</div>
-                <h3>Transparence & Éthique</h3>
-                <p>Chaque action est encadrée par notre charte de bonne conduite afin de garantir la sécurité morale et matérielle des personnes accompagnées.</p>
+            <div class="live-box">
+                <p><strong>Prochaine séance ouverte à tous :</strong> Cliquez sur le bouton ci-dessous à l'heure du rendez-vous pour rejoindre la salle virtuelle.</p>
+                <a href="contact.html" class="btn-live">🔴 Rejoindre la séance en direct</a>
+                <p style="font-size: 0.85rem; color: var(--texte-gris); margin-top: 10px;">Lien direct vers la salle de visioconférence (Zoom / Google Meet)</p>
             </div>
         </div>
 
-        <!-- MENTIONS LÉGALES -->
-        <div id="mentions" class="manifeste-box" style="margin-top: 50px; border-left-color: var(--bleu-nuit);">
-            <h3>⚖️ Mentions Légales & Statuts</h3>
-            <p><strong>Dénomination :</strong> Association MEDIM — Mission d'Entraide La Divine Miséricorde (Œuvre Éclaireurs de Communion).</p>
-            <p style="margin-top: 8px;"><strong>Objet :</strong> Entraide sociale, soutien moral et spirituel aux familles, aux jeunes et aux personnes âgées isolées, actions de solidarité locale et internationale.</p>
-            <p style="margin-top: 8px;"><strong>Siège social :</strong> [Indiquez votre ville / adresse officielle ici]</p>
-            <p style="margin-top: 8px;"><strong>Contact officiel :</strong> eclaireursdecommunion@gmail.com</p>
-            <p style="margin-top: 8px;"><strong>Hébergement du site :</strong> GitHub Pages — Domaine officiel : eclaireursdecommunion.org</p>
-            <p style="margin-top: 8px;"><strong>Protection des données :</strong> Les informations recueillies via nos formulaires d'entraide sont strictement confidentielles et utilisées uniquement pour répondre aux demandes d'accompagnement.</p>
-        </div>
-    </section>
+        <!-- 2. LES DÉFIS DE LA PAROLE -->
+        <div class="media-section">
+            <div class="media-header">
+                <span style="font-size: 2rem;">🎮</span>
+                <h2>2. Les Olympiades de la Parole (Jeux & Concours Internationaux)</h2>
+            </div>
+            <p><strong>Le concept :</strong> Des jeux, des quiz bibliques et des concours de réalisations créatives ouverts à tous (enfants, jeunes et adultes) pour faire rayonner l'Évangile avec enthousiasme.</p>
 
+            <div class="defis-grid">
+                <div class="defi-card">
+                    <h4>✍️ Le Défi Écriture</h4>
+                    <p>Rédiger le plus beau récit, poème ou témoignage inspiré d'une parabole de l'Évangile.</p>
+                </div>
+                <div class="defi-card">
+                    <h4>📸 Le Défi Vidéo / Photo</h4>
+                    <p>Illustrer par une courte vidéo ou une photo sur smartphone une action de proximité ou un verset clé (ex : <em>« La Divine Miséricorde dans mon quartier »</em>).</p>
+                </div>
+                <div class="defi-card">
+                    <h4>🏆 Le Grand Quiz de la Communion</h4>
+                    <p>Un concours de questions-réponses en ligne accessible directement sur téléphone, portant sur l'histoire sainte et les valeurs de MEDIM.</p>
+                </div>
+            </div>
+
+            <div style="background-color: var(--or-clair); padding: 20px; border-radius: 8px; margin-top: 20px;">
+                <p style="color: var(--bleu-nuit);"><strong>🌟 La Récompense :</strong> Les plus belles créations et les lauréats des quiz sont mis à l'honneur directement sur notre site internet pour édifier et inspirer la communauté mondiale !</p>
+                <div style="margin-top: 15px;">
+                    <a href="contact.html" class="btn-primary">Participer au Quiz ou Envoyer ma Création</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- MENTIONS LÉGALES & IDENTITÉ -->
+        <div class="mentions-box">
+            <h3>⚖️ Identité de l'Association & Mentions Légales</h3>
+            <p><strong>Dénomination :</strong> Association MEDIM (Mission d'Entraide La Divine Miséricorde) — Œuvre des Éclaireurs de Communion.</p>
+            <p style="margin-top: 8px;"><strong>Objet :</strong> Action caritative, lutte contre l'isolement relationnel et spirituel, accompagnement humain, culturel et éducatif.</p>
+            <p style="margin-top: 8px;"><strong>Site officiel :</strong> eclaireursdecommunion.org — Tous les contenus, textes et projets sont protégés au titre du droit d'auteur. Les données recueillies via nos formulaires d'entraide et de concours demeurent strictement confidentielles et réservées à l'accompagnement fraternel.</p>
+        </div>
+
+    </main>
+
+    <!-- PIED DE PAGE -->
     <footer>
-        <p><strong>🕊 Éclaireurs de Communion</strong> — Une œuvre portée par l'association <strong>MEDIM</strong> (Mission d'Entraide La Divine Miséricorde) - Donner Aux Suivants pour la Paix.</p>
+        <p><strong>🕊 Éclaireurs de Communion</strong> — Une œuvre portée par l'association <strong>MEDIM</strong> (Mission d'Entraide La Divine Miséricorde).</p>
         <div class="footer-links">
             <a href="medim.html">Identité & Mentions légales</a>
             <a href="devenir-eclaireur.html">Charte Universelle</a>
@@ -88,23 +200,6 @@
         </div>
         <p style="font-size: 0.85rem; margin-top: 15px; opacity: 0.7;">© 2026 Éclaireurs de Communion — Tous droits réservés.</p>
     </footer>
-       <!-- SCRIPT GOOGLE TRADUCTION STANDARD -->
-    <script type="text/javascript">
-        function googleTranslateElementInit() {
-            new google.translate.TranslateElement({
-                pageLanguage: 'fr',
-                includedLanguages: 'fr,en,ru,iw,es,ar,pt',
-                autoDisplay: false
-            }, 'google_translate_element');
-        }
-    </script>
-    <script type="text/javascript" src="https://google.com"></script>
-</body>
-
 
 </body>
 </html>
-
-</body>
-</html>
-
