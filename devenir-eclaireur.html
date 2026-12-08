@@ -1,106 +1,137 @@
 
-
-  html
-<!DOCTYPE html>
+ <!DOCTYPE html>
 <html lang="fr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Devenir Éclaireur — Éclaireurs de Communion</title>
     <link rel="stylesheet" href="style.css">
+    <style>
+        .page-banner {
+            background: linear-gradient(135deg, var(--bleu-nuit) 0%, var(--bleu-doux) 100%);
+            color: var(--blanc);
+            text-align: center;
+            padding: 60px 20px;
+            border-bottom: 4px solid var(--or-lumiere);
+        }
+        .page-banner h1 { font-size: 2.2rem; margin-bottom: 12px; }
+        .page-banner p { max-width: 720px; margin: 0 auto; color: #e2e8f0; font-size: 1.1rem; }
+
+        .charte-box {
+            background-color: var(--blanc);
+            border-left: 5px solid var(--or-lumiere);
+            padding: 35px;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            margin-bottom: 50px;
+        }
+        .charte-box h2 { color: var(--bleu-nuit); margin-bottom: 15px; }
+        .charte-list { list-style: none; margin-top: 15px; }
+        .charte-list li {
+            padding: 10px 0;
+            border-bottom: 1px solid #f1f5f9;
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+        }
+        .charte-list li:last-child { border-bottom: none; }
+
+        .niveau-badge {
+            display: inline-block;
+            background-color: var(--or-clair);
+            color: var(--bleu-nuit);
+            font-weight: bold;
+            font-size: 0.85rem;
+            padding: 5px 12px;
+            border-radius: 20px;
+            margin-bottom: 12px;
+        }
+    </style>
 </head>
 <body>
 
+    <!-- MENU PRINCIPAL -->
     <header>
         <div class="nav-container">
             <a href="index.html" class="logo">🕊 <span>Éclaireurs</span> de Communion</a>
-                       <nav>
+            <nav>
                 <ul>
                     <li><a href="index.html">Accueil</a></li>
                     <li><a href="medim.html">Qui sommes-nous ? (MEDIM)</a></li>
-                    <li><a href="devenir-eclaireur.html">Devenir Éclaireur</a></li>
+                    <li><a href="devenir-eclaireur.html" class="active">Devenir Éclaireur</a></li>
                     <li><a href="boutique.html">Boutique</a></li>
                     <li><a href="contact.html">Contact</a></li>
                     <li><a href="don.html" class="btn-don-menu">🤍 FAIRE UN DON</a></li>
-                    <li class="lang-box">
-                        <span>🌍</span>
-                        <div id="google_translate_element"></div>
-                    </li>
                 </ul>
             </nav>
-
         </div>
     </header>
 
-    <section class="hero">
+    <!-- BANNIÈRE -->
+    <section class="page-banner">
         <h1>Devenir Éclaireur de Communion</h1>
-        <p>Où que vous soyez dans le monde, rejoignez une chaîne fraternelle d'action, de prière et de solidarité concrète.</p>
-        <div class="hero-buttons">
-            <a href="contact.html" class="btn-primary">Je m'engage maintenant</a>
-        </div>
+        <p>Un appel universel à servir votre prochain, là où vous vivez, selon vos talents et votre disponibilité.</p>
     </section>
 
-    <section class="container">
-        <!-- CHARTE UNIVERSELLE -->
-        <div class="manifeste-box">
-            <h3>📜 La Charte Universelle de l'Éclaireur</h3>
-            <p>Être Éclaireur de Communion, ce n'est pas porter un simple titre, mais adopter une attitude du cœur :</p>
-            <ul style="margin-top: 12px; margin-left: 20px; line-height: 1.8;">
-                <li><strong>Veiller avec bienveillance :</strong> Repérer ceux qui sont seuls, découragés ou en difficulté autour de soi.</li>
-                <li><strong>Servir gratuitement :</strong> Offrir son temps, son écoute ou ses compétences sans rien attendre en retour.</li>
-                <li><strong>Respecter la dignité :</strong> Garder une discrétion absolue sur les situations confiées par les familles.</li>
+    <main class="container">
+
+        <!-- LA CHARTE UNIVERSELLE -->
+        <div class="charte-box">
+            <h2>📜 Notre Charte Universelle</h2>
+            <p>Être Éclaireur de Communion, ce n'est pas porter un titre, c'est adopter un état d'esprit fraternel guidé par la Parole de Dieu et la bienveillance de la <strong>MEDIM</strong> :</p>
+            <ul class="charte-list">
+                <li><span>✨</span> <div><strong>La Discrétion et le Respect :</strong> Nous agissons dans l'humilité, sans jamais juger ni exposer la fragilité de ceux que nous aidons.</div></li>
+                <li><span>✨</span> <div><strong>La Gratuité Totale :</strong> Chaque service rendu, chaque visite et chaque écoute sont offerts gratuitement par amour du prochain.</div></li>
+                <li><span>✨</span> <div><strong>La Politique du Centimètre :</strong> Nous privilégions la fidélité dans les petites actions concrètes plutôt que les promesses lointaines.</div></li>
+                <li><span>✨</span> <div><strong>La Communion Spirituelle :</strong> Nous portons dans la prière les personnes isolées, les malades et les familles en difficulté.</div></li>
             </ul>
         </div>
-
-        <!-- LES 3 NIVEAUX D'ENGAGEMENT -->
-        <h2 class="section-title">Les 3 Niveaux d'Action</h2>
-        <p class="section-subtitle">Choisissez l'engagement adapté à votre disponibilité et à votre lieu de résidence.</p>
+        <!-- LES 3 NIVEAUX D'ACTION -->
+        <h2 class="section-title">Choisissez Votre Niveau d'Engagement</h2>
+        <p class="section-subtitle">Que vous ayez trente minutes par semaine ou le désir de lancer un groupe dans votre pays, il y a une place pour vous.</p>
 
         <div class="grid-3">
+            <!-- NIVEAU 1 -->
             <div class="card">
+                <span class="niveau-badge">Niveau 1 • Proximité</span>
                 <div class="card-icon">🕯️</div>
-                <h3>1. Sentinelle</h3>
-                <p><strong>Veille & Proximité locale.</strong> Vous êtes attentif aux besoins de votre quartier ou de votre paroisse : visites aux personnes âgées, appels d'encouragement, soutien scolaire ou accompagnement administratif.</p>
-                <a href="contact.html" class="card-link">Devenir Sentinelle →</a>
+                <h3>La Sentinelle</h3>
+                <p>Vous veillez sur votre immeuble, votre quartier ou votre paroisse. Vous repérez les personnes isolées, passez un appel fraternel, rendez visite à un aîné ou signalez une urgence à l'association.</p>
+                <a href="contact.html" class="card-link">M'inscrire comme Sentinelle →</a>
             </div>
 
+            <!-- NIVEAU 2 -->
             <div class="card">
-                <div class="card-icon">🧱</div>
-                <h3>2. Bâtisseur</h3>
-                <p><strong>Action & Coordination.</strong> Vous organisez des ateliers pour les jeunes, coordonnez les collectes d'urgence ou mettez vos talents professionnels au service des projets de la MEDIM.</p>
+                <span class="niveau-badge">Niveau 2 • Action & Talents</span>
+                <div class="card-icon">🛠️</div>
+                <h3>Le Bâtisseur</h3>
+                <p>Vous mettez vos compétences concrètes au service des autres : aide aux devoirs, démarches administratives, soutien informatique, accompagnement professionnel ou animation du Ciné-Club.</p>
                 <a href="contact.html" class="card-link">Devenir Bâtisseur →</a>
             </div>
 
+            <!-- NIVEAU 3 -->
             <div class="card">
+                <span class="niveau-badge">Niveau 3 • Rayonnement Mondial</span>
                 <div class="card-icon">🌍</div>
-                <h3>3. Ambassadeur</h3>
-                <p><strong>Rayonnement International.</strong> Depuis l'étranger ou votre région, vous faites connaître la vision des Éclaireurs de Communion, mobilisez des partenaires et soutenez l'œuvre par la prière et le parrainage.</p>
+                <h3>L'Ambassadeur</h3>
+                <p>Depuis votre ville ou votre pays à l'étranger, vous relayez la vision des Éclaireurs de Communion, rassemblez de nouveaux bénévoles locaux et coordonnez les actions avec la MEDIM.</p>
                 <a href="contact.html" class="card-link">Devenir Ambassadeur →</a>
             </div>
         </div>
 
-        <!-- JOURNAL DE BORD & TÉMOIGNAGES -->
-        <h2 class="section-title" style="margin-top: 60px;">Journal de Bord : Vies Relevées sur le Terrain</h2>
-        <p class="section-subtitle">Quelques récits discrets de ce que la solidarité accomplit, centimètre par centimètre.</p>
-
-        <div class="grid-3">
-            <div class="card" style="border-top-color: var(--or-lumiere);">
-                <p style="font-style: italic; color: var(--texte-gris);">« Grâce aux visites hebdomadaires d'une Sentinelle et à l'aide pour mes démarches sur internet, je ne me sens plus abandonnée face aux papiers. »</p>
-                <p style="font-weight: bold; color: var(--bleu-nuit); margin-top: 15px;">— Témoignage d'une aînée accompagnée</p>
-            </div>
-
-            <div class="card" style="border-top-color: var(--or-lumiere);">
-                <p style="font-style: italic; color: var(--texte-gris);">« Les ateliers d'orientation m'ont redonné confiance pour mes études et m'ont permis de retrouver des repères solides dans la Parole. »</p>
-                <p style="font-weight: bold; color: var(--bleu-nuit); margin-top: 15px;">— Témoignage d'un jeune étudiant</p>
-            </div>
-
-            <div class="card" style="border-top-color: var(--or-lumiere);">
-                <p style="font-style: italic; color: var(--texte-gris);">« En période de coup dur matériel, la discrétion et la rapidité de la communauté MEDIM ont sauvé notre foyer du découragement. »</p>
-                <p style="font-weight: bold; color: var(--bleu-nuit); margin-top: 15px;">— Témoignage d'une famille soutenue</p>
+        <!-- BANDEAU INSCRIPTION -->
+        <div class="entraide-banner">
+            <h2>Prêt à allumer une lumière autour de vous ?</h2>
+            <p style="max-width: 650px; margin: 0 auto 25px auto;">Remplissez notre formulaire rapide pour nous indiquer votre ville, votre pays et la manière dont vous souhaitez participer à cette aventure fraternelle.</p>
+            <div class="hero-buttons">
+                <a href="contact.html" class="btn-primary">Remplir le Formulaire Bénévole</a>
+                <a href="medim.html" class="btn-secondary">Découvrir nos Défis & Médias</a>
             </div>
         </div>
-    </section>
 
+    </main>
+
+    <!-- PIED DE PAGE -->
     <footer>
         <p><strong>🕊 Éclaireurs de Communion</strong> — Une œuvre portée par l'association <strong>MEDIM</strong> (Mission d'Entraide La Divine Miséricorde).</p>
         <div class="footer-links">
@@ -111,24 +142,6 @@
         </div>
         <p style="font-size: 0.85rem; margin-top: 15px; opacity: 0.7;">© 2026 Éclaireurs de Communion — Tous droits réservés.</p>
     </footer>
-       <!-- SCRIPT GOOGLE TRADUCTION STANDARD -->
-    <script type="text/javascript">
-        function googleTranslateElementInit() {
-            new google.translate.TranslateElement({
-                pageLanguage: 'fr',
-                includedLanguages: 'fr,en,ru,iw,es,ar,pt',
-                autoDisplay: false
-            }, 'google_translate_element');
-        }
-    </script>
-    <script type="text/javascript" src="https://google.com"></script>
-</body>
-
 
 </body>
 </html>
-
-</body>
-</html>
-
-    
