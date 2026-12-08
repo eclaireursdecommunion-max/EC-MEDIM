@@ -3,121 +3,212 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact & Entraide — Éclaireurs de Communion</title>
+    <title>Contact, Entraide & Prière — Éclaireurs de Communion</title>
     <link rel="stylesheet" href="style.css">
+    <style>
+        .page-banner {
+            background: linear-gradient(135deg, var(--bleu-nuit) 0%, var(--bleu-doux) 100%);
+            color: var(--blanc);
+            text-align: center;
+            padding: 60px 20px;
+            border-bottom: 4px solid var(--or-lumiere);
+        }
+        .page-banner h1 { font-size: 2.2rem; margin-bottom: 12px; }
+        .page-banner p { max-width: 720px; margin: 0 auto; color: #e2e8f0; font-size: 1.1rem; }
+
+        .portails-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 25px;
+            margin-bottom: 55px;
+        }
+        .portail-card {
+            background-color: var(--blanc);
+            padding: 30px 25px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            border-top: 4px solid var(--bleu-nuit);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: transform 0.3s;
+        }
+        .portail-card:hover {
+            transform: translateY(-5px);
+            border-top-color: var(--or-lumiere);
+        }
+        .portail-card h3 { color: var(--bleu-nuit); margin: 12px 0; font-size: 1.25rem; }
+        .portail-card p { color: var(--texte-gris); font-size: 0.95rem; margin-bottom: 20px; }
+
+        .btn-portail {
+            background-color: var(--bleu-nuit);
+            color: var(--blanc);
+            text-align: center;
+            padding: 12px 18px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 0.95rem;
+            transition: background-color 0.3s;
+        }
+        .btn-portail:hover {
+            background-color: var(--or-lumiere);
+            color: var(--bleu-nuit);
+        }
+
+        /* Formulaire de contact direct */
+        .form-container {
+            background-color: var(--blanc);
+            padding: 40px 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 18px rgba(0,0,0,0.06);
+            max-width: 750px;
+            margin: 0 auto;
+            border-left: 5px solid var(--or-lumiere);
+        }
+        .form-group { margin-bottom: 20px; }
+        .form-group label {
+            display: block;
+            font-weight: bold;
+            color: var(--bleu-nuit);
+            margin-bottom: 8px;
+        }
+        .form-group input, .form-group select, .form-group textarea {
+            width: 100%;
+            padding: 12px 15px;
+            border: 1px solid #cbd5e1;
+            border-radius: 6px;
+            font-size: 1rem;
+            background-color: var(--fond-page);
+        }
+        .form-group input:focus, .form-group select:focus, .form-group textarea:focus {
+            outline: none;
+            border-color: var(--or-lumiere);
+            background-color: var(--blanc);
+        }
+    </style>
 </head>
 <body>
+
     <!-- MENU PRINCIPAL -->
     <header>
         <div class="nav-container">
             <a href="index.html" class="logo">🕊 <span>Éclaireurs</span> de Communion</a>
-                        <nav>
+            <nav>
                 <ul>
                     <li><a href="index.html">Accueil</a></li>
                     <li><a href="medim.html">Qui sommes-nous ? (MEDIM)</a></li>
                     <li><a href="devenir-eclaireur.html">Devenir Éclaireur</a></li>
                     <li><a href="boutique.html">Boutique</a></li>
-                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
                     <li><a href="don.html" class="btn-don-menu">🤍 FAIRE UN DON</a></li>
-                    <li class="lang-box">
-                        <span>🌍</span>
-                        <div id="google_translate_element"></div>
-                    </li>
                 </ul>
             </nav>
-
         </div>
     </header>
 
-    <!-- EN-TÊTE DE PAGE -->
-    <section class="hero" style="padding: 60px 20px;">
-        <h1>La Porte Ouverte</h1>
-        <p>Un espace bienveillant et confidentiel pour déposer une demande d'aide, proposer vos services ou nous confier une intention de prière.</p>
+    <!-- BANNIÈRE -->
+    <section class="page-banner">
+        <h1>La Porte Ouverte : Contact, Entraide & Prière</h1>
+        <p>Que vous ayez besoin d'une main tendue, d'une écoute fraternelle ou que vous souhaitiez rejoindre l'œuvre de la MEDIM, choisissez l'espace qui correspond à votre démarche.</p>
     </section>
 
-    <!-- CARREFOUR DES DÉMARCHES -->
-    <section class="container">
-        <h2 class="section-title">Comment pouvons-nous vous accompagner ?</h2>
-        <p class="section-subtitle">Choisissez la démarche qui correspond à votre situation. L'équipe de la MEDIM traite chaque message avec respect et discrétion.</p>
+    <main class="container">
 
-        <div class="grid-3">
-            <!-- CARTE 1 : DEMANDER DE L'AIDE -->
-            <div class="card">
-                <div class="card-icon">🆘</div>
-                <h3>Demander de l'Aide</h3>
-                <p>Vous traversez une difficulté matérielle, administrative ou morale ? Faites-nous signe en toute confidentialité.</p>
-                <a href="#formulaire-contact" class="btn-primary" style="margin-top: 15px; width: 100%; text-align: center; display: inline-block;">Remplir le formulaire</a>
+        <!-- LES 4 PORTAILS D'ACCÈS RAPIDE -->
+        <h2 class="section-title">Nos Espaces d'Accueil & Formulaires</h2>
+        <p class="section-subtitle">Chaque demande est traitée avec bienveillance, discrétion et gratuité par notre équipe.</p>
+
+        <div class="portails-grid">
+            <!-- 1. DEMANDE D'AIDE -->
+            <div class="portail-card">
+                <div>
+                    <span style="font-size: 2rem;">🆘</span>
+                    <h3>Demander de l'Aide</h3>
+                    <p>Vous traversez une difficulté matérielle, un isolement ou vous avez besoin d'un accompagnement administratif ? Signalez-le en toute confidentialité.</p>
+                </div>
+                <!-- Remplacez #ecrire-direct par votre lien Tally.so Demande d'aide -->
+                <a href="#ecrire-direct" class="btn-portail">Accéder au formulaire d'aide</a>
             </div>
 
-            <!-- CARTE 2 : DEVENIR BÉNÉVOLE -->
-            <div class="card">
-                <div class="card-icon">🤝</div>
-                <h3>Devenir Bénévole</h3>
-                <p>Vous souhaitez rejoindre les Sentinelles, les Bâtisseurs ou les Ambassadeurs ? Inscrivez-vous ici.</p>
-                <a href="#formulaire-contact" class="btn-primary" style="margin-top: 15px; width: 100%; text-align: center; display: inline-block;">Rejoindre l'équipe</a>
+            <!-- 2. DEVENIR BÉNÉVOLE -->
+            <div class="portail-card">
+                <div>
+                    <span style="font-size: 2rem;">🤝</span>
+                    <h3>Devenir Éclaireur</h3>
+                    <p>Vous souhaitez devenir Sentinelle dans votre quartier, Bâtisseur par vos talents ou Ambassadeur dans votre pays ? Rejoignez nos équipes.</p>
+                </div>
+                <!-- Remplacez #ecrire-direct par votre lien Tally.so Bénévoles -->
+                <a href="#ecrire-direct" class="btn-portail">M'inscrire comme bénévole</a>
             </div>
 
-            <!-- CARTE 3 : DEVENIR PARTENAIRE / PRIÈRE -->
-            <div class="card">
-                <div class="card-icon">🕊️</div>
-                <h3>Partenariat & Prière</h3>
-                <p>Vous êtes une paroisse, une entreprise ou vous souhaitez simplement nous confier une intention de prière.</p>
-                <a href="#formulaire-contact" class="btn-primary" style="margin-top: 15px; width: 100%; text-align: center; display: inline-block;">Nous écrire</a>
+            <!-- 3. PRIÈRE & CePEI -->
+            <div class="portail-card">
+                <div>
+                    <span style="font-size: 2rem;">🙏</span>
+                    <h3>Intention de Prière (CePEI)</h3>
+                    <p>Confiez une intention de prière, une épreuve familiale ou un projet concret à l'intercession de la <strong>Paroisse Jésus le Bon Berger</strong>.</p>
+                </div>
+                <a href="#ecrire-direct" class="btn-portail">Confier une intention</a>
+            </div>
+
+            <!-- 4. PARTENAIRES & DÉFIS -->
+            <div class="portail-card">
+                <div>
+                    <span style="font-size: 2rem;">🎬</span>
+                    <h3>Partenaires & Olympiades</h3>
+                    <p>Pour proposer un partenariat à la MEDIM, participer au Ciné-Club ou envoyer votre création aux Olympiades de la Parole.</p>
+                </div>
+                <a href="#ecrire-direct" class="btn-portail">Participer ou devenir partenaire</a>
             </div>
         </div>
+        <!-- FORMULAIRE DE MESSAGE DIRECT -->
+        <div id="ecrire-direct" class="form-container">
+            <h2 style="color: var(--bleu-nuit); margin-bottom: 10px;">✉️ Écrire directement à l'Association MEDIM</h2>
+            <p style="color: var(--texte-gris); margin-bottom: 25px;">Remplissez ce formulaire simple : votre message parviendra directement à notre secrétariat fraternel.</p>
 
-        <!-- FORMULAIRE FORMSPREE INTÉGRÉ -->
-        <div id="formulaire-contact" class="manifeste-box" style="margin-top: 50px; max-width: 700px; margin-left: auto; margin-right: auto;">
-            <h3 style="text-align: center; margin-bottom: 10px;">✍️ Écrire à l'équipe MEDIM</h3>
-            <p style="text-align: center; margin-bottom: 25px;">Remplissez les champs ci-dessous. Votre message nous parviendra directement.</p>
-
-            <form action="https://formspree.io/f/maeqpreb" method="POST" style="display: flex; flex-direction: column; gap: 15px;">
-                <div>
-                    <label for="nom" style="display: block; font-weight: bold; margin-bottom: 5px;">Votre nom ou prénom *</label>
-                    <input type="text" id="nom" name="nom" required placeholder="Ex : Jean Dupont" style="width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 5px; box-sizing: border-box;">
+            <!-- Remplacez VOTRE_ID_FORMSPREE par votre identifiant Formspree si vous en avez un -->
+            <form action="https://formspree.io" method="POST">
+                <div class="form-group">
+                    <label for="nom">Votre Nom et Prénom *</label>
+                    <input type="text" id="nom" name="nom" placeholder="Ex : Jean Dupont" required>
                 </div>
 
-                <div>
-                    <label for="email" style="display: block; font-weight: bold; margin-bottom: 5px;">Votre adresse email *</label>
-                    <input type="email" id="email" name="email" required placeholder="Ex : jean@exemple.com" style="width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 5px; box-sizing: border-box;">
+                <div class="form-group">
+                    <label for="contact-info">Votre Email ou Numéro WhatsApp *</label>
+                    <input type="text" id="contact-info" name="contact" placeholder="Pour que nous puissions vous répondre" required>
                 </div>
 
-                <div>
-                    <label for="telephone" style="display: block; font-weight: bold; margin-bottom: 5px;">Votre téléphone / WhatsApp (facultatif)</label>
-                    <input type="tel" id="telephone" name="telephone" placeholder="Ex : +229 00 00 00 00" style="width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 5px; box-sizing: border-box;">
+                <div class="form-group">
+                    <label for="pays">Ville et Pays *</label>
+                    <input type="text" id="pays" name="pays" placeholder="Ex : Parakou, Bénin / Paris, France..." required>
                 </div>
 
-                <div>
-                    <label for="objet" style="display: block; font-weight: bold; margin-bottom: 5px;">Objet de votre démarche *</label>
-                    <select id="objet" name="objet" required style="width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 5px; box-sizing: border-box; background-color: #fff;">
-                        <option value="Demande d'aide">🆘 Demander de l'aide</option>
-                        <option value="Devenir bénévole">🤝 Devenir bénévole (Éclaireur)</option>
-                        <option value="Partenariat">🏛️ Proposer un partenariat</option>
-                        <option value="Intention de prière">🕊️ Confier une intention de prière</option>
-                        <option value="Autre message">📬 Autre demande</option>
+                <div class="form-group">
+                    <label for="sujet">Objet de votre démarche *</label>
+                    <select id="sujet" name="sujet">
+                        <option value="Intention de priere CePEI">🙏 Confier une intention de prière ou un projet (CePEI)</option>
+                        <option value="Demande d'aide">🆘 Demander un accompagnement ou de l'aide</option>
+                        <option value="Devenir Eclaireur">🤝 Devenir Éclaireur bénévole</option>
+                        <option value="Olympiades / Cine-Club">🎬 Participer au Ciné-Club ou aux Olympiades</option>
+                        <option value="Partenariat / Autre">🌍 Proposer un partenariat ou autre question</option>
                     </select>
                 </div>
 
-                <div>
-                    <label for="message" style="display: block; font-weight: bold; margin-bottom: 5px;">Votre message *</label>
-                    <textarea id="message" name="message" rows="5" required placeholder="Écrivez votre message ici en toute confiance..." style="width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 5px; box-sizing: border-box;"></textarea>
+                <div class="form-group">
+                    <label for="message">Votre Message ou Intention de Prière *</label>
+                    <textarea id="message" name="message" rows="5" placeholder="Écrivez ici librement et en toute confiance..." required></textarea>
                 </div>
 
-                <button type="submit" class="btn-primary" style="padding: 12px 20px; border: none; cursor: pointer; font-size: 1rem; width: 100%;">Envoyer mon message</button>
+                <button type="submit" class="btn-primary" style="border: none; cursor: pointer; width: 100%; font-size: 1.05rem;">Envoyer mon message à la MEDIM</button>
             </form>
         </div>
 
-        <!-- COORDONNÉES DIRECTES -->
-        <div class="manifeste-box" style="margin-top: 30px; text-align: center;">
-            <h3>📬 Échange Direct & Fraternel</h3>
-            <p>Vous préférez nous écrire directement par courrier électronique ? Notre secrétariat fraternel vous répond dans les meilleurs délais.</p>
-            <p style="margin-top: 10px;"><strong>Email officiel :</strong> contact@eclaireursdecommunion.org</p>
-        </div>
-    </section>
+    </main>
 
     <!-- PIED DE PAGE -->
     <footer>
-        <p><strong>🕊 Éclaireurs de Communion</strong> — Une œuvre portée par l'association <strong>MEDIM</strong> (Mission d'Entraide La Divine Miséricorde) avec le slogan Donner Aux Suivants pour la Paix.</p>
+        <p><strong>🕊 Éclaireurs de Communion</strong> — Une œuvre portée par l'association <strong>MEDIM</strong> (Mission d'Entraide La Divine Miséricorde).</p>
         <div class="footer-links">
             <a href="medim.html">Identité & Mentions légales</a>
             <a href="devenir-eclaireur.html">Charte Universelle</a>
@@ -126,22 +217,6 @@
         </div>
         <p style="font-size: 0.85rem; margin-top: 15px; opacity: 0.7;">© 2026 Éclaireurs de Communion — Tous droits réservés.</p>
     </footer>
-            <!-- SCRIPT GOOGLE TRADUCTION STANDARD -->
-    <script type="text/javascript">
-        function googleTranslateElementInit() {
-            new google.translate.TranslateElement({
-                pageLanguage: 'fr',
-                includedLanguages: 'fr,en,ru,iw,es,ar,pt',
-                autoDisplay: false
-            }, 'google_translate_element');
-        }
-    </script>
-    <script type="text/javascript" src="https://google.com"></script>
-</body>
-
-
-</body>
-</html>
 
 </body>
 </html>
