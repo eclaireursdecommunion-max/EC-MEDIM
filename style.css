@@ -1,13 +1,11 @@
-
-css
 /* --- CHARTE GRAPHIQUE : BLEU NUIT, OR & LUMIÈRE --- */
 :root {
-    :root {
     --bleu-nuit: #1a2a4a;
     --bleu-doux: #2b4c7e;
     --or-lumiere: #d4af37;
     --blanc: #ffffff;
     --fond-page: #f8fafc;
+    --texte-principal: #1e293b;
     --texte-gris: #334155;
 }
 
@@ -22,6 +20,7 @@ body {
     background-color: var(--fond-page);
     color: var(--texte-principal);
     line-height: 1.6;
+    top: 0px !important;
 }
 
 /* --- MENU PRINCIPAL --- */
@@ -94,40 +93,37 @@ nav a:hover, nav a.active {
     transform: translateY(-2px);
 }
 
-/* --- SECTION HERO (BANNIÈRE D'ACCUEIL) --- */
-.hero {
-    background: linear-gradient(135deg, var(--bleu-nuit) 0%, var(--bleu-doux) 100%);
-    color: var(--blanc);
+/* --- BANNIÈRES (ACCUEIL & PAGES INTÉRIEURES) --- */
+.hero,
+.page-banner {
+    background: linear-gradient(135deg, var(--bleu-nuit) 0%, var(--bleu-doux) 100%) !important;
+    color: var(--blanc) !important;
     text-align: center;
-    padding: 80px 20px;
+    padding: 70px 20px;
     border-bottom: 4px solid var(--or-lumiere);
 }
 
-.hero h1 {
-    font-size: 2.5rem;
-    margin-bottom: 20px;
+.hero h1,
+.page-banner h1 {
+    font-size: 2.3rem;
+    margin-bottom: 16px;
     max-width: 850px;
     margin-left: auto;
     margin-right: auto;
+    color: #ffffff !important;
+    display: block !important;
+    visibility: visible !important;
 }
 
-.hero {
-    background: linear-gradient(135deg, var(--bleu-nuit) 0%, var(--bleu-doux) 100%);
-    color: var(--blanc);
-    text-align: center;
-    padding: 80px 20px;
-    border-bottom: 4px solid var(--or-lumiere);
-}
-
-.hero p {
+.hero p,
+.page-banner p {
     font-size: 1.15rem;
-    max-width: 700px;
-    margin: 0 auto 30px auto;
-     color: #e2e8f0 !important;
+    max-width: 720px;
+    margin: 0 auto 25px auto;
+    color: #f1f5f9 !important;
     opacity: 1 !important;
     visibility: visible !important;
     display: block !important;
-
 }
 
 .hero-buttons {
@@ -138,36 +134,38 @@ nav a:hover, nav a.active {
 }
 
 /* --- BOUTONS GÉNÉRAUX --- */
-.btn-primary {
-    background-color: var(--or-lumiere);
-    color: var(--bleu-nuit);
-    padding: 14px 28px;
-    border-radius: 6px;
-    text-decoration: none;
-    font-weight: bold;
-    display: inline-block;
+.btn-primary,
+.hero .btn-primary {
+    background-color: var(--or-lumiere) !important;
+    color: var(--bleu-nuit) !important;
+    padding: 13px 26px !important;
+    border-radius: 6px !important;
+    text-decoration: none !important;
+    font-weight: bold !important;
+    display: inline-block !important;
     transition: 0.3s;
 }
 
-.btn-primary:hover {
-    background-color: #e5c158;
+.btn-primary:hover,
+.hero .btn-primary:hover {
+    background-color: #e5c158 !important;
 }
 
 .btn-secondary {
-    background-color: transparent;
-    color: var(--blanc);
-    border: 2px solid var(--or-lumiere);
-    padding: 12px 26px;
-    border-radius: 6px;
-    text-decoration: none;
-    font-weight: bold;
-    display: inline-block;
+    background-color: transparent !important;
+    color: #ffffff !important;
+    border: 2px solid var(--or-lumiere) !important;
+    padding: 12px 24px !important;
+    border-radius: 6px !important;
+    text-decoration: none !important;
+    font-weight: bold !important;
+    display: inline-block !important;
     transition: 0.3s;
 }
 
 .btn-secondary:hover {
-    background-color: var(--or-lumiere);
-    color: var(--bleu-nuit);
+    background-color: var(--or-lumiere) !important;
+    color: var(--bleu-nuit) !important;
 }
 
 /* --- CONTENEURS & SECTIONS --- */
@@ -265,6 +263,10 @@ nav a:hover, nav a.active {
     margin-bottom: 15px;
 }
 
+.entraide-banner p {
+    color: #f1f5f9 !important;
+}
+
 /* --- PIED DE PAGE --- */
 footer {
     background-color: #091322;
@@ -289,37 +291,7 @@ footer {
     text-decoration: underline;
 }
 
-/* --- ADAPTATION MOBILE --- */
-@media (max-width: 768px) {
-    .hero h1 { font-size: 1.9rem; }
-    .nav-container { flex-direction: column; }
-    nav ul { justify-content: center; gap: 12px; }
-}
-
-/* CORRECTION DE LISIBILITÉ GLOBALE (BANNIÈRES ET BOUTONS) */
-.hero h1,
-.hero p {
-    color: #ffffff !important;
-    opacity: 1 !important;
-}
-
-.btn-primary,
-.hero .btn-primary {
-    background-color: var(--or-lumiere) !important;
-    color: var(--bleu-nuit) !important;
-    font-weight: bold !important;
-    display: inline-block;
-    padding: 12px 20px;
-    border-radius: 6px;
-    text-decoration: none;
-}
-
-.btn-primary:hover,
-.hero .btn-primary:hover {
-    background-color: #e5c158 !important;
-}
-
-/* --- SÉLECTEUR DE LANGUE GOOGLE TRADUCTION FIABLE --- */
+/* --- SÉLECTEUR DE LANGUE GOOGLE TRADUCTION --- */
 .lang-box {
     display: flex;
     align-items: center;
@@ -355,42 +327,10 @@ footer {
     display: none !important;
 }
 
-body {
-    top: 0px !important;
-}
-
-/* CORRECTION BOUTONS SECONDAIRES ET TITRE ACCUEIL */
-.hero {
-    background: linear-gradient(135deg, #0f1e36 0%, #1d3557 100%) !important;
-    color: #ffffff !important;
-}
-
-.hero h1 {
-    color: #ffffff !important;
-    display: block !important;
-    visibility: visible !important;
-}
-
-.btn-secondary {
-    background-color: transparent !important;
-    color: #ffffff !important;
-    border: 2px solid #d4af37 !important;
-    padding: 12px 24px !important;
-    border-radius: 6px !important;
-    font-weight: bold !important;
-    text-decoration: none !important;
-    display: inline-block !important;
-}
-/* Pour rendre visibles les sous-titres sous les grands titres */
-.hero p {
-  color: #ffffff !important; /* Mettez #222222 si le fond est blanc/clair */
-  opacity: 1 !important;
-  visibility: visible !important;
-  display: block !important;
-}
-
-
-.btn-secondary:hover {
-    background-color: #d4af37 !important;
-    color: #0f1e36 !important;
+/* --- ADAPTATION MOBILE --- */
+@media (max-width: 768px) {
+    .hero h1,
+    .page-banner h1 { font-size: 1.9rem; }
+    .nav-container { flex-direction: column; }
+    nav ul { justify-content: center; gap: 12px; }
 }
