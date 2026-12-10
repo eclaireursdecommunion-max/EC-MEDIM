@@ -2,14 +2,13 @@
 css
 /* --- CHARTE GRAPHIQUE : BLEU NUIT, OR & LUMIÈRE --- */
 :root {
-    --bleu-nuit: #0f1e36;
-    --bleu-doux: #1d3557;
+    :root {
+    --bleu-nuit: #1a2a4a;
+    --bleu-doux: #2b4c7e;
     --or-lumiere: #d4af37;
-    --or-clair: #f4e8c1;
-    --fond-page: #f9fafb;
     --blanc: #ffffff;
-    --texte-principal: #2b303a;
-    --texte-gris: #5a6577;
+    --fond-page: #f8fafc;
+    --texte-gris: #334155;
 }
 
 * {
@@ -124,7 +123,7 @@ nav a:hover, nav a.active {
     font-size: 1.15rem;
     max-width: 700px;
     margin: 0 auto 30px auto;
-     color: #334155 !important;
+     color: #e2e8f0 !important;
     opacity: 1 !important;
     visibility: visible !important;
     display: block !important;
