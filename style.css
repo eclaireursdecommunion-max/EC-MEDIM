@@ -372,6 +372,14 @@ body {
     text-decoration: none !important;
     display: inline-block !important;
 }
+/* Pour rendre visibles les sous-titres sous les grands titres */
+.hero p {
+  color: #ffffff !important; /* Mettez #222222 si le fond est blanc/clair */
+  opacity: 1 !important;
+  visibility: visible !important;
+  display: block !important;
+}
+
 
 .btn-secondary:hover {
     background-color: #d4af37 !important;
