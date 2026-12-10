@@ -112,12 +112,22 @@ nav a:hover, nav a.active {
     margin-right: auto;
 }
 
+.hero {
+    background: linear-gradient(135deg, var(--bleu-nuit) 0%, var(--bleu-doux) 100%);
+    color: var(--blanc);
+    text-align: center;
+    padding: 80px 20px;
+    border-bottom: 4px solid var(--or-lumiere);
+}
+
 .hero p {
     font-size: 1.15rem;
     max-width: 700px;
     margin: 0 auto 30px auto;
-    color: #1a2a4a !important;
-}
+    color: #e2e8f0 !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    display: block !important;
 
 }
 
