@@ -102,6 +102,10 @@
                     <li><a href="boutique.html">Boutique</a></li>
                     <li><a href="contact.html" class="active">Contact</a></li>
                     <li><a href="don.html" class="btn-don-menu">🤍 FAIRE UN DON</a></li>
+                    <li class="lang-box">
+                        <span>🌍</span>
+                        <div id="google_translate_element"></div>
+                    </li>
                 </ul>
             </nav>
         </div>
@@ -127,7 +131,6 @@
                     <h3>Demander de l'Aide</h3>
                     <p>Vous traversez une difficulté matérielle, un isolement ou vous avez besoin d'un accompagnement administratif ? Signalez-le en toute confidentialité.</p>
                 </div>
-                <!-- Remplacez #ecrire-direct par votre lien Tally.so Demande d'aide -->
                 <a href="#ecrire-direct" class="btn-portail">Accéder au formulaire d'aide</a>
             </div>
 
@@ -138,7 +141,6 @@
                     <h3>Devenir Éclaireur</h3>
                     <p>Vous souhaitez devenir Sentinelle dans votre quartier, Bâtisseur par vos talents ou Ambassadeur dans votre pays ? Rejoignez nos équipes.</p>
                 </div>
-                <!-- Remplacez #ecrire-direct par votre lien Tally.so Bénévoles -->
                 <a href="#ecrire-direct" class="btn-portail">M'inscrire comme bénévole</a>
             </div>
 
@@ -167,7 +169,6 @@
             <h2 style="color: var(--bleu-nuit); margin-bottom: 10px;">✉️ Écrire directement à l'Association MEDIM</h2>
             <p style="color: var(--texte-gris); margin-bottom: 25px;">Remplissez ce formulaire simple : votre message parviendra directement à notre secrétariat fraternel.</p>
 
-            <!-- Remplacez VOTRE_ID_FORMSPREE par votre identifiant Formspree si vous en avez un -->
             <form action="https://formspree.io/f/maeqpreb" method="POST">
                 <div class="form-group">
                     <label for="nom">Votre Nom et Prénom *</label>
@@ -185,22 +186,24 @@
                 </div>
 
                 <div class="form-group">
-                    <label for="sujet">Objet de votre démarche *</label>
-                    <select id="sujet" name="sujet">
-                        <option value="Intention de priere CePEI">🙏 Confier une intention de prière ou un projet (CePEI)</option>
-                        <option value="Demande d'aide">🆘 Demander un accompagnement ou de l'aide</option>
-                        <option value="Devenir Eclaireur">🤝 Devenir Éclaireur bénévole</option>
-                        <option value="Olympiades / Cine-Club">🎬 Participer au Ciné-Club ou aux Olympiades</option>
-                        <option value="Partenariat / Autre">🌍 Proposer un partenariat ou autre question</option>
+                    <label for="objet">Objet de votre démarche *</label>
+                    <select id="objet" name="objet" required>
+                        <option value="aide">🆘 Demander de l'aide ou un accompagnement</option>
+                        <option value="benevole">🤝 Devenir Éclaireur / Bénévole</option>
+                        <option value="priere">🙏 Confier une intention de prière (CePEI)</option>
+                        <option value="partenaire">🎬 Partenariat / Ciné-Club / Olympiades</option>
+                        <option value="autre">✉️ Autre message fraternel</option>
                     </select>
                 </div>
 
                 <div class="form-group">
-                    <label for="message">Votre Message ou Intention de Prière *</label>
-                    <textarea id="message" name="message" rows="5" placeholder="Écrivez ici librement et en toute confiance..." required></textarea>
+                    <label for="message">Votre Message *</label>
+                    <textarea id="message" name="message" rows="5" placeholder="Écrivez ici votre demande, votre intention de prière ou votre proposition..." required></textarea>
                 </div>
 
-                <button type="submit" class="btn-primary" style="border: none; cursor: pointer; width: 100%; font-size: 1.05rem;">Envoyer mon message à la MEDIM</button>
+                <button type="submit" class="btn-primary" style="border: none; cursor: pointer; width: 100%; font-size: 1.05rem;">
+                    🕊️ Envoyer mon message à la MEDIM
+                </button>
             </form>
         </div>
 
@@ -217,6 +220,17 @@
         </div>
         <p style="font-size: 0.85rem; margin-top: 15px; opacity: 0.7;">© 2026 Éclaireurs de Communion — Tous droits réservés.</p>
     </footer>
+
+    <!-- SCRIPT GOOGLE TRADUCTION (TOUTES LES LANGUES) -->
+    <script type="text/javascript">
+        function googleTranslateElementInit() {
+            new google.translate.TranslateElement({
+                pageLanguage: 'fr',
+                autoDisplay: false
+            }, 'google_translate_element');
+        }
+    </script>
+    <script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
 
 </body>
 </html>
