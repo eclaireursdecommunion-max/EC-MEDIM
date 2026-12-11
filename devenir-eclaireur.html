@@ -1,5 +1,5 @@
-
- <!DOCTYPE html>
+html
+<!DOCTYPE html>
 <html lang="fr">
 <head>
     <meta charset="UTF-8">
@@ -38,7 +38,7 @@
 
         .niveau-badge {
             display: inline-block;
-            background-color: var(--or-clair);
+            background-color: #fef3c7;
             color: var(--bleu-nuit);
             font-weight: bold;
             font-size: 0.85rem;
@@ -62,6 +62,10 @@
                     <li><a href="boutique.html">Boutique</a></li>
                     <li><a href="contact.html">Contact</a></li>
                     <li><a href="don.html" class="btn-don-menu">🤍 FAIRE UN DON</a></li>
+                    <li class="lang-box">
+                        <span>🌍</span>
+                        <div id="google_translate_element"></div>
+                    </li>
                 </ul>
             </nav>
         </div>
@@ -142,6 +146,17 @@
         </div>
         <p style="font-size: 0.85rem; margin-top: 15px; opacity: 0.7;">© 2026 Éclaireurs de Communion — Tous droits réservés.</p>
     </footer>
+
+    <!-- SCRIPT GOOGLE TRADUCTION (TOUTES LES LANGUES) -->
+    <script type="text/javascript">
+        function googleTranslateElementInit() {
+            new google.translate.TranslateElement({
+                pageLanguage: 'fr',
+                autoDisplay: false
+            }, 'google_translate_element');
+        }
+    </script>
+    <script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
 
 </body>
 </html>
