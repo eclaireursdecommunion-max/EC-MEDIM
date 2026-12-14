@@ -18,14 +18,10 @@
         .etapes-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; margin-top: 1.5rem; }
         .etape-card { background: rgba(255, 255, 255, 0.04); border: 1px solid rgba(212, 175, 55, 0.3); border-radius: 10px; padding: 1.5rem; }
         .etape-card h3 { color: #d4af37; margin-top: 0; }
-        .tarif-box { background: rgba(212, 175, 55, 0.08); border: 1px solid #d4af37; border-radius: 12px; padding: 2rem; margin: 2rem 0; }
-        .tarif-prix { font-size: 1.6rem; font-weight: bold; color: #d4af37; margin: 0.5rem 0 1rem; }
+        .tarif-box { background: rgba(212, 175, 55, 0.08); border: 1px solid #d4af37; border-radius: 12px; padding: 2rem; margin: 1.5rem 0; }
         .tarif-colonnes { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.5rem; margin-top: 1rem; }
-        .form-pelerinage { background: rgba(255, 255, 255, 0.04); border: 1px solid rgba(212, 175, 55, 0.35); border-radius: 12px; padding: 2rem; }
-        .form-group { margin-bottom: 1.2rem; }
-        .form-group label { display: block; margin-bottom: 0.4rem; font-weight: bold; color: #f5f5f5; }
-        .form-group input, .form-group select, .form-group textarea { width: 100%; padding: 0.75rem; border-radius: 6px; border: 1px solid rgba(212, 175, 55, 0.4); background: #0d1b2a; color: #ffffff; font-size: 1rem; box-sizing: border-box; }
-        .btn-or { display: inline-block; background-color: #d4af37; color: #0a192f; font-weight: bold; padding: 0.9rem 1.8rem; border: none; border-radius: 8px; cursor: pointer; font-size: 1.05rem; text-decoration: none; }
+        .btn-or { display: inline-block; background-color: #d4af37; color: #0a192f; font-weight: bold; padding: 0.9rem 1.8rem; border: none; border-radius: 8px; cursor: pointer; font-size: 1.05rem; text-decoration: none; margin: 0.4rem; }
+        .btn-outline { display: inline-block; border: 2px solid #d4af37; color: #d4af37; font-weight: bold; padding: 0.8rem 1.6rem; border-radius: 8px; text-decoration: none; margin: 0.4rem; }
     </style>
 </head>
 <body>
@@ -41,23 +37,25 @@
                 <li><a href="boutique.html">Boutique</a></li>
                 <li><a href="contact.html">Contact</a></li>
                 <li><a href="don.html" class="btn-don">🤍 FAIRE UN DON</a></li>
-          <li class="lang-box">
-                        <span>🌍</span>
-                        <div id="google_translate_element"></div>
+                <li style="display: flex; align-items: center; gap: 5px;">
+                    <span>🌍</span>
+                    <div id="google_translate_element"></div>
+                </li>
             </ul>
         </nav>
     </header>
-    <section class="pelerinage-hero">
-        <h1>✝ Pèlerinage en Terre Sainte (Israël)</h1>
+        <section class="pelerinage-hero">
+        <h1>✝ Pèlerinage International en Terre Sainte (Israël)</h1>
         <p><em>« Marcher sur les pas du Christ pour raviver notre foi »</em></p>
-        <p>Une retraite spirituelle de <strong>9 jours / 8 nuits</strong> au départ de Cotonou, organisée par les <strong>Éclaireurs de Communion (MEDIM)</strong>.</p>
+        <p>Une retraite spirituelle de <strong>9 jours / 8 nuits</strong> ouverte aux pèlerins du monde entier, organisée par les <strong>Éclaireurs de Communion (MEDIM)</strong>.</p>
         <br>
-        <a href="#preinscription" class="btn-or">Je me pré-inscris maintenant</a>
+        <a href="#preinscription" class="btn-or">Je me pré-inscris</a>
+        <a href="contact.html" class="btn-outline">Nous contacter</a>
     </section>
 
     <section class="pelerinage-section">
         <h2>1. Une démarche spirituelle au cœur de l'Évangile</h2>
-        <p>Partir en Terre Sainte n’est pas un simple voyage touristique : c’est une <strong>retraite spirituelle vivante</strong> au cœur du « Cinquième Évangile ». Accompagnés par un prêtre et un guide chrétien francophone, vous vivrez des temps forts de prière et d'Eucharistie :</p>
+        <p>Partir en Terre Sainte n’est pas un simple voyage touristique : c’est une <strong>retraite spirituelle vivante</strong> au cœur du « Cinquième Évangile ». Accompagnés par un prêtre et un guide chrétien francophone, vous vivrez des temps forts de prière, d'Eucharistie et de communion fraternelle :</p>
         <ul>
             <li><strong>Contempler les lieux saints</strong> où Jésus a vécu, enseigné, souffert et ressuscité.</li>
             <li><strong>Célébrer la messe quotidienne</strong> dans les grands sanctuaires (Nazareth, Galilée, Bethléem, Jérusalem).</li>
@@ -66,92 +64,71 @@
     </section>
 
     <section class="pelerinage-section">
-        <h2>2. Les grandes étapes du parcours (9 jours / 8 nuits)</h2>
+        <h2>2. Le planning détaillé du parcours (9 jours / 8 nuits)</h2>
         <div class="etapes-grid">
             <div class="etape-card">
                 <h3>🌿 Jours 1 à 3 : La Galilée</h3>
-                <p>Arrivée à Tel-Aviv et route vers <strong>Nazareth</strong> (Basilique de l’Annonciation) et <strong>Cana</strong>. Traversée du <strong>Lac de Tibériade</strong>, Mont des Béatitudes, Tabgha et Capharnaüm.</p>
+                <p><strong>Jour 1 :</strong> Accueil à l'aéroport international Ben Gourion (Tel-Aviv) et transfert vers la Galilée.</p>
+                <p><strong>Jour 2 :</strong> <strong>Nazareth</strong> (Basilique de l’Annonciation, église Saint-Joseph) et <strong>Cana</strong>.</p>
+                <p><strong>Jour 3 :</strong> Traversée du <strong>Lac de Tibériade</strong>, Mont des Béatitudes, Tabgha et Capharnaüm.</p>
             </div>
             <div class="etape-card">
                 <h3>💧 Jours 4 et 5 : Le Jourdain & le Désert</h3>
-                <p>Ascension du <strong>Mont Thabor</strong> (Transfiguration), descente vers <strong>Qasr el-Yahud</strong> (baptême dans le Jourdain), arrêt à <strong>Jéricho</strong> et détente à la <strong>Mer Morte</strong>.</p>
+                <p><strong>Jour 4 :</strong> Ascension du <strong>Mont Thabor</strong> (Transfiguration) et descente vers <strong>Qasr el-Yahud</strong> pour le renouvellement du baptême dans le Jourdain.</p>
+                <p><strong>Jour 5 :</strong> Découverte de <strong>Jéricho</strong>, passage à la <strong>Mer Morte</strong> et montée spirituelle vers Jérusalem.</p>
             </div>
             <div class="etape-card">
                 <h3>✝ Jours 6 à 9 : Bethléem & Jérusalem</h3>
-                <p>Basilique de la Nativité à <strong>Bethléem</strong>, Ein Karem, <strong>Mont des Oliviers</strong>, Gethsémani, Cénacle, Chemin de Croix (Via Dolorosa), <strong>Saint-Sépulcre</strong> et Emmaüs.</p>
+                <p><strong>Jour 6 :</strong> Basilique de la Nativité et Champ des Bergers à <strong>Bethléem</strong>, puis visite d'Ein Karem.</p>
+                <p><strong>Jour 7 :</strong> <strong>Mont des Oliviers</strong>, Jardin de Gethsémani et Cénacle.</p>
+                <p><strong>Jours 8 & 9 :</strong> Chemin de Croix (Via Dolorosa), <strong>Basilique du Saint-Sépulcre</strong>, Mur des Lamentations, messe d'envoi à Emmaüs et vol retour.</p>
             </div>
         </div>
     </section>
-    <section class="pelerinage-section">
-        <h2>3. Tarif estimatif et prestations incluses</h2>
+        <section class="pelerinage-section">
+        <h2>3. Organisation, tarifs et modalités de départ</h2>
         <div class="tarif-box">
-            <div>Budget estimatif par personne (départ de Cotonou) :</div>
-            <div class="tarif-prix">À partir de 1 550 000 FCFA</div>
-            <p><small><em>Tarif indicatif basé sur un groupe de 30 pèlerins, susceptible d'ajustement selon les dates exactes et la taille du groupe. Paiement échelonné en 3 tranches.</em></small></p>
+            <p>Ce pèlerinage est ouvert aux participants de <strong>tous les pays</strong>. Les tarifs exacts (forfait terrestre en Terre Sainte et options de vol selon votre pays de départ) ainsi que le calendrier définitif sont communiqués directement sur WhatsApp dès la constitution du groupe.</p>
 
             <div class="tarif-colonnes">
                 <div>
-                    <h4>✅ Ce prix comprend :</h4>
+                    <h4>✅ Prestations prévues sur place :</h4>
                     <ul>
-                        <li>Le billet d'avion A/R (Cotonou – Tel-Aviv)</li>
-                        <li>L'hébergement en chambre double (hôtels 3★/4★ ou maisons religieuses)</li>
-                        <li>La <strong>pension complète</strong> (3 repas par jour)</li>
-                        <li>Le transport en autocar grand tourisme climatisé</li>
-                        <li>Un guide chrétien francophone et les entrées des sites</li>
-                        <li>Les frais de visa de groupe et l'assurance voyage</li>
+                        <li>Accueil et transferts depuis l'aéroport de Tel-Aviv</li>
+                        <li>Hébergement en chambre double (hôtels 3★/4★ ou maisons religieuses)</li>
+                        <li><strong>Pension complète</strong> (petit-déjeuner, déjeuner, dîner)</li>
+                        <li>Transport en autocar grand tourisme climatisé</li>
+                        <li>Guide chrétien francophone et entrées des sites</li>
+                        <li>Réservation des célébrations dans les sanctuaires</li>
                     </ul>
                 </div>
                 <div>
-                    <h4>ℹ️ Non inclus :</h4>
+                    <h4>ℹ️ Préparation et informations :</h4>
                     <ul>
-                        <li>Les pourboires d'usage sur place (~50 000 FCFA)</li>
-                        <li>Le supplément chambre individuelle (sur demande)</li>
-                        <li>Les offrandes de messes et dépenses personnelles</li>
+                        <li>Passeport biométrique valide au moins 6 mois après la date de retour</li>
+                        <li>Assistance pour les formalités de visa et d'assurance voyage</li>
+                        <li>Possibilité de chambre individuelle (avec supplément)</li>
                     </ul>
-                    <p><strong>Formalités :</strong> Passeport biométrique valide au moins 6 mois après le retour.</p>
                 </div>
+            </div>
+
+            <div style="text-align: center; margin-top: 1.5rem;">
+                <a href="contact.html" class="btn-or">✉️ Nous contacter</a>
+                <a href="https://wa.me" target="_blank" rel="noopener noreferrer" class="btn-outline">💬 Écrire sur WhatsApp</a>
             </div>
         </div>
     </section>
-
-    <section class="pelerinage-section" id="preinscription">
-        <h2>4. Formulaire de pré-inscription (Sans engagement)</h2>
-        <p>Manifestez votre intérêt dès maintenant afin que nous puissions constituer le groupe et vous communiquer les dates précises de départ.</p>
-
-        <!-- Remplacez VOTRE_ID_FORMSPREE par votre identifiant Formspree -->
-        <form class="form-pelerinage" action="https://formspree.io" method="POST">
-            <input type="hidden" name="_subject" value="Nouvelle pré-inscription Pèlerinage Israël">
-
-            <div class="form-group">
-                <label for="nom">Nom et Prénoms (tels que sur le passeport) *</label>
-                <input type="text" id="nom" name="nom" required placeholder="Ex : KOFFI Jean-Marie">
-            </div>
-
-            <div class="form-group">
-                <label for="telephone">Téléphone / WhatsApp *</label>
-                <input type="tel" id="telephone" name="telephone" required placeholder="Ex : +229 01 93 77 36 33">
-            </div>
-
-            <div class="form-group">
-                <label for="email">Adresse E-mail</label>
-                <input type="email" id="email" name="email" placeholder="votre@email.com">
-            </div>
-
-            <div class="form-group">
-                <label for="paroisse">Paroisse ou Communauté d'origine</label>
-                <input type="text" id="paroisse" name="paroisse" placeholder="Ex : Paroisse Saint-Michel de Cotonou">
-            </div>
 
     <section class="pelerinage-section" id="preinscription">
         <h2>4. Formulaire de pré-inscription (Sans engagement)</h2>
         <div class="tarif-box" style="text-align: center;">
-            <p>Cliquez sur le bouton ci-dessous pour remplir le formulaire officiel de pré-inscription en ligne (2 minutes).</p>
+            <p>Enregistrez votre pré-inscription en ligne afin de rejoindre le groupe WhatsApp d'information et recevoir toutes les modalités pratiques dès l'ouverture officielle des départs.</p>
             <br>
-            <a href="https://tally.so/r/4a2G85" target="_blank" rel="noopener noreferrer" class="btn-or">
+            <a href="https://tally.so" target="_blank" rel="noopener noreferrer" class="btn-or">
                 ✍️ Remplir le formulaire de pré-inscription
             </a>
             <p style="margin-top: 1.5rem;">
-                Besoin d'un renseignement direct ? Contactez la coordination au <strong>+229 01 93 77 36 33</strong> (Appel / WhatsApp) ou à <strong>eclaireursdecommunion@gmail.com</strong>.
+                Coordination internationale : <strong>+229 01 93 77 36 33</strong> (Appel / WhatsApp) — <strong>eclaireursdecommunion@gmail.com</strong>
             </p>
         </div>
     </section>
@@ -167,16 +144,15 @@
         <p>© 2026 Éclaireurs de Communion — Tous droits réservés.</p>
     </footer>
 
-<!-- SCRIPT GOOGLE TRADUCTION STANDARD -->
+    <!-- Script Google Translate pour TOUTES les langues -->
     <script type="text/javascript">
         function googleTranslateElementInit() {
             new google.translate.TranslateElement({
-                pageLanguage: 'fr',
-                includedLanguages: 'fr,en,ru,iw,es,ar,pt',
-                autoDisplay: false
+                pageLanguage: 'fr'
             }, 'google_translate_element');
         }
     </script>
-    <script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>            
+    <script type="text/javascript" src="https://google.com"></script>
+
 </body>
 </html>
