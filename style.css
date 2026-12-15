@@ -334,3 +334,11 @@ footer {
     .nav-container { flex-direction: column; }
     nav ul { justify-content: center; gap: 12px; }
 }
+footer a {
+    color: #d4af37;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
