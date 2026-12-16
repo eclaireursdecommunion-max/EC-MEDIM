@@ -342,3 +342,20 @@ footer a {
 footer a:hover {
     text-decoration: underline;
 }
+footer {
+    text-align: center;
+    padding: 2rem 1rem;
+    border-top: 1px solid rgba(212, 175, 55, 0.3);
+    margin-top: 3rem;
+}
+
+footer a {
+    color: #d4af37;
+    text-decoration: none;
+    margin: 0 8px;
+}
+
+footer a:hover {
+    text-decoration: underline;
+    color: #ffffff;
+}
