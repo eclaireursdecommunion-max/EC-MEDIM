@@ -1,101 +1,82 @@
-
-
-  <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Éclaireurs de Communion - Statuts de l'association</title>
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Identité & Mentions légales — Éclaireurs de Communion (MEDIM)</title>
+    <link rel="icon" type="image/png" href="logo-medim.png">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .legal-hero {
+            text-align: center;
+            padding: 3rem 1.5rem;
+            background: linear-gradient(rgba(10, 25, 47, 0.92), rgba(10, 25, 47, 0.96));
+            border-bottom: 2px solid #d4af37;
+        }
+        .legal-hero h1 { color: #d4af37; margin-bottom: 0.6rem; }
+        .legal-section { max-width: 900px; margin: 2.5rem auto; padding: 0 1.5rem; line-height: 1.7; }
+        .legal-section h2 { color: #d4af37; border-left: 4px solid #d4af37; padding-left: 12px; margin-top: 2rem; }
+        .legal-box { background: rgba(255, 255, 255, 0.04); border: 1px solid rgba(212, 175, 55, 0.35); border-radius: 10px; padding: 1.5rem; margin-top: 1rem; }
+    </style>
 </head>
 <body>
 
-  <!-- EN-TÊTE MIS À JOUR -->
-  <header>
-  <div class="logo">🕊 Éclaireurs de Communion</div>
-  <button class="burger-btn" onclick="toggleMenu()">☰</button>
-  <nav id="main-nav">
-    <ul class="main-menu">
-      <li>
-        <a href="index.html">Accueil ▾</a>
-        <ul class="dropdown">
-          <li><a href="index.html#qui-sommes-nous">Qui sommes-nous ?</a></li>
-          <li><a href="actions.html">Nos Actions</a></li>
-          <li><a href="temoignages.html">Témoignages</a></li>
-          <li><a href="annonces.html">Annonces</a></li>
-        </ul>
-      </li>
-      <li><a href="benevoles.html">Bénévoles</a></li>
-      <li><a href="aide.html">Demander de l'aide</a></li>
-      <li>
-        <a href="partenaires.html">Soutenir ▾</a>
-        <ul class="dropdown">
-          <li><a href="partenaires.html">Devenir partenaire</a></li>
-          <li><a href="don.html">Faire un don</a></li>
-          <li><a href="boutique-solidaire.html">Boutique solidaire</a></li>
-        </ul>
-      </li>
-      <li>
-        <a href="actions.html">Nos Actions ▾</a>
-        <ul class="dropdown">
-          <li><a href="actions.html#jeunes-familles">Jeunes & Familles</a></li>
-          <li><a href="actions.html#seniors">Soutien aux Seniors</a></li>
-          <li><a href="actions.html#entraide">Entraide Globale</a></li>
-        </ul>
-      </li>
-      <li>
-        <a href="temoignages.html">Témoignages ▾</a>
-        <ul class="dropdown">
-          <li><a href="temoignages.html#beneficiaires">Paroles de bénéficiaires</a></li>
-          <li><a href="temoignages.html#benevoles">Récits de bénévoles</a></li>
-        </ul>
-      </li>
-      <li><a href="annonces.html">Annonces</a></li>
-      <li>
-        <a href="contact.html">Contact ▾</a>
-        <ul class="dropdown">
-          <li><a href="contact.html?sujet=aide">Demander de l'aide</a></li>
-          <li><a href="contact.html?sujet=benevole">Devenir bénévole</a></li>
-          <li><a href="contact.html?sujet=partenaire">Devenir partenaire</a></li>
-          <li><a href="contact.html?sujet=autre">Suggestion / Poser un problème</a></li>
-        </ul>
-      </li>
-    </ul>
-  </nav>
-  <div class="language-selector">
-    <span>Langue :</span>
-    <div id="google_translate_element"></div>
-  </div>
-</header>
+    <header>
+        <nav>
+            <a href="index.html" class="logo" style="display: inline-flex; align-items: center; gap: 10px;">
+                <img src="logo-medim.png" alt="Logo Officiel MEDIM" style="height: 45px; width: 45px; object-fit: contain; background: #ffffff; border-radius: 50%; padding: 2px;">
+                <span>Éclaireurs de Communion</span>
+            </a>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="medim.html">Qui sommes-nous ? (MEDIM)</a></li>
+                <li><a href="devenir-eclaireur.html">Devenir Éclaireur</a></li>
+                <li><a href="predications.html">Prédications</a></li>
+                <li><a href="reconciliation.html">Réconciliation</a></li>
+                <li><a href="pelerinage.html">Pèlerinage Israël</a></li>
+                <li><a href="boutique.html">Boutique</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="don.html" class="btn-don">🤍 FAIRE UN DON</a></li>
+                <li style="display: flex; align-items: center; gap: 5px;">
+                    <span>🌍</span>
+                    <div id="google_translate_element"></div>
+                </li>
+            </ul>
+        </nav>
+    </header>
 
-  <!-- CONTENU PRINCIPAL -->
-  <main>
-    <h1>Statuts de l'association</h1>
-    <p>Résumé des dispositions statutaires régissant le fonctionnement de l'initiative <strong>Éclaireurs de Communion</strong>.</p>
-
-    <section class="card">
-      <h2>Article 1 — Dénomination</h2>
-      <p>Il est fondé entre les adhérents aux présents statuts une association à but non lucratif dénommée <strong>« Éclaireurs de Communion »</strong>.</p>
+    <section class="legal-hero">
+        <h1>📜 Identité & Mentions Légales</h1>
+        <p>Transparence, cadre associatif et protection des données de notre plateforme</p>
     </section>
 
-    <section class="card">
-      <h2>Article 2 — Objet social</h2>
-      <p>L'association a pour objet de lutter contre l'isolement social, de renforcer la solidarité locale et d'accompagner les jeunes, les familles et les seniors à travers des actions d'entraide fraternelles, éducatives, numériques et matérielles.</p>
+    <section class="legal-section">
+        <h2>1. Identité de l'association porteuse</h2>
+        <div class="legal-box">
+            <p><strong>Dénomination officielle :</strong> Mission d'Entraide La Divine Miséricorde (MEDIM)</p>
+            <p><strong>Mouvement et plateforme :</strong> Éclaireurs de Communion</p>
+            <p><strong>Devise :</strong> <em>« Donner Aux Suivants pour la Paix »</em></p>
+            <p><strong>Objet social :</strong> Lutte contre l'isolement humain et spirituel, entraide communautaire, médiation familiale, accompagnement des jeunes, des familles et des personnes âgées vulnérables, et organisation d'œuvres de solidarité et de pèlerinages.</p>
+            <p><strong>Siège de coordination :</strong> République du Bénin (Pahou / Cotonou) — Rayonnement international.</p>
+            <p><strong>Contact officiel :</strong> +229 01 93 77 36 33 | eclaireursdecommunion@gmail.com</p>
+        </div>
+
+        <h2>2. Hébergement et édition du site</h2>
+        <p>Le site <strong>www.eclaireursdecommunion.org</strong> est édité par l'équipe de coordination des Éclaireurs de Communion (MEDIM) et hébergé via la plateforme sécurisée <strong>GitHub Pages</strong> (GitHub, Inc.).</p>
+
+        <h2>3. Confidentialité et protection des données personnelles</h2>
+        <p>Conformément à notre éthique de bienveillance et de discrétion, les informations recueillies via nos formulaires d'écoute, de réconciliation, de bénévolat ou d'inscription (via Tally.so ou Formspree) sont <strong>strictement confidentielles</strong>.</p>
+        <ul>
+            <li>Elles sont utilisées uniquement par la cellule d'écoute et de coordination de la MEDIM pour répondre à vos demandes d'accompagnement.</li>
+            <li>Aucune donnée personnelle n'est jamais vendue, louée ou cédée à des tiers.</li>
+            <li>Vous disposez à tout moment d'un droit d'accès, de rectification ou de suppression de vos informations en écrivant à <strong>eclaireursdecommunion@gmail.com</strong>.</li>
+        </ul>
+
+        <h2>4. Propriété intellectuelle</h2>
+        <p>L'emblème officiel de la Mission d'Entraide La Divine Miséricorde (MEDIM), les textes, prédications et supports pédagogiques publiés sur ce site sont la propriété de l'association. Leur partage gratuit à des fins d'évangélisation, d'entraide et d'édification est encouragé sous réserve d'en mentionner la source (<em>eclaireursdecommunion.org</em>).</p>
     </section>
 
-    <section class="card">
-      <h2>Article 3 — Siège et durée</h2>
-      <p>La durée de l'association est illimitée. Le siège social peut être transféré par simple décision du bureau.</p>
-    </section>
-
-    <section class="card">
-      <h2>Article 4 — Ressources et transparence</h2>
-      <p>Les ressources de l'association se composent des dons manuels, des subventions publiques ou privées et du mécénat. L'ensemble des fonds est exclusivement affecté aux actions solidaires.</p>
-    </section>
-  </main>
-
-  <!-- PIED DE PAGE AVEC LIENS ACTIFS -->
-      <footer>
+    <footer>
         <div style="margin-bottom: 12px;">
             <img src="logo-medim.png" alt="Logo Officiel MEDIM" style="height: 55px; width: 55px; object-fit: contain; background: #ffffff; border-radius: 50%; padding: 3px; border: 2px solid #d4af37;">
         </div>
@@ -109,22 +90,12 @@
         <p>© 2026 Éclaireurs de Communion — Tous droits réservés.</p>
     </footer>
 
-  <script>
-    function toggleMenu() {
-      document.getElementById('main-nav').classList.toggle('active');
-    }
-  </script>
-  <script type="text/javascript">
-    function googleTranslateElementInit() {
-      new google.translate.TranslateElement({
-        pageLanguage: 'fr',
-        layout: google.translate.TranslateElement.InlineLayout.SIMPLE,
-        autoDisplay: false
-      }, 'google_translate_element');
-    }
-  </script>
-  <script type="text/javascript" src="https://google.com"></script>
+    <script type="text/javascript">
+        function googleTranslateElementInit() {
+            new google.translate.TranslateElement({ pageLanguage: 'fr' }, 'google_translate_element');
+        }
+    </script>
+    <script type="text/javascript" src="https://google.com"></script>
 
 </body>
 </html>
-
