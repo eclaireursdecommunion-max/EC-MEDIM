@@ -1,99 +1,105 @@
-
- <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Éclaireurs de Communion - Charte de bonne conduite</title>
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Charte Universelle — Éclaireurs de Communion (MEDIM)</title>
+    <link rel="icon" type="image/png" href="logo-medim.png">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .charte-hero {
+            text-align: center;
+            padding: 3rem 1.5rem;
+            background: linear-gradient(rgba(10, 25, 47, 0.92), rgba(10, 25, 47, 0.96));
+            border-bottom: 2px solid #d4af37;
+        }
+        .charte-hero h1 { color: #d4af37; margin-bottom: 0.6rem; }
+        .charte-section { max-width: 950px; margin: 2.5rem auto; padding: 0 1.5rem; line-height: 1.7; }
+        .article-card {
+            background: rgba(255, 255, 255, 0.04);
+            border-left: 4px solid #d4af37;
+            border-radius: 8px;
+            padding: 1.4rem 1.6rem;
+            margin-bottom: 1.3rem;
+        }
+        .article-card h3 { color: #d4af37; margin-top: 0; margin-bottom: 0.5rem; }
+        .btn-or { display: inline-block; background-color: #d4af37; color: #0a192f; font-weight: bold; padding: 0.9rem 1.8rem; border-radius: 8px; text-decoration: none; margin-top: 1rem; }
+    </style>
 </head>
 <body>
 
-  <!-- EN-TÊTE MIS À JOUR -->
-  <header>
-  <div class="logo">🕊 Éclaireurs de Communion</div>
-  <button class="burger-btn" onclick="toggleMenu()">☰</button>
-  <nav id="main-nav">
-    <ul class="main-menu">
-      <li>
-        <a href="index.html">Accueil ▾</a>
-        <ul class="dropdown">
-          <li><a href="index.html#qui-sommes-nous">Qui sommes-nous ?</a></li>
-          <li><a href="actions.html">Nos Actions</a></li>
-          <li><a href="temoignages.html">Témoignages</a></li>
-          <li><a href="annonces.html">Annonces</a></li>
-        </ul>
-      </li>
-      <li><a href="benevoles.html">Bénévoles</a></li>
-      <li><a href="aide.html">Demander de l'aide</a></li>
-      <li>
-        <a href="partenaires.html">Soutenir ▾</a>
-        <ul class="dropdown">
-          <li><a href="partenaires.html">Devenir partenaire</a></li>
-          <li><a href="don.html">Faire un don</a></li>
-          <li><a href="boutique-solidaire.html">Boutique solidaire</a></li>
-        </ul>
-      </li>
-      <li>
-        <a href="actions.html">Nos Actions ▾</a>
-        <ul class="dropdown">
-          <li><a href="actions.html#jeunes-familles">Jeunes & Familles</a></li>
-          <li><a href="actions.html#seniors">Soutien aux Seniors</a></li>
-          <li><a href="actions.html#entraide">Entraide Globale</a></li>
-        </ul>
-      </li>
-      <li>
-        <a href="temoignages.html">Témoignages ▾</a>
-        <ul class="dropdown">
-          <li><a href="temoignages.html#beneficiaires">Paroles de bénéficiaires</a></li>
-          <li><a href="temoignages.html#benevoles">Récits de bénévoles</a></li>
-        </ul>
-      </li>
-      <li><a href="annonces.html">Annonces</a></li>
-      <li>
-        <a href="contact.html">Contact ▾</a>
-        <ul class="dropdown">
-          <li><a href="contact.html?sujet=aide">Demander de l'aide</a></li>
-          <li><a href="contact.html?sujet=benevole">Devenir bénévole</a></li>
-          <li><a href="contact.html?sujet=partenaire">Devenir partenaire</a></li>
-          <li><a href="contact.html?sujet=autre">Suggestion / Poser un problème</a></li>
-        </ul>
-      </li>
-    </ul>
-  </nav>
-  <div class="language-selector">
-    <span>Langue :</span>
-    <div id="google_translate_element"></div>
-  </div>
-</header>
+    <header>
+        <nav>
+            <a href="index.html" class="logo" style="display: inline-flex; align-items: center; gap: 10px;">
+                <img src="logo-medim.png" alt="Logo Officiel MEDIM" style="height: 45px; width: 45px; object-fit: contain; background: #ffffff; border-radius: 50%; padding: 2px;">
+                <span>Éclaireurs de Communion</span>
+            </a>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="medim.html">Qui sommes-nous ? (MEDIM)</a></li>
+                <li><a href="devenir-eclaireur.html">Devenir Éclaireur</a></li>
+                <li><a href="predications.html">Prédications</a></li>
+                <li><a href="reconciliation.html">Réconciliation</a></li>
+                <li><a href="pelerinage.html">Pèlerinage Israël</a></li>
+                <li><a href="boutique.html">Boutique</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="don.html" class="btn-don">🤍 FAIRE UN DON</a></li>
+                <li style="display: flex; align-items: center; gap: 5px;">
+                    <span>🌍</span>
+                    <div id="google_translate_element"></div>
+                </li>
+            </ul>
+        </nav>
+    </header>
 
-  <!-- CONTENU PRINCIPAL -->
-  <main>
-    <h1>Charte de bonne conduite</h1>
-    <p>Chaque membre, bénévole ou partenaire des <strong>Éclaireurs de Communion</strong> s'engage à respecter ces principes fondamentaux lors de ses interventions.</p>
-
-    <section class="card">
-      <h2>1. Bienveillance, respect et dignité</h2>
-      <p>Chaque personne accompagnée est accueillie sans jugement, avec écoute et respect de son histoire, de ses convictions et de son intimité.</p>
+    <section class="charte-hero">
+        <h1>🕊 Charte Universelle des Éclaireurs de Communion</h1>
+        <p><em>« Donner Aux Suivants pour la Paix — Entraide communautaire, force efficace d'antipauvreté »</em></p>
     </section>
 
-    <section class="card">
-      <h2>2. Gratuité et désintéressement</h2>
-      <p>Toutes les actions d'entraide sont strictement bénévoles et gratuites. Aucun bénévole ne peut accepter de rémunération ou de don personnel de la part des bénéficiaires.</p>
+    <section class="charte-section">
+        <p>Tout bénévole, membre, partenaire ou sympathisant qui s'engage au sein des <strong>Éclaireurs de Communion (MEDIM)</strong> adhère aux sept (7) engagements fondamentaux suivants :</p>
+
+        <div class="article-card">
+            <h3>Article 1 — La dignité sacrée de chaque être humain</h3>
+            <p>Nous accueillons toute personne sans distinction d'origine, d'âge, de condition sociale ou de parcours. Celui qui souffre de l'isolement ou de la précarité n'est jamais traité comme un assisté, mais comme un frère ou une sœur digne de respect.</p>
+        </div>
+
+        <div class="article-card">
+            <h3>Article 2 — La gratuité du cœur</h3>
+            <p>L'écoute, l'accompagnement moral, la médiation familiale et la prière offerts par les Éclaireurs de Communion sont totalement gratuits. Nous avons reçu gratuitement, nous donnons gratuitement.</p>
+        </div>
+
+        <div class="article-card">
+            <h3>Article 3 — La discrétion et le secret absolu</h3>
+            <p>Les confidences, les ruptures familiales et les difficultés matérielles partagées par les personnes accompagnées restent strictement confidentielles. Nous protégeons l'honneur de chacun en refusant tout spectacle ou exposition publique des personnes aidées.</p>
+        </div>
+
+        <div class="article-card">
+            <h3>Article 4 — L'écoute bienveillante sans jugement</h3>
+            <p>Un Éclaireur ne condamne pas et ne fait pas la leçon : il écoute avec patience, apaise les tensions et aide chacun à retrouver l'espérance et le chemin de la réconciliation.</p>
+        </div>
+
+        <div class="article-card">
+            <h3>Article 5 — La chaîne du « Donner aux Suivants »</h3>
+            <p>Nous croyons que la paix se bâtit lorsque chaque personne relevée devient à son tour capable d'aider son prochain. Chacun s'engage à faire circuler le bien reçu autour de lui.</p>
+        </div>
+
+        <div class="article-card">
+            <h3>Article 6 — L'entraide concrète contre la pauvreté</h3>
+            <p>La foi et la fraternité s'expriment par des actes visibles : visites aux personnes isolées, soutien scolaire et orientation des jeunes, réconciliation des foyers et solidarité matérielle envers les plus vulnérables.</p>
+        </div>
+
+        <div class="article-card">
+            <h3>Article 7 — La communion et l'esprit de paix</h3>
+            <p>Les Éclaireurs de Communion œuvrent en harmonie avec les familles, les communautés chrétiennes et tous les artisans de bonne volonté pour faire reculer la division et bâtir une société fraternelle.</p>
+        </div>
+
+        <div style="text-align: center; margin-top: 2rem;">
+            <a href="devenir-eclaireur.html" class="btn-or">🤝 Adhérer à la Charte et Devenir Éclaireur</a>
+        </div>
     </section>
 
-    <section class="card">
-      <h2>3. Confidentialité absolue</h2>
-      <p>Les informations personnelles, situations familiales ou difficultés confiées aux bénévoles restent strictement confidentielles et ne sont jamais divulguées à des tiers.</p>
-    </section>
-
-    <section class="card">
-      <h2>4. Fiabilité et engagement</h2>
-      <p>Le bénévole s'engage à honorer les visites ou missions acceptées, et à prévenir rapidement l'équipe de coordination en cas d'imprévu.</p>
-    </section>
-  </main>
-
-  <!-- PIED DE PAGE AVEC LIENS ACTIFS -->
     <footer>
         <div style="margin-bottom: 12px;">
             <img src="logo-medim.png" alt="Logo Officiel MEDIM" style="height: 55px; width: 55px; object-fit: contain; background: #ffffff; border-radius: 50%; padding: 3px; border: 2px solid #d4af37;">
@@ -108,22 +114,12 @@
         <p>© 2026 Éclaireurs de Communion — Tous droits réservés.</p>
     </footer>
 
-  <script>
-    function toggleMenu() {
-      document.getElementById('main-nav').classList.toggle('active');
-    }
-  </script>
-  <script type="text/javascript">
-    function googleTranslateElementInit() {
-      new google.translate.TranslateElement({
-        pageLanguage: 'fr',
-        layout: google.translate.TranslateElement.InlineLayout.SIMPLE,
-        autoDisplay: false
-      }, 'google_translate_element');
-    }
-  </script>
-  <script type="text/javascript" src="https://google.com"></script>
+    <script type="text/javascript">
+        function googleTranslateElementInit() {
+            new google.translate.TranslateElement({ pageLanguage: 'fr' }, 'google_translate_element');
+        }
+    </script>
+    <script type="text/javascript" src="https://google.com"></script>
 
 </body>
 </html>
-
