@@ -198,13 +198,29 @@ CITATIONS_DONNER.push(
   "DONNER, c'est créer sa propre chance en favorisant celle des autres.",
   "DONNER, c'est faire confiance à l'avenir."
 );
-
 document.querySelectorAll('.banner').forEach((banner) => {
   const el = banner.querySelector('.citation-donner');
+  const compteur = banner.querySelector('.citation-compteur');
   if (!el || !CITATIONS_DONNER.length) return;
   const key = 'medim_citation_idx';
-  const prev = parseInt(localStorage.getItem(key) || '-1', 10);
-  const next = (isNaN(prev) ? 0 : prev + 1) % CITATIONS_DONNER.length;
-  localStorage.setItem(key, String(next));
-  el.textContent = '« ' + CITATIONS_DONNER[next] + ' »';
+  const total = CITATIONS_DONNER.length;
+
+  function afficher(delta) {
+    const saved = parseInt(localStorage.getItem(key) || '0', 10);
+    const base = isNaN(saved) ? 0 : saved;
+    const idx = ((base + delta) % total + total) % total;
+    localStorage.setItem(key, String(idx));
+    el.textContent = '« ' + CITATIONS_DONNER[idx] + ' »';
+    if (compteur) {
+      compteur.textContent = (idx + 1) + ' / ' + total;
+    }
+  }
+
+  afficher(0);
+
+  const btnPrev = banner.querySelector('.prev-citation');
+  const btnNext = banner.querySelector('.next-citation');
+  if (btnPrev) btnPrev.addEventListener('click', () => afficher(-1));
+  if (btnNext) btnNext.addEventListener('click', () => afficher(1));
 });
+
