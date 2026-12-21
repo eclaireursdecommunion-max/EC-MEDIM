@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=0.5, maximum-scale=5, user-scalable=yes, viewport-fit=cover">
+  <meta name="color-scheme" content="light">
+  <title>Articles &amp; Partages — Éclaireurs de Communion (MEDIM)</title>
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar" id="topbar">
+    <div class="wrap topbar-in">
+      <a class="brand" href="index.html">
+        Éclaireurs de Communion
+        <small>MEDIM · Donner Aux Suivants pour la Paix</small>
+      </a>
+      <button type="button" class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">☰ Menu</button>
+      <nav id="mainNav" aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+        <a href="medim.html">Qui sommes-nous ?</a>
+        <a href="devenir-eclaireur.html">Devenir Éclaireur</a>
+        <a href="prédictions.html">Prédications</a>
+        <a href="articles.html">Articles</a>
+        <a href="boutique.html">Boutique</a>
+        <a href="contact.html">Contact</a>
+        <a href="don.html" class="don">♥ Faire un don</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="sec">
+      <div class="rule"></div>
+      <h1>Articles &amp; Partages</h1>
+      <p>Recettes, repères fraternels et textes proposés par notre équipe et nos proches à l'étranger.</p>
+    </section>
+
+    <section class="grid">
+      <article class="card">
+        <div class="ph">
+          <span class="num">1</span>
+          <img src="assets/img11.jpg" alt="Une pile de feuilles de matsa dorées, une feuille entière appuyée devant">
+        </div>
+        <div class="card-body">
+          <h3>Recette de la matsa</h3>
+          <p>Le pain sans levain préparé à la maison avec seulement de la farine et de l'eau, illustré en 7 étapes avec le minuteur des 18 minutes.</p>
+          <a class="go" href="matsa.html">Lire l'article →</a>
+        </div>
+      </article>
+
+      <!-- MODÈLE POUR UN PROCHAIN ARTICLE : copiez et décommentez ce bloc
+      <article class="card">
+        <div class="ph">
+          <span class="num">2</span>
+          <img src="assets/nom-photo.jpg" alt="Description de la photo">
+        </div>
+        <div class="card-body">
+          <h3>Titre du nouvel article</h3>
+          <p>Court résumé en une ou deux phrases.</p>
+          <a class="go" href="nom-du-fichier.html">Lire l'article →</a>
+        </div>
+      </article>
+      -->
+    </section>
+
+    <section class="qui">
+      <h2>Prochains articles à venir</h2>
+      <p>De nouveaux partages préparés avec nos proches à l'étranger seront ajoutés ici au fil des envois.</p>
+      <a class="link-arrow" href="contact.html">Proposer un sujet ou nous écrire →</a>
+    </section>
+  </main>
+
+  <footer>
+    <div class="fname">Éclaireurs de Communion</div>
+    <p>Une œuvre portée par l'association <strong>MEDIM</strong> (Mission d'Entraide La Divine Miséricorde) — <em>Donner Aux Suivants pour la Paix</em>.</p>
+    <p class="copy">© 2026 Éclaireurs de Communion — Tous droits réservés.</p>
+  </footer>
+
+  <script>
+    const topbar = document.getElementById('topbar');
+    const menuBtn = document.getElementById('menuBtn');
+    menuBtn.addEventListener('click', () => {
+      const open = topbar.classList.toggle('open');
+      menuBtn.setAttribute('aria-expanded', String(open));
+    });
+  </script>
+</body>
+</html>
