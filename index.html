@@ -308,7 +308,25 @@
     });
 
     langPanel.addEventListener('click', (e) => {
-      const btn = e.target.closest('button[data-lang]');
+  const btn = e.target.closest('button[data-lang]');
+  if (!btn) return;
+  const lang = btn.dataset.lang;
+
+  langPanel.querySelectorAll('button').forEach((b) => {
+    b.setAttribute('aria-checked', String(b === btn));
+  });
+  langCode.textContent = lang.toUpperCase();
+  langPanel.hidden = true;
+  langBtn.setAttribute('aria-expanded', 'false');
+
+  document.documentElement.dir = (lang === 'ar' || lang === 'he') ? 'rtl' : 'ltr';
+
+  const combo = document.querySelector('.goog-te-combo');
+  if (combo) {
+    combo.value = lang;
+    combo.dispatchEvent(new Event('change'));
+  }
+});
       if (!btn) return;
       langPanel.querySelectorAll('button').forEach((b) => b.setAttribute('aria-checked', String(b === btn)));
       langCode.textContent = btn.dataset.lang.toUpperCase();
@@ -343,5 +361,16 @@
     layoutZoom();
   </script>
   <script src="citations.js" defer></script>
+<div id="google_translate_element" hidden></div>
+<script>
+  function googleTranslateElementInit() {
+    new google.translate.TranslateElement({
+      pageLanguage: 'fr',
+      autoDisplay: false
+    }, 'google_translate_element');
+  }
+</script>
+<script src="https://google.com"></script>
+  
 </body>
 </html>
