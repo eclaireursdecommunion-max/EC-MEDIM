@@ -2902,3 +2902,40 @@ html.desktop-mode #page-zoom .rstep-body {
 .subhero p {
   color: #3b2412;
 }
+/* Correction globale des bandeaux et titres sur toutes les sous-pages */
+:root {
+  --bleu-nuit: #3b2412;
+  --bleu-doux: #5c3a1e;
+  --or-lumiere: #c99a3e;
+  --blanc: #ffffff;
+}
+
+.page-banner,
+.shop-banner,
+.boutique-banner,
+.hero-banner {
+  background: linear-gradient(135deg, #3b2412 0%, #5c3a1e 100%) !important;
+  color: #ffffff !important;
+  border-bottom: 4px solid #c99a3e !important;
+}
+
+.page-banner h1,
+.page-banner h2,
+.shop-banner h1,
+.boutique-banner h1,
+.hero-banner h1 {
+  color: #ffffff !important;
+}
+
+.page-banner p,
+.shop-banner p,
+.boutique-banner p,
+.hero-banner p {
+  color: #f8efe2 !important;
+}
+
+/* Sécurité : si un bandeau reste sur fond beige clair, le texte reste marron lisible */
+main > section:first-child p,
+header + div p {
+  color: #3b2412;
+}
