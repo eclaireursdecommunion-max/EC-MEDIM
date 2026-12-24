@@ -2999,3 +2999,14 @@ header + div p {
   font-weight: 700;
   text-decoration: none;
 }
+#zoom-wrap,
+#page-zoom {
+  display: block !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  height: auto !important;
+  overflow: visible !important;
+  transform: none !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+}
