@@ -2939,3 +2939,12 @@ main > section:first-child p,
 header + div p {
   color: #3b2412;
 }
+@media (max-width: 640px) {
+  .product-card,
+  .shop-card,
+  .article-card {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 10px;
+  }
+}
