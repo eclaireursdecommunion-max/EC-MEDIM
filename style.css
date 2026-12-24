@@ -2897,3 +2897,8 @@ html.desktop-mode #page-zoom .rstep-body {
     font-size: 52px;
   }
 }
+.hero p,
+.page-hero p,
+.subhero p {
+  color: #3b2412;
+}
