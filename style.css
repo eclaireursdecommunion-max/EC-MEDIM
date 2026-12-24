@@ -2948,3 +2948,54 @@ header + div p {
     gap: 10px;
   }
 }
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px;
+  margin: 35px 0;
+}
+
+.grid-3 .card {
+  background-color: #ffffff;
+  border-top: 4px solid #c99a3e;
+  border-radius: 10px;
+  padding: 26px 22px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  color: #2b1a0e;
+}
+
+.niveau-badge {
+  align-self: flex-start;
+  background-color: #f8efe2;
+  color: #3b2412;
+  border: 1px solid #c99a3e;
+  border-radius: 999px;
+  padding: 4px 12px;
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.card-icon {
+  font-size: 1.8rem;
+  line-height: 1;
+}
+
+.grid-3 .card h3 {
+  color: #3b2412;
+  margin: 0;
+}
+
+.grid-3 .card p {
+  color: #3b2412;
+  margin: 0;
+}
+
+.card-link {
+  margin-top: auto;
+  color: #8c5e1a;
+  font-weight: 700;
+  text-decoration: none;
+}
