@@ -3010,3 +3010,29 @@ header + div p {
   visibility: visible !important;
   opacity: 1 !important;
 }
+footer {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  text-align: center !important;
+  gap: 12px !important;
+  background-color: #3b2412 !important;
+  color: #f8efe2 !important;
+  padding: 32px 20px !important;
+}
+
+footer p,
+footer strong,
+footer em,
+footer .fname,
+footer .copy {
+  color: #f8efe2 !important;
+  width: 100% !important;
+  max-width: 720px !important;
+  margin: 0 auto !important;
+}
+
+footer a {
+  color: #e6c16d !important;
+  text-decoration: underline !important;
+}
