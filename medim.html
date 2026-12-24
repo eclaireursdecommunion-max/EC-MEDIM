@@ -4,18 +4,18 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Qui sommes-nous ? (MEDIM) — Éclaireurs de Communion</title>
-<link rel="icon" type="image/png" href="logo-medim.png">
+    <link rel="icon" type="image/png" href="logo-medim.png">
     <link rel="stylesheet" href="style.css">
     <style>
-        /* Styles spécifiques à la page MEDIM & Espace Médias */
-        .page-banner {
-            background: linear-gradient(135deg, var(--bleu-nuit) 0%, var(--bleu-doux) 100%);
-            color: var(--blanc);
-            text-align: center;
-            padding: 60px 20px;
-            border-bottom: 4px solid var(--or-lumiere);
+        :root {
+            --bleu-nuit: #3b2412;
+            --bleu-doux: #5c3a1e;
+            --or-lumiere: #c99a3e;
+            --blanc: #ffffff;
+            --fond-page: #f8f1e4;
+            --texte-gris: #4a3728;
         }
-                .page-banner {
+        .page-banner {
             background: linear-gradient(135deg, #3b2412 0%, #5c3a1e 100%);
             color: #ffffff;
             text-align: center;
@@ -37,7 +37,6 @@
         }
         .vision-quote strong { color: #3b2412; }
 
-
         .media-section {
             background-color: var(--blanc);
             padding: 40px 30px;
@@ -45,6 +44,7 @@
             box-shadow: 0 4px 18px rgba(0,0,0,0.06);
             margin-bottom: 45px;
             border-top: 4px solid var(--or-lumiere);
+            color: #2b1a0e;
         }
         .media-header {
             display: flex;
@@ -53,11 +53,11 @@
             margin-bottom: 15px;
             color: var(--bleu-nuit);
         }
-        .media-header h2 { font-size: 1.6rem; }
+        .media-header h2 { font-size: 1.6rem; color: #3b2412; }
 
         .live-box {
-            background-color: #f1f5f9;
-            border: 1px solid #cbd5e1;
+            background-color: #f8efe2;
+            border: 1px solid #d9c5a3;
             padding: 25px;
             border-radius: 8px;
             margin-top: 20px;
@@ -65,7 +65,7 @@
         }
         .btn-live {
             background-color: #b91c1c;
-            color: var(--blanc);
+            color: #ffffff;
             padding: 15px 30px;
             border-radius: 30px;
             text-decoration: none;
@@ -90,12 +90,12 @@
             background-color: var(--fond-page);
             padding: 22px;
             border-radius: 8px;
-            border-left: 4px solid var(--bleu-doux);
+            border-left: 4px solid var(--or-lumiere);
         }
         .defi-card h4 { color: var(--bleu-nuit); margin-bottom: 8px; font-size: 1.1rem; }
 
         .mentions-box {
-            background-color: #f1f5f9;
+            background-color: #f8efe2;
             padding: 30px;
             border-radius: 8px;
             font-size: 0.92rem;
@@ -106,25 +106,12 @@
     </style>
 </head>
 <body>
-
-    <div id="zoom-wrap">
-    <div id="page-zoom">
-      <section class="hero" id="view-hero">
-        <img src="assets/img1.jpg" alt="Jeunes éclaireuses et bénévoles du Bénin avec un enfant, tenant le drapeau du Bénin sous les palmiers, au soleil">
-        <div class="hero-text">
-          <p class="kicker">MEDIM — Mission d'Entraide La Divine Miséricorde</p>
-          <h1>Qui sommes-nous ?</h1>
-          <p>Découvrir l'association MEDIM, notre vision et notre mission auprès des Éclaireurs de Communion.</p>
-        </div>
-      </section>
-
-    <!-- MENU PRINCIPAL -->
     <header>
         <div class="nav-container">
             <a href="index.html" class="logo" style="display: flex; align-items: center; gap: 10px;">
-    <img src="logo-medim.png" alt="Logo Officiel MEDIM" style="height: 44px; width: auto; background: #ffffff; border-radius: 50%; padding: 2px;">
-    <span>Éclaireurs de Communion</span>
-</a>
+                <img src="logo-medim.png" alt="Logo Officiel MEDIM" style="height: 44px; width: auto; background: #ffffff; border-radius: 50%; padding: 2px;">
+                <span>Éclaireurs de Communion</span>
+            </a>
             <nav>
                 <ul>
                     <li><a href="index.html">Accueil</a></li>
@@ -145,120 +132,109 @@
         </div>
     </header>
 
-    <!-- BANNIÈRE DE LA PAGE -->
-    <section class="page-banner">
-        <h1>L'Association MEDIM</h1>
-        <p>Mission d'Entraide La Divine Miséricorde — Porter secours à toute forme de pauvreté humaine, relationnelle et spirituelle.</p>
-    </section>
+    <div id="zoom-wrap">
+        <div id="page-zoom">
+            <section class="page-banner">
+                <h1>L'Association MEDIM</h1>
+                <p>Mission d'Entraide La Divine Miséricorde — Porter secours à toute forme de pauvreté humaine, relationnelle et spirituelle.</p>
+            </section>
 
-    <main class="container">
-
-        <!-- NOTRE CONVICTION FONDAMENTALE -->
-        <div class="vision-quote">
-            <h2 style="color: var(--bleu-nuit); margin-bottom: 15px;">Notre Raison d'Être</h2>
-            <p>Nous croyons que <strong>la pauvreté la plus terrible n'est pas seulement matérielle, elle est aussi relationnelle et spirituelle : c'est l'isolement.</strong></p>
-            <p style="margin-top: 12px;">C'est pour répondre à ce défi vital que l'association <strong>MEDIM</strong> a donné naissance à l'action de proximité des <strong>Éclaireurs de Communion</strong>, ainsi qu'à des espaces de partage culturel et spirituel ouverts au monde entier.</p>
-        </div>
-        <!-- CENTRE DE PRIÈRE ET D'ÉVANGÉLISATION INTERNATIONALE (CePEI) -->
-        <div class="media-section" style="border-top-color: var(--bleu-nuit); background: linear-gradient(to right, #ffffff, #f8fafc);">
-            <div class="media-header">
-                <span style="font-size: 2rem;">⛪</span>
-                <h2>Le CePEI — Paroisse Ecclésiastique « Jésus le Bon Berger »</h2>
-            </div>
-            <p>Pour rompre l'isolement spirituel à la racine et soutenir nos actions fraternelles par la grâce, l'association <strong>MEDIM</strong> a fondé un <strong>Centre de Prière et d'Évangélisation Internationale (CePEI)</strong>, autour de la paroisse ecclésiastique nommée <strong>Jésus le Bon Berger</strong>.</p>
-            
-            <div class="defis-grid" style="margin-top: 20px;">
-                <div class="defi-card" style="border-left-color: var(--or-lumiere);">
-                    <h4>🕊️ Rompre l'Isolement Spirituel</h4>
-                    <p>Offrir une famille spirituelle vivante et accueillante aux personnes seules, éloignées ou éprouvées, où qu'elles se trouvent dans le monde.</p>
+            <main class="container">
+                <div class="vision-quote">
+                    <h2 style="color: #3b2412; margin-bottom: 15px;">Notre Raison d'Être</h2>
+                    <p>Nous croyons que <strong>la pauvreté la plus terrible n'est pas seulement matérielle, elle est aussi relationnelle et spirituelle : c'est l'isolement.</strong></p>
+                    <p style="margin-top: 12px;">C'est pour répondre à ce défi vital que l'association <strong>MEDIM</strong> a donné naissance à l'action de proximité des <strong>Éclaireurs de Communion</strong>, ainsi qu'à des espaces de partage culturel et spirituel ouverts au monde entier.</p>
                 </div>
-                <div class="defi-card" style="border-left-color: var(--or-lumiere);">
-                    <h4>📖 Nourrir les Âmes</h4>
-                    <p>Proposer des temps d'enseignement, d'évangélisation, de louange et de partage de la Parole pour fortifier la foi au quotidien.</p>
+                <div class="media-section" style="border-top-color: #3b2412; background: linear-gradient(to right, #ffffff, #fcf8f2);">
+                    <div class="media-header">
+                        <span style="font-size: 2rem;">⛪</span>
+                        <h2>Le CePEI — Paroisse Ecclésiastique « Jésus le Bon Berger »</h2>
+                    </div>
+                    <p>Pour rompre l'isolement spirituel à la racine et soutenir nos actions fraternelles par la grâce, l'association <strong>MEDIM</strong> a fondé un <strong>Centre de Prière et d'Évangélisation Internationale (CePEI)</strong>, autour de la paroisse ecclésiastique nommée <strong>Jésus le Bon Berger</strong>.</p>
+
+                    <div class="defis-grid">
+                        <div class="defi-card">
+                            <h4>🕊️ Rompre l'Isolement Spirituel</h4>
+                            <p>Offrir une famille spirituelle vivante et accueillante aux personnes seules, éloignées ou éprouvées, où qu'elles se trouvent dans le monde.</p>
+                        </div>
+                        <div class="defi-card">
+                            <h4>📖 Nourrir les Âmes</h4>
+                            <p>Proposer des temps d'enseignement, d'évangélisation, de louange et de partage de la Parole pour fortifier la foi au quotidien.</p>
+                        </div>
+                        <div class="defi-card">
+                            <h4>🙏 Prier sur des Projets Concrets</h4>
+                            <p>Porter dans l'intercession les intentions des familles, des malades, ainsi que les projets solidaires et professionnels confiés à la communauté.</p>
+                        </div>
+                    </div>
+
+                    <div class="hero-buttons" style="margin-top: 25px;">
+                        <a href="paroisse-cepei.html" class="btn-primary">⛪ Entrer dans la Paroisse (Cultes, Sermons &amp; Vie de l'Église)</a>
+                        <a href="contact.html#ecrire-direct" class="btn-secondary" style="color: #3b2412 !important;">🙏 Confier une Intention de Prière</a>
+                    </div>
                 </div>
-                <div class="defi-card" style="border-left-color: var(--or-lumiere);">
-                    <h4>🙏 Prier sur des Projets Concrets</h4>
-                    <p>Porter dans l'intercession les intentions des familles, des malades, ainsi que les projets solidaires et professionnels confiés à la communauté.</p>
+
+                <div class="media-section">
+                    <div class="media-header">
+                        <span style="font-size: 2rem;">✝️</span>
+                        <h2>Pèlerinage en Terre Sainte &amp; Tourisme Religieux</h2>
+                    </div>
+                    <p>Dans le prolongement de la mission du <strong>CePEI</strong> et de la <strong>MEDIM</strong>, nous organisons et accompagnons des pèlerinages chrétiens en Israël. Un itinéraire biblique et fraternel à travers <strong>Nazareth, la Galilée, le Jourdain, Bethléem et Jérusalem</strong> pour fortifier sa foi sur les lieux mêmes des Écritures.</p>
+                    <div style="margin-top: 20px; text-align: center;">
+                        <a href="pelerinage.html" class="btn-primary">Découvrir le Programme &amp; les Formalités</a>
+                    </div>
                 </div>
-            </div>
 
-                       <div class="hero-buttons" style="margin-top: 25px;">
-                <a href="paroisse-cepei.html" class="btn-primary">⛪ Entrer dans la Paroisse (Cultes, Sermons & Vie de l'Église)</a>
-                <a href="contact.html#ecrire-direct" class="btn-secondary" style="color: var(--bleu-nuit) !important;">🙏 Confier une Intention de Prière</a>
-            </div>
+                <h2 class="section-title">🎬 🎮 L'Espace Médias &amp; Défis de la Parole</h2>
+                <p class="section-subtitle">Parce que la communion fraternelle se vit aussi à travers la culture, la joie et la créativité, MEDIM rassemble petits et grands autour de deux rendez-vous majeurs.</p>
+
+                <div class="media-section">
+                    <div class="media-header">
+                        <span style="font-size: 2rem;">🎬</span>
+                        <h2>1. Le Ciné-Club des Éclaireurs (Les Écrans de la Communion)</h2>
+                    </div>
+                    <p><strong>Le concept :</strong> Une fois par mois (ou par quinzaine), nous nous rassemblons sur place à la paroisse et en simultané par visioconférence (Zoom ou Google Meet) pour les Éclaireurs du monde entier, autour d'un film chrétien, d'un documentaire inspirant ou d'un enseignement vidéo.</p>
+                    <p style="margin-top: 10px;"><strong>Le but :</strong> Après la diffusion, nous ouvrons un espace d'échange et de partage fraternel pour voir comment ce film fait écho à nos vies et à la Parole de Dieu.</p>
+
+                    <div class="live-box">
+                        <p><strong>Rejoindre la prochaine séance en ligne ou proposer un film :</strong></p>
+                        <a href="contact.html" class="btn-live">📺 Participer au Ciné-Partage</a>
+                    </div>
+                </div>
+                <div class="mentions-box">
+                    <h3>Identité &amp; Mentions Légales</h3>
+                    <p><strong>Association MEDIM</strong> — Mission d'Entraide La Divine Miséricorde.</p>
+                    <p>Œuvre fraternelle d'entraide humaine, relationnelle et spirituelle — Slogan : <em>« Donner Aux Suivants pour la Paix »</em>.</p>
+                </div>
+
+                <section class="banner">
+                    <h2>Donner Aux Suivants pour la Paix</h2>
+                    <p><em class="citation-donner">« Donnez, et il vous sera donné : on versera dans votre sein une bonne mesure, serrée, secouée et qui déborde. (Luc 6:38) »</em></p>
+                    <p class="citation-compteur"></p>
+                    <p>Personne ne devrait porter son silence seul : un simple message suffit pour ouvrir la porte.</p>
+                    <div class="hero-btns">
+                        <button type="button" class="btn prev-citation">← Précédente</button>
+                        <button type="button" class="btn next-citation">Suivante →</button>
+                        <a class="btn" href="contact.html">Ouvrir la porte &amp; Nous écrire</a>
+                    </div>
+                </section>
+            </main>
+
+            <footer>
+                <div style="margin-bottom: 12px;">
+                    <img src="logo-medim.png" alt="Logo Officiel MEDIM" style="height: 55px; width: 55px; object-fit: contain; background: #ffffff; border-radius: 50%; padding: 3px; border: 2px solid #d4af37;">
+                </div>
+                <p><strong>Éclaireurs de Communion</strong> — Une œuvre portée par l'association <strong>MEDIM</strong> (Mission d'Entraide La Divine Miséricorde) avec le slogan <em><strong>Donner Aux Suivants pour la Paix</strong></em>.</p>
+                <p>
+                    <a href="statuts.html">Identité &amp; Mentions légales</a> |
+                    <a href="charte.html">Charte Universelle</a> |
+                    <a href="contact.html">Contact &amp; Prière</a> |
+                    <a href="don.html">Soutenir l'Œuvre</a>
+                </p>
+                <p>© 2026 Éclaireurs de Communion — Tous droits réservés.</p>
+            </footer>
         </div>
-       
-        <!-- PÈLERINAGE CHRÉTIEN EN ISRAËL (TOURISME RELIGIEUX) -->
-        <div class="media-section" style="border-top-color: var(--or-lumiere);">
-            <div class="media-header">
-                <span style="font-size: 2rem;">✝️</span>
-                <h2>Pèlerinage en Terre Sainte & Tourisme Religieux</h2>
-            </div>
-            <p>Dans le prolongement de la mission du <strong>CePEI</strong> et de la <strong>MEDIM</strong>, nous organisons et accompagnons des pèlerinages chrétiens en Israël. Un itinéraire biblique et fraternel à travers <strong>Nazareth, la Galilée, le Jourdain, Bethléem et Jérusalem</strong> pour fortifier sa foi sur les lieux mêmes des Écritures.</p>
-            <div style="margin-top: 20px; text-align: center;">
-                <a href="pelerinage.html" class="btn-primary">Découvrir le Programme & les Formalités</a>
-            </div>
-        </div>
-
-        <!-- NOUVELLE SECTION : ESPACE MÉDIAS & DÉFIS DE LA PAROLE -->
-        <h2 class="section-title">🎬 🎮 L'Espace Médias & Défis de la Parole</h2>
-        <p class="section-subtitle">Parce que la communion fraternelle se vit aussi à travers la culture, la joie et la créativité, MEDIM rassemble petits et grands autour de deux rendez-vous majeurs.</p>
-
-        <!-- 1. CINÉ-PARTAGE & VISIOCONFÉRENCE -->
-        <div class="media-section">
-            <div class="media-header">
-                <span style="font-size: 2rem;">🎬</span>
-                <h2>1. Le Ciné-Club des Éclaireurs (Les Écrans de la Communion)</h2>
-            </div>
-            <p><strong>Le concept :</strong> Une fois par mois (ou par quinzaine), nous nous rassemblons sur place à la paroisse et en simultané par visioconférence (Zoom ou Google Meet) pour les Éclaireurs du monde entier, autour d'un film chrétien, d'un documentaire inspirant ou d'un enseignement vidéo.</p>
-            <p style="margin-top: 10px;"><strong>Le but :</strong> Après la diffusion, nous ouvrons un espace d'échange et de partage fraternel pour voir comment ce film fait écho à nos vies et à la Parole de Dieu.</p>
-
-            <div class="live-box">
-                <p><strong>Rejoindre la prochaine séance en ligne ou proposer un film :</strong></p>
-                <a href="contact.html" class="btn-live">📺 Participer au Ciné-Partage</a>
-            </div>
-        </div>
-
-        <!-- MENTIONS LÉGALES -->
-        <div class="mentions-box">
-            <h3>Identité & Mentions Légales</h3>
-            <p><strong>Association MEDIM</strong> — Mission d'Entraide La Divine Miséricorde.</p>
-            <p>Œuvre fraternelle d'entraide humaine, relationnelle et spirituelle — Slogan : <em>« Donner Aux Suivants pour la Paix »</em>.</p>
-        </div>
-
-    <section class="banner">
-  <h2>Donner Aux Suivants pour la Paix</h2>
-  <p><em class="citation-donner">« Donnez, et il vous sera donné : on versera dans votre sein une bonne mesure, serrée, secouée et qui déborde. (Luc 6:38) »</em></p>
-  <p class="citation-compteur"></p>
-  <p>Personne ne devrait porter son silence seul : un simple message suffit pour ouvrir la porte.</p>
-  <div class="hero-btns">
-    <button type="button" class="btn prev-citation">← Précédente</button>
-    <button type="button" class="btn next-citation">Suivante →</button>
-    <a class="btn" href="contact.html">Ouvrir la porte &amp; Nous écrire</a>
-  </div>
-</section>
-        
-    </main>
-    
-    <!-- PIED DE PAGE UNIFORMISÉ -->
-        <footer>
-        <div style="margin-bottom: 12px;">
-            <img src="logo-medim.png" alt="Logo Officiel MEDIM" style="height: 55px; width: 55px; object-fit: contain; background: #ffffff; border-radius: 50%; padding: 3px; border: 2px solid #d4af37;">
-        </div>
-        <p><strong>Éclaireurs de Communion</strong> — Une œuvre portée par l'association <strong>MEDIM</strong> (Mission d'Entraide La Divine Miséricorde) avec le slogan <em><strong>Donner Aux Suivants pour la Paix</strong></em>.</p>
-        <p>
-            <a href="statuts.html">Identité &amp; Mentions légales</a> |
-            <a href="charte.html">Charte Universelle</a> |
-            <a href="contact.html">Contact &amp; Prière</a> |
-            <a href="don.html">Soutenir l'Œuvre</a>
-        </p>
-        <p>© 2026 Éclaireurs de Communion — Tous droits réservés.</p>
-    </footer>
-    </div>
     </div>
 
-    <div id="google_translate_element" style="display:none"></div>
-    <!-- SCRIPT GOOGLE TRADUCTION (TOUTES LES LANGUES) -->
     <script type="text/javascript">
         function googleTranslateElementInit() {
             new google.translate.TranslateElement({
@@ -267,7 +243,7 @@
             }, 'google_translate_element');
         }
     </script>
-    <script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+    <script type="text/javascript" src="https://google.com"></script>
     <script src="citations.js" defer></script>
 </body>
 </html>
