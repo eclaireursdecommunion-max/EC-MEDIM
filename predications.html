@@ -3,261 +3,256 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ressources & Prédications — Éclaireurs de Communion (MEDIM)</title>
-<link rel="icon" type="image/png" href="logo-medim.png">
+    <title>Ressources &amp; Prédications — Éclaireurs de Communion (MEDIM)</title>
+    <link rel="icon" type="image/png" href="logo-medim.png">
     <link rel="stylesheet" href="style.css">
     <style>
+        :root {
+            --marron-fonce: #3b2412;
+            --marron-doux: #5c3a1e;
+            --or-lumiere: #c99a3e;
+            --blanc: #ffffff;
+            --fond-page: #f8f1e4;
+            --texte-marron: #4a3728;
+        }
         .pred-hero {
             text-align: center;
-            padding: 3rem 1.5rem;
-            background: linear-gradient(rgba(10, 25, 47, 0.92), rgba(10, 25, 47, 0.96));
-            border-bottom: 2px solid #d4af37;
+            padding: 60px 20px;
+            background: linear-gradient(135deg, var(--marron-fonce) 0%, var(--marron-doux) 100%);
+            color: var(--blanc);
+            border-bottom: 4px solid var(--or-lumiere);
         }
-        .pred-hero h1 { color: #d4af37; margin-bottom: 0.8rem; }
-        .pred-section { max-width: 1000px; margin: 2.5rem auto; padding: 0 1.5rem; }
-        .pred-section h2 { color: #d4af37; border-left: 4px solid #d4af37; padding-left: 12px; margin-bottom: 1.2rem; }
+        .pred-hero h1 { color: var(--blanc); margin-bottom: 12px; }
+        .pred-hero p { max-width: 720px; margin: 8px auto; color: #f8efe2; }
+        .pred-section { max-width: 1000px; margin: 2.5rem auto; padding: 0 1.5rem; color: var(--texte-marron); }
+        .pred-section h2 { color: var(--marron-fonce); border-left: 4px solid var(--or-lumiere); padding-left: 12px; margin-bottom: 1.2rem; }
         details.sermon-card {
-            background: rgba(255, 255, 255, 0.04);
-            border: 1px solid rgba(212, 175, 55, 0.35);
+            background: var(--blanc);
+            border: 1px solid #d9c5a3;
+            border-left: 4px solid var(--or-lumiere);
             border-radius: 10px;
             padding: 1.2rem 1.5rem;
             margin-bottom: 1.2rem;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+            color: var(--texte-marron);
         }
         details.sermon-card summary {
-            color: #d4af37;
-            font-size: 1.15rem;
+            color: var(--marron-fonce);
+            font-size: 1.12rem;
             font-weight: bold;
             cursor: pointer;
             list-style: none;
         }
         details.sermon-card summary::-webkit-details-marker { display: none; }
-        .sermon-meta { color: #cccccc; font-size: 0.92rem; margin-top: 0.4rem; }
-        .sermon-body { margin-top: 1.2rem; padding-top: 1rem; border-top: 1px solid rgba(212, 175, 55, 0.25); line-height: 1.65; }
-        .sermon-priere { background: rgba(212, 175, 55, 0.08); border-left: 3px solid #d4af37; padding: 1rem; margin-top: 1rem; font-style: italic; }
-        .btn-or { display: inline-block; background-color: #d4af37; color: #0a192f; font-weight: bold; padding: 0.9rem 1.8rem; border-radius: 8px; text-decoration: none; margin: 0.4rem; }
-        .btn-outline { display: inline-block; border: 2px solid #d4af37; color: #d4af37; font-weight: bold; padding: 0.8rem 1.6rem; border-radius: 8px; text-decoration: none; margin: 0.4rem; }
+        .sermon-meta { color: #6e523c; font-size: 0.92rem; margin-top: 0.4rem; }
+        .sermon-body { margin-top: 1.2rem; padding-top: 1rem; border-top: 1px solid #eadfce; line-height: 1.65; }
+        .sermon-priere { background: var(--fond-page); border-left: 3px solid var(--or-lumiere); padding: 1rem; margin-top: 1rem; font-style: italic; color: var(--marron-fonce); border-radius: 6px; }
+        .btn-or { display: inline-block; background-color: var(--or-lumiere); color: var(--marron-fonce); font-weight: bold; padding: 0.9rem 1.8rem; border-radius: 8px; text-decoration: none; margin: 0.4rem; }
+        .btn-outline { display: inline-block; border: 2px solid var(--marron-fonce); color: var(--marron-fonce); font-weight: bold; padding: 0.8rem 1.6rem; border-radius: 8px; text-decoration: none; margin: 0.4rem; }
     </style>
 </head>
 <body>
+    <header class="topbar" id="topbar"></header>
 
-    <header>
-        <nav>
-            <a href="index.html" class="logo" style="display: flex; align-items: center; gap: 10px;">
-    <img src="logo-medim.png" alt="Logo Officiel MEDIM" style="height: 44px; width: auto; background: #ffffff; border-radius: 50%; padding: 2px;">
-    <span>Éclaireurs de Communion</span>
-</a>
-            <ul>
-                <li><a href="index.html">Accueil</a></li>
-                    <li><a href="medim.html">Qui sommes-nous ? (MEDIM)</a></li>
-                    <li><a href="devenir-eclaireur.html">Devenir Éclaireur</a></li>
-                    <li><a href="predications.html" class="active">Prédications</a></li>
-                    <li><a href="reconciliation.html">Réconciliation</a></li>
-                    <li><a href="pelerinage.html">Pèlerinage Israël</a></li>
-                    <li><a href="boutique.html">Boutique</a></li>
-                    <li><a href="contact.html">Contact</a></li>
-                    <li><a href="don.html" class="btn-don-menu">🤍 FAIRE UN DON</a></li>
-                <li style="display: flex; align-items: center; gap: 5px;">
-                    <span>🌍</span>
-                    <div id="google_translate_element"></div>
-                </li>
-            </ul>
-        </nav>
-    </header>
-        <section class="pred-hero">
-        <h1>📖 Ressources & Prédications</h1>
-        <p><em>« Briser l'isolement, guérir les cœurs brisés et bâtir la paix »</em></p>
-        <p>Retrouvez nos messages spirituels et plans de sermons destinés aux paroisses, aux jeunes, aux familles et aux responsables de communautés.</p>
-    </section>
+    <div id="zoom-wrap">
+        <div id="page-zoom">
+            <section class="pred-hero">
+                <h1>📖 Ressources &amp; Prédications</h1>
+                <p><em>« Briser l'isolement, guérir les cœurs brisés et bâtir la paix »</em></p>
+                <p>Retrouvez nos messages spirituels et plans de sermons destinés aux paroisses, aux jeunes, aux familles et aux responsables de communautés.</p>
+                <img src="assets/img7.jpg" alt="Un prédicateur tenant la Bible ouverte devant l'assemblée" style="display: block; width: 100%; max-width: 760px; height: auto; margin: 24px auto 0; border-radius: 10px; border: 3px solid #c99a3e;">
+            </section>
 
-        <section class="pred-section">
-        <h2>📊 Diaporama : Le Sermon sur la Montagne (Matthieu 5 à 7)</h2>
-        <p>Faites défiler les 10 diapositives directement ci-dessous ou téléchargez le support pour vos réunions et paroisses :</p>
+            <main>
+                <section class="pred-section">
+                    <h2>📊 Diaporama : Le Sermon sur la Montagne (Matthieu 5 à 7)</h2>
+                    <p>Faites défiler les 10 diapositives directement ci-dessous ou téléchargez le support pour vos réunions et paroisses :</p>
 
-        <div style="border: 2px solid #d4af37; border-radius: 12px; overflow: hidden; background: #0a192f; margin: 1.5rem 0;">
-            <iframe 
-                src="Sermon-sur-la-Montagne-Diaporama.pdf#view=FitH" 
-                width="100%" 
-                height="520px" 
-                style="border: none; display: block;"
-                title="Diaporama Le Sermon sur la Montagne">
-            </iframe>
-        </div>
+                    <div style="border: 2px solid #c99a3e; border-radius: 12px; overflow: hidden; background: #3b2412; margin: 1.5rem 0;">
+                        <iframe
+                            src="Sermon-sur-la-Montagne-Diaporama.pdf#view=FitH"
+                            width="100%"
+                            height="520px"
+                            style="border: none; display: block;"
+                            title="Diaporama Le Sermon sur la Montagne">
+                        </iframe>
+                    </div>
 
-        <div style="text-align: center; margin-bottom: 2rem;">
-            <a href="Sermon-sur-la-Montagne-Diaporama.pdf" download class="btn-or">📥 Télécharger le Diaporama (PDF)</a>
-            <a href="Recueil-Sermons-MEDIM.pdf" download class="btn-outline">📖 Télécharger le Recueil des 6 Sermons (PDF)</a>
-        </div>
-        </section>
-    
-    <section class="pred-section">
-        <h2>Recueil : Briser la prison de l'isolement & Révéler la Miséricorde</h2>
-        <p><small><em>Cliquez sur le titre d'un sermon pour lire son contenu détaillé, ses références bibliques et sa prière.</em></small></p>
+                    <div style="text-align: center; margin-bottom: 2rem;">
+                        <a href="Sermon-sur-la-Montagne-Diaporama.pdf" download class="btn-or">📥 Télécharger le Diaporama (PDF)</a>
+                        <a href="Recueil-Sermons-MEDIM.pdf" download class="btn-outline">📖 Télécharger le Recueil des 6 Sermons (PDF)</a>
+                    </div>
+                </section>
+                <section class="pred-section">
+                    <h2>Recueil : Briser la prison de l'isolement &amp; Révéler la Miséricorde</h2>
+                    <p><small><em>Cliquez sur le titre d'un sermon pour lire son contenu détaillé, ses références bibliques et sa prière.</em></small></p>
 
-         <details class="sermon-card" open>
-    <summary>▸ Sermon 7 : « Quand la porte semble fermée, Dieu creuse un puits » (L'espérance face au chômage)</summary>
-    <div class="sermon-meta"><strong>Textes :</strong> Genèse 26, 17-22 (Isaac creuse des puits) ; Jérémie 29, 11 — <em>Vaincre le découragement et l'inactivité</em></div>
-    <div class="sermon-body">
-        <p><strong>Accroche :</strong> Tu as envoyé des dizaines de CV, tu as frappé à plusieurs portes, et tout semble bloqué. La tentation est grande de s'isoler, de baisser les bras ou de céder au désespoir. Mais dans la Bible, quand les Philistins bouchent les puits d'Isaac, il ne reste pas assis à pleurer : il creuse ailleurs jusqu'à ce que Dieu lui donne un espace libre (<em>Rehoboth</em>) !</p>
-        <ul>
-            <li><strong>Ne confonds pas ta valeur avec ton emploi :</strong> Ton diplôme ou ton travail actuel ne définit pas ce que tu vaux aux yeux de Dieu.</li>
-            <li><strong>Sors de l'isolement pour créer des opportunités :</strong> Les meilleures portes s'ouvrent souvent par la communion fraternelle, le bénévolat et le service rendu gratuitement aux autres.</li>
-            <li><strong>Commence avec ce que tu as en main :</strong> Dieu bénit toujours un mouvement, même petit, plutôt que l'immobilisme.</li>
-        </ul>
-        <p><strong>Défi de la semaine :</strong> Proposer gratuitement une compétence ou un coup de main à un proche, une association ou un artisan cette semaine pour rester actif et connecté.</p>
-        <div class="sermon-priere">« Seigneur, Toi qui ouvres un chemin dans le désert, chasse tout découragement du cœur de nos jeunes. Donne-leur la créativité, la persévérance et ouvre devant eux des portes que personne ne peut fermer. Amen. »</div>
-    </div>
-</details>
+                    <details class="sermon-card" open>
+                        <summary>▸ Sermon 7 : « Quand la porte semble fermée, Dieu creuse un puits » (L'espérance face au chômage)</summary>
+                        <div class="sermon-meta"><strong>Textes :</strong> Genèse 26, 17-22 (Isaac creuse des puits) ; Jérémie 29, 11 — <em>Vaincre le découragement et l'inactivité</em></div>
+                        <div class="sermon-body">
+                            <p><strong>Accroche :</strong> Tu as envoyé des dizaines de CV, tu as frappé à plusieurs portes, et tout semble bloqué. La tentation est grande de s'isoler, de baisser les bras ou de céder au désespoir. Mais dans la Bible, quand les Philistins bouchent les puits d'Isaac, il ne reste pas assis à pleurer : il creuse ailleurs jusqu'à ce que Dieu lui donne un espace libre (<em>Rehoboth</em>) !</p>
+                            <ul>
+                                <li><strong>Ne confonds pas ta valeur avec ton emploi :</strong> Ton diplôme ou ton travail actuel ne définit pas ce que tu vaux aux yeux de Dieu.</li>
+                                <li><strong>Sors de l'isolement pour créer des opportunités :</strong> Les meilleures portes s'ouvrent souvent par la communion fraternelle, le bénévolat et le service rendu gratuitement aux autres.</li>
+                                <li><strong>Commence avec ce que tu as en main :</strong> Dieu bénit toujours un mouvement, même petit, plutôt que l'immobilisme.</li>
+                            </ul>
+                            <p><strong>Défi de la semaine :</strong> Proposer gratuitement une compétence ou un coup de main à un proche, une association ou un artisan cette semaine pour rester actif et connecté.</p>
+                            <div class="sermon-priere">« Seigneur, Toi qui ouvres un chemin dans le désert, chasse tout découragement du cœur de nos jeunes. Donne-leur la créativité, la persévérance et ouvre devant eux des portes que personne ne peut fermer. Amen. »</div>
+                        </div>
+                    </details>
 
-<details class="sermon-card">
-    <summary>▸ Sermon 8 : « Tu es l'original, ne meurs pas en copie » (L'identité en Christ)</summary>
-    <div class="sermon-meta"><strong>Textes :</strong> Psaume 139, 13-16 ; Romains 12, 2 (<em>« Ne vous conformez pas au siècle présent »</em>) — <em>Guérir de la comparaison toxique</em></div>
-    <div class="sermon-body">
-        <p><strong>Accroche :</strong> Sur les réseaux sociaux, tout le monde montre une vie parfaite, filtrée et retouchée. À force de regarder la vie des autres, beaucoup de jeunes finissent par détester leur propre vie et s'enfermer dans un complexe d'infériorité. Pourtant, tu es une créature merveilleuse et unique.</p>
-        <ul>
-            <li><strong>La comparaison est le voleur de la joie :</strong> Dieu ne te demandera jamais pourquoi tu n'as pas été comme ton voisin, mais ce que tu as fait des talents qu'il a mis en toi.</li>
-            <li><strong>Ton identité est ancrée dans l'amour du Père :</strong> Avant même ta naissance, Dieu avait écrit un projet de paix pour ta vie (Psaume 139).</li>
-            <li><strong>Oser être différent pour éclairer :</strong> Un Éclaireur de Communion n'imite pas les ténèbres du monde, il apporte sa propre lumière là où il se trouve.</li>
-        </ul>
-        <p><strong>Défi de la semaine :</strong> Réduire son temps sur les écrans pendant 3 jours et remercier Dieu chaque matin pour trois qualités ou grâces précises présentes dans sa vie.</p>
-        <div class="sermon-priere">« Père céleste, guéris nos jeunes de toute blessure de rejet et de comparaison. Révèle à chacun qu'il est ton enfant bien-aimé, précieux et irremplaçable. Amen. »</div>
-    </div>
-</details>
+                    <details class="sermon-card">
+                        <summary>▸ Sermon 8 : « Tu es l'original, ne meurs pas en copie » (L'identité en Christ)</summary>
+                        <div class="sermon-meta"><strong>Textes :</strong> Psaume 139, 13-16 ; Romains 12, 2 (<em>« Ne vous conformez pas au siècle présent »</em>) — <em>Guérir de la comparaison toxique</em></div>
+                        <div class="sermon-body">
+                            <p><strong>Accroche :</strong> Sur les réseaux sociaux, tout le monde montre une vie parfaite, filtrée et retouchée. À force de regarder la vie des autres, beaucoup de jeunes finissent par détester leur propre vie et s'enfermer dans un complexe d'infériorité. Pourtant, tu es une créature merveilleuse et unique.</p>
+                            <ul>
+                                <li><strong>La comparaison est le voleur de la joie :</strong> Dieu ne te demandera jamais pourquoi tu n'as pas été comme ton voisin, mais ce que tu as fait des talents qu'il a mis en toi.</li>
+                                <li><strong>Ton identité est ancrée dans l'amour du Père :</strong> Avant même ta naissance, Dieu avait écrit un projet de paix pour ta vie (Psaume 139).</li>
+                                <li><strong>Oser être différent pour éclairer :</strong> Un Éclaireur de Communion n'imite pas les ténèbres du monde, il apporte sa propre lumière là où il se trouve.</li>
+                            </ul>
+                            <p><strong>Défi de la semaine :</strong> Réduire son temps sur les écrans pendant 3 jours et remercier Dieu chaque matin pour trois qualités ou grâces précises présentes dans sa vie.</p>
+                            <div class="sermon-priere">« Père céleste, guéris nos jeunes de toute blessure de rejet et de comparaison. Révèle à chacun qu'il est ton enfant bien-aimé, précieux et irremplaçable. Amen. »</div>
+                        </div>
+                    </details>
 
-<details class="sermon-card">
-    <summary>▸ Sermon 9 : « Garder son cœur pur dans un monde bruyant » (La pureté du cœur)</summary>
-    <div class="sermon-meta"><strong>Textes :</strong> Matthieu 5, 8 (<em>« Heureux ceux qui ont le cœur pur, car ils verront Dieu ! »</em>) ; Proverbes 4, 23 — <em>Protéger son âme des pollutions invisibles</em></div>
-    <div class="sermon-body">
-        <p><strong>Accroche :</strong> Personne ne boirait volontairement un verre d'eau sale, mais chaque jour, beaucoup laissent entrer dans leurs yeux et leurs oreilles des paroles de haine, d'impureté ou d'amertume. Et quand le cœur est pollué, on n'arrive plus à entendre la voix douce de Dieu ni à aimer véritablement son prochain.</p>
-        <ul>
-            <li><strong>Garde ton cœur plus que toute autre chose (Proverbes 4, 23) :</strong> Ce que tu regardes et écoutes en secret finit toujours par façonner tes actes en public.</li>
-            <li><strong>La pureté n'est pas une prison, c'est une liberté :</strong> Un cœur pur aime sans calcul, pardonne sans rancune et bâtit des relations solides.</li>
-            <li><strong>La promesse de Jésus :</strong> « Ils verront Dieu » — la pureté intérieure ouvre nos yeux spirituels pour reconnaître Dieu dans notre quotidien et dans notre prochain.</li>
-        </ul>
-        <p><strong>Défi de la semaine :</strong> Faire le tri dans ses abonnements, ses musiques ou ses fréquentations pour nourrir son cœur de ce qui élève et apaise.</p>
-        <div class="sermon-priere">« Seigneur Jésus, crée en nous un cœur pur et renouvelle en nous un esprit bien disposé. Lave nos regards et nos pensées afin que nous reflétions ta lumière autour de nous. Amen. »</div>
-    </div>
-</details>
-            
-        <details class="sermon-card" open>
-            <summary>▸ Sermon 1 : « Connectés à tout, reliés à personne »</summary>
-            <div class="sermon-meta"><strong>Textes :</strong> Genèse 2, 18 ; Ecclésiaste 4, 9-12 — <em>La racine spirituelle et humaine de l'isolement</em></div>
-            <div class="sermon-body">
-                <p><strong>Accroche :</strong> Un téléphone avec 100 % de batterie et 500 contacts WhatsApp, mais un cœur en <em>mode avion</em>. La vraie pauvreté n'est pas de manquer d'argent, c'est de n'avoir personne à appeler quand le cœur saigne à minuit.</p>
-                <ul>
-                    <li>Avant même le péché, la solitude est la première chose que Dieu déclare « pas bonne » (Genèse 2, 18).</li>
-                    <li>Un charbon ardent retiré du feu devient noir et froid ; un être humain isolé finit par s'éteindre.</li>
-                    <li>Les divorces, l'égarement des jeunes et les conflits ont presque toujours l'isolement pour racine cachée.</li>
-                </ul>
-                <p><strong>Défi de la semaine :</strong> Refuser de porter son fardeau en silence et appeler une personne seule autour de soi.</p>
-                <div class="sermon-priere">« Seigneur Jésus, visite tous ceux qui portent une solitude secrète. Guéris nos familles du silence qui tue et fais de nous des éclaireurs de communion. Amen. »</div>
-            </div>
-        </details>
+                    <details class="sermon-card">
+                        <summary>▸ Sermon 9 : « Garder son cœur pur dans un monde bruyant » (La pureté du cœur)</summary>
+                        <div class="sermon-meta"><strong>Textes :</strong> Matthieu 5, 8 (<em>« Heureux ceux qui ont le cœur pur, car ils verront Dieu ! »</em>) ; Proverbes 4, 23 — <em>Protéger son âme des pollutions invisibles</em></div>
+                        <div class="sermon-body">
+                            <p><strong>Accroche :</strong> Personne ne boirait volontairement un verre d'eau sale, mais chaque jour, beaucoup laissent entrer dans leurs yeux et leurs oreilles des paroles de haine, d'impureté ou d'amertume. Et quand le cœur est pollué, on n'arrive plus à entendre la voix douce de Dieu ni à aimer véritablement son prochain.</p>
+                            <ul>
+                                <li><strong>Garde ton cœur plus que toute autre chose (Proverbes 4, 23) :</strong> Ce que tu regardes et écoutes en secret finit toujours par façonner tes actes en public.</li>
+                                <li><strong>La pureté n'est pas une prison, c'est une liberté :</strong> Un cœur pur aime sans calcul, pardonne sans rancune et bâtit des relations solides.</li>
+                                <li><strong>La promesse de Jésus :</strong> « Ils verront Dieu » — la pureté intérieure ouvre nos yeux spirituels pour reconnaître Dieu dans notre quotidien et dans notre prochain.</li>
+                            </ul>
+                            <p><strong>Défi de la semaine :</strong> Faire le tri dans ses abonnements, ses musiques ou ses fréquentations pour nourrir son cœur de ce qui élève et apaise.</p>
+                            <div class="sermon-priere">« Seigneur Jésus, crée en nous un cœur pur et renouvelle en nous un esprit bien disposé. Lave nos regards et nos pensées afin que nous reflétions ta lumière autour de nous. Amen. »</div>
+                        </div>
+                    </details>
+                    <details class="sermon-card" open>
+                        <summary>▸ Sermon 1 : « Connectés à tout, reliés à personne »</summary>
+                        <div class="sermon-meta"><strong>Textes :</strong> Genèse 2, 18 ; Ecclésiaste 4, 9-12 — <em>La racine spirituelle et humaine de l'isolement</em></div>
+                        <div class="sermon-body">
+                            <p><strong>Accroche :</strong> Un téléphone avec 100 % de batterie et 500 contacts WhatsApp, mais un cœur en <em>mode avion</em>. La vraie pauvreté n'est pas de manquer d'argent, c'est de n'avoir personne à appeler quand le cœur saigne à minuit.</p>
+                            <ul>
+                                <li>Avant même le péché, la solitude est la première chose que Dieu déclare « pas bonne » (Genèse 2, 18).</li>
+                                <li>Un charbon ardent retiré du feu devient noir et froid ; un être humain isolé finit par s'éteindre.</li>
+                                <li>Les divorces, l'égarement des jeunes et les conflits ont presque toujours l'isolement pour racine cachée.</li>
+                            </ul>
+                            <p><strong>Défi de la semaine :</strong> Refuser de porter son fardeau en silence et appeler une personne seule autour de soi.</p>
+                            <div class="sermon-priere">« Seigneur Jésus, visite tous ceux qui portent une solitude secrète. Guéris nos familles du silence qui tue et fais de nous des éclaireurs de communion. Amen. »</div>
+                        </div>
+                    </details>
 
-        <details class="sermon-card">
-            <summary>▸ Sermon 2 : « Les murs invisibles »</summary>
-            <div class="sermon-meta"><strong>Textes :</strong> Genèse 4, 8-9 ; Luc 15, 11-32 ; Éphésiens 2, 14 — <em>L'isolement au sein des foyers et la réconciliation</em></div>
-            <div class="sermon-body">
-                <p><strong>Accroche :</strong> Quatre personnes assises dans le même salon, chacune sur son écran, vivant sur quatre planètes différentes.</p>
-                <ul>
-                    <li>L'individualisme commence le jour où l'on refuse d'être le gardien de son frère, de son conjoint ou de son enfant.</li>
-                    <li>Dans Luc 15, il y a deux formes d'isolement : celui qui fuit loin (le fils cadet) et celui qui reste à l'église avec un cœur fermé et amer (le fils aîné).</li>
-                    <li>À la croix, Jésus a abattu les murs entre parents et enfants, et entre époux.</li>
-                </ul>
-                <p><strong>Défi de la semaine :</strong> Faire le premier pas pour fissurer un mur familial (demander pardon, écouter son enfant sans juger, renouer le dialogue).</p>
-                <div class="sermon-priere">« Père céleste, pardonne nos silences qui blessent et nos murs d'orgueil. Renverse toute séparation dans nos foyers et restaure la paix. Amen. »</div>
-            </div>
-        </details>
+                    <details class="sermon-card">
+                        <summary>▸ Sermon 2 : « Les murs invisibles »</summary>
+                        <div class="sermon-meta"><strong>Textes :</strong> Genèse 4, 8-9 ; Luc 15, 11-32 ; Éphésiens 2, 14 — <em>L'isolement au sein des foyers et la réconciliation</em></div>
+                        <div class="sermon-body">
+                            <p><strong>Accroche :</strong> Quatre personnes assises dans le même salon, chacune sur son écran, vivant sur quatre planètes différentes.</p>
+                            <ul>
+                                <li>L'individualisme commence le jour où l'on refuse d'être le gardien de son frère, de son conjoint ou de son enfant.</li>
+                                <li>Dans Luc 15, il y a deux formes d'isolement : celui qui fuit loin (le fils cadet) et celui qui reste à l'église avec un cœur fermé et amer (le fils aîné).</li>
+                                <li>À la croix, Jésus a abattu les murs entre parents et enfants, et entre époux.</li>
+                            </ul>
+                            <p><strong>Défi de la semaine :</strong> Faire le premier pas pour fissurer un mur familial (demander pardon, écouter son enfant sans juger, renouer le dialogue).</p>
+                            <div class="sermon-priere">« Père céleste, pardonne nos silences qui blessent et nos murs d'orgueil. Renverse toute séparation dans nos foyers et restaure la paix. Amen. »</div>
+                        </div>
+                    </details>
 
-        <details class="sermon-card">
-            <summary>▸ Sermon 3 : « Au bord de la piscine, personne pour m'aider »</summary>
-            <div class="sermon-meta"><strong>Textes :</strong> Jean 5, 5-7 ; Marc 5, 2-19 — <em>Vaincre l'indifférence envers les oubliés de la société</em></div>
-            <div class="sermon-body">
-                <p><strong>Accroche :</strong> Une foule passe chaque jour devant un malade pendant 38 ans sans s'arrêter. Le contraire de l'amour n'est pas toujours la haine, c'est l'indifférence.</p>
-                <ul>
-                    <li>Entouré d'une foule à Béthesda, cet homme était pourtant totalement seul (« Seigneur, je n'ai personne »).</li>
-                    <li>À Gérasa, le rejet pousse les vivants à habiter parmi les « tombeaux » (addictions, désespoir).</li>
-                    <li>Jésus ne guérit jamais quelqu'un pour le laisser seul : il le renvoie toujours vers les siens, au cœur de la communauté.</li>
-                </ul>
-                <p><strong>Défi de la semaine :</strong> Demander au Saint-Esprit « les yeux de Jésus » pour repérer et visiter une personne invisible ou âgée dans son quartier.</p>
-                <div class="sermon-priere">« Seigneur Jésus, ouvre nos yeux sur ceux qui crient en silence "Je n'ai personne", et fais de nous tes mains tendues. Amen. »</div>
-            </div>
-        </details>
-                <details class="sermon-card">
-            <summary>▸ Sermon 4 : « La Miséricorde a des mains et des pieds »</summary>
-            <div class="sermon-meta"><strong>Textes :</strong> Luc 10, 30-37 ; Jacques 2, 15-17 — <em>Révéler l'identité de la Mission d'Entraide La Divine Miséricorde (MEDIM)</em></div>
-            <div class="sermon-body">
-                <p><strong>Accroche :</strong> Un petit cœur ❤️ ou un émoticône 🙏 sur WhatsApp ne remplit pas l'estomac d'un jeune qui a faim et ne réchauffe pas une veuve isolée.</p>
-                <ul>
-                    <li>La <em>Divine Miséricorde</em>, c'est avoir un cœur sensible à la misère de l'autre, comme les entrailles d'une mère.</li>
-                    <li>La méthode de la MEDIM tient en trois verbes du Bon Samaritain : <strong>voir</strong> la détresse, <strong>s'approcher</strong> sans juger, et <strong>prendre soin</strong> concrètement.</li>
-                    <li>L'entraide fraternelle est la preuve vivante de notre foi.</li>
-                </ul>
-                <p><strong>Défi de la semaine :</strong> Poser un acte concret de solidarité (temps, écoute, partage matériel) en faveur d'une personne dans le besoin.</p>
-                <div class="sermon-priere">« Source de la Divine Miséricorde, donne à notre foi des mains pour relever et des pieds pour aller vers ceux qui souffrent. Amen. »</div>
-            </div>
-        </details>
+                    <details class="sermon-card">
+                        <summary>▸ Sermon 3 : « Au bord de la piscine, personne pour m'aider »</summary>
+                        <div class="sermon-meta"><strong>Textes :</strong> Jean 5, 5-7 ; Marc 5, 2-19 — <em>Vaincre l'indifférence envers les oubliés de la société</em></div>
+                        <div class="sermon-body">
+                            <p><strong>Accroche :</strong> Une foule passe chaque jour devant un malade pendant 38 ans sans s'arrêter. Le contraire de l'amour n'est pas toujours la haine, c'est l'indifférence.</p>
+                            <ul>
+                                <li>Entouré d'une foule à Béthesda, cet homme était pourtant totalement seul (« Seigneur, je n'ai personne »).</li>
+                                <li>À Gérasa, le rejet pousse les vivants à habiter parmi les « tombeaux » (addictions, désespoir).</li>
+                                <li>Jésus ne guérit jamais quelqu'un pour le laisser seul : il le renvoie toujours vers les siens, au cœur de la communauté.</li>
+                            </ul>
+                            <p><strong>Défi de la semaine :</strong> Demander au Saint-Esprit « les yeux de Jésus » pour repérer et visiter une personne invisible ou âgée dans son quartier.</p>
+                            <div class="sermon-priere">« Seigneur Jésus, ouvre nos yeux sur ceux qui crient en silence "Je n'ai personne", et fais de nous tes mains tendues. Amen. »</div>
+                        </div>
+                    </details>
 
-        <details class="sermon-card">
-            <summary>▸ Sermon 5 : « Donner aux Suivants pour la Paix »</summary>
-            <div class="sermon-meta"><strong>Textes :</strong> Matthieu 10, 8 ; Jean 6, 9-11 ; 2 Corinthiens 1, 4 — <em>Créer une chaîne infinie de solidarité et de pardon</em></div>
-            <div class="sermon-body">
-                <p><strong>Accroche :</strong> La différence entre le <strong>Lac de Tibériade</strong> (qui reçoit l'eau du Jourdain et la donne au suivant : il regorge de vie) et la <strong>Mer Morte</strong> (qui garde tout pour elle : aucun poisson n'y survit).</p>
-                <ul>
-                    <li>Rompre le cycle du <em>donnant-donnant</em> : transmettre gratuitement au suivant le bien que l'on a reçu.</li>
-                    <li>Comme le jeune garçon aux cinq pains, le peu que nous donnons devient abondance dès qu'il circule de main en main.</li>
-                    <li>La paix durable naît lorsque chacun devient un fleuve vivant plutôt qu'une Mer Morte.</li>
-                </ul>
-                <p><strong>Défi de la semaine :</strong> Identifier son « suivant » et lui faire du bien gratuitement, sans attendre de retour.</p>
-                <div class="sermon-priere">« Seigneur, libère nos cœurs de la peur de manquer et fais de nous des canaux ouverts de ta grâce pour bâtir ta paix. Amen. »</div>
-            </div>
-        </details>
+                    <details class="sermon-card">
+                        <summary>▸ Sermon 4 : « La Miséricorde a des mains et des pieds »</summary>
+                        <div class="sermon-meta"><strong>Textes :</strong> Luc 10, 30-37 ; Jacques 2, 15-17 — <em>Révéler l'identité de la Mission d'Entraide La Divine Miséricorde (MEDIM)</em></div>
+                        <div class="sermon-body">
+                            <p><strong>Accroche :</strong> Un petit cœur ❤️ ou un émoticône 🙏 sur WhatsApp ne remplit pas l'estomac d'un jeune qui a faim et ne réchauffe pas une veuve isolée.</p>
+                            <ul>
+                                <li>La <em>Divine Miséricorde</em>, c'est avoir un cœur sensible à la misère de l'autre, comme les entrailles d'une mère.</li>
+                                <li>La méthode de la MEDIM tient en trois verbes du Bon Samaritain : <strong>voir</strong> la détresse, <strong>s'approcher</strong> sans juger, et <strong>prendre soin</strong> concrètement.</li>
+                                <li>L'entraide fraternelle est la preuve vivante de notre foi.</li>
+                            </ul>
+                            <p><strong>Défi de la semaine :</strong> Poser un acte concret de solidarité (temps, écoute, partage matériel) en faveur d'une personne dans le besoin.</p>
+                            <div class="sermon-priere">« Source de la Divine Miséricorde, donne à notre foi des mains pour relever et des pieds pour aller vers ceux qui souffrent. Amen. »</div>
+                        </div>
+                    </details>
+                    <details class="sermon-card">
+                        <summary>▸ Sermon 5 : « Donner aux Suivants pour la Paix »</summary>
+                        <div class="sermon-meta"><strong>Textes :</strong> Matthieu 10, 8 ; Jean 6, 9-11 ; 2 Corinthiens 1, 4 — <em>Créer une chaîne infinie de solidarité et de pardon</em></div>
+                        <div class="sermon-body">
+                            <p><strong>Accroche :</strong> La différence entre le <strong>Lac de Tibériade</strong> (qui reçoit l'eau du Jourdain et la donne au suivant : il regorge de vie) et la <strong>Mer Morte</strong> (qui garde tout pour elle : aucun poisson n'y survit).</p>
+                            <ul>
+                                <li>Rompre le cycle du <em>donnant-donnant</em> : transmettre gratuitement au suivant le bien que l'on a reçu.</li>
+                                <li>Comme le jeune garçon aux cinq pains, le peu que nous donnons devient abondance dès qu'il circule de main en main.</li>
+                                <li>La paix durable naît lorsque chacun devient un fleuve vivant plutôt qu'une Mer Morte.</li>
+                            </ul>
+                            <p><strong>Défi de la semaine :</strong> Identifier son « suivant » et lui faire du bien gratuitement, sans attendre de retour.</p>
+                            <div class="sermon-priere">« Seigneur, libère nos cœurs de la peur de manquer et fais de nous des canaux ouverts de ta grâce pour bâtir ta paix. Amen. »</div>
+                        </div>
+                    </details>
 
-        <details class="sermon-card">
-            <summary>▸ Sermon 6 (Spécial Jeunesse) : « Tu n'es pas une erreur, tu es un Éclaireur ! »</summary>
-            <div class="sermon-meta"><strong>Textes :</strong> 1 Timothée 4, 12 ; Jérémie 1, 6-8 — <em>Mobiliser la jeunesse face à la crise de sens et d'isolement</em></div>
-            <div class="sermon-body">
-                <p><strong>Accroche :</strong> Dieu n'a pas attendu que David, Jérémie ou Timothée aient des cheveux blancs pour leur confier des missions qui sauvent un peuple.</p>
-                <ul>
-                    <li>Rejeter le mensonge qui fait croire aux jeunes qu'ils sont inutiles ou trop jeunes pour agir.</li>
-                    <li>Devenir un <strong>Éclaireur de Communion</strong> dans son école, son université ou son quartier en devenant l'ami de celui qui est rejeté.</li>
-                    <li>Sortir de la prison des écrans pour honorer ses parents, écouter les aînés et devenir un modèle de fraternité.</li>
-                </ul>
-                <p><strong>Défi de la semaine :</strong> S'asseoir à côté d'un camarade isolé et devenir son soutien, tout en rejoignant les bénévoles des Éclaireurs de Communion.</p>
-                <div class="sermon-priere">« Seigneur Jésus, brise tout sentiment de rejet dans le cœur de cette jeunesse et oins-la pour qu'elle devienne une armée d'Éclaireurs de Communion. Amen. »</div>
-            </div>
-        </details>
+                    <details class="sermon-card">
+                        <summary>▸ Sermon 6 (Spécial Jeunesse) : « Tu n'es pas une erreur, tu es un Éclaireur ! »</summary>
+                        <div class="sermon-meta"><strong>Textes :</strong> 1 Timothée 4, 12 ; Jérémie 1, 6-8 — <em>Mobiliser la jeunesse face à la crise de sens et d'isolement</em></div>
+                        <div class="sermon-body">
+                            <p><strong>Accroche :</strong> Dieu n'a pas attendu que David, Jérémie ou Timothée aient des cheveux blancs pour leur confier des missions qui sauvent un peuple.</p>
+                            <ul>
+                                <li>Rejeter le mensonge qui fait croire aux jeunes qu'ils sont inutiles ou trop jeunes pour agir.</li>
+                                <li>Devenir un <strong>Éclaireur de Communion</strong> dans son école, son université ou son quartier en devenant l'ami de celui qui est rejeté.</li>
+                                <li>Sortir de la prison des écrans pour honorer ses parents, écouter les aînés et devenir un modèle de fraternité.</li>
+                            </ul>
+                            <p><strong>Défi de la semaine :</strong> S'asseoir à côté d'un camarade isolé et devenir son soutien, tout en rejoignant les bénévoles des Éclaireurs de Communion.</p>
+                            <div class="sermon-priere">« Seigneur Jésus, brise tout sentiment de rejet dans le cœur de cette jeunesse et oins-la pour qu'elle devienne une armée d'Éclaireurs de Communion. Amen. »</div>
+                        </div>
+                    </details>
 
-        <div style="text-align: center; margin-top: 2.5rem;">
-            <p><strong>Vous souhaitez inviter l'équipe de la MEDIM dans votre paroisse ou recevoir ces ressources pour votre groupe ?</strong></p>
-            <a href="contact.html" class="btn-or">✉️ Nous contacter</a>
-            <a href="devenir-eclaireur.html" class="btn-outline">🤝 Devenir Éclaireur</a>
-        </div>
-    </section>
-<section class="banner">
-  <h2>Donner Aux Suivants pour la Paix</h2>
-  <p><em class="citation-donner">« Donnez, et il vous sera donné : on versera dans votre sein une bonne mesure, serrée, secouée et qui déborde. (Luc 6:38) »</em></p>
-  <p class="citation-compteur"></p>
-  <p>Personne ne devrait porter son silence seul : un simple message suffit pour ouvrir la porte.</p>
-  <div class="hero-btns">
-    <button type="button" class="btn prev-citation">← Précédente</button>
-    <button type="button" class="btn next-citation">Suivante →</button>
-    <a class="btn" href="contact.html">Ouvrir la porte &amp; Nous écrire</a>
-  </div>
-</section>
-    
-        <footer>
-        <div style="margin-bottom: 12px;">
-            <img src="logo-medim.png" alt="Logo Officiel MEDIM" style="height: 55px; width: 55px; object-fit: contain; background: #ffffff; border-radius: 50%; padding: 3px; border: 2px solid #d4af37;">
-        </div>
-        <p><strong>Éclaireurs de Communion</strong> — Une œuvre portée par l'association <strong>MEDIM</strong> (Mission d'Entraide La Divine Miséricorde) avec le slogan <em>Donner Aux Suivants pour la Paix</em>.</p>
-        <p>
-            <a href="statuts.html">Identité & Mentions légales</a> |
-            <a href="charte.html">Charte Universelle</a> |
-            <a href="contact.html">Contact & Prière</a> |
-            <a href="don.html">Soutenir l'Œuvre</a>
-        </p>
-        <p>© 2026 Éclaireurs de Communion — Tous droits réservés.</p>
-                </footer>
+                    <div style="text-align: center; margin-top: 2.5rem;">
+                        <p><strong>Vous souhaitez inviter l'équipe de la MEDIM dans votre paroisse ou recevoir ces ressources pour votre groupe ?</strong></p>
+                        <a href="contact.html" class="btn-or">✉️ Nous contacter</a>
+                        <a href="devenir-eclaireur.html" class="btn-outline">🤝 Devenir Éclaireur</a>
+                    </div>
+                </section>
+
+                <section class="banner">
+                    <h2>Donner Aux Suivants pour la Paix</h2>
+                    <p><em class="citation-donner">« Donnez, et il vous sera donné : on versera dans votre sein une bonne mesure, serrée, secouée et qui déborde. (Luc 6:38) »</em></p>
+                    <p class="citation-compteur"></p>
+                    <p>Personne ne devrait porter son silence seul : un simple message suffit pour ouvrir la porte.</p>
+                    <div class="hero-btns">
+                        <button type="button" class="btn prev-citation">← Précédente</button>
+                        <button type="button" class="btn next-citation">Suivante →</button>
+                        <a class="btn" href="contact.html">Ouvrir la porte &amp; Nous écrire</a>
+                    </div>
+                </section>
+            </main>
+
+            <footer>
+                <div style="margin-bottom: 12px;">
+                    <img src="logo-medim.png" alt="Logo Officiel MEDIM" style="height: 55px; width: 55px; object-fit: contain; background: #ffffff; border-radius: 50%; padding: 3px; border: 2px solid #d4af37;">
+                </div>
+                <p><strong>Éclaireurs de Communion</strong> — Une œuvre portée par l'association <strong>MEDIM</strong> (Mission d'Entraide La Divine Miséricorde) avec le slogan <em>Donner Aux Suivants pour la Paix</em>.</p>
+                <p>
+                    <a href="statuts.html">Identité &amp; Mentions légales</a> |
+                    <a href="charte.html">Charte Universelle</a> |
+                    <a href="contact.html">Contact &amp; Prière</a> |
+                    <a href="don.html">Soutenir l'Œuvre</a>
+                </p>
+                <p>© 2026 Éclaireurs de Communion — Tous droits réservés.</p>
+            </footer>
         </div>
     </div>
 
