@@ -3,46 +3,98 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Devenir Éclaireur — Éclaireurs de Communion (MEDIM)</title>
+    <title>Contact, Entraide &amp; Prière — Éclaireurs de Communion</title>
     <link rel="icon" type="image/png" href="logo-medim.png">
     <link rel="stylesheet" href="style.css">
     <style>
         :root {
-            --marron-fonce: #3b2412;
-            --marron-doux: #5c3a1e;
+            --bleu-nuit: #3b2412;
+            --bleu-doux: #5c3a1e;
             --or-lumiere: #c99a3e;
             --blanc: #ffffff;
             --fond-page: #f8f1e4;
-            --texte-marron: #4a3728;
+            --texte-gris: #4a3728;
         }
         .page-banner {
-            background: linear-gradient(135deg, var(--marron-fonce) 0%, var(--marron-doux) 100%);
-            color: var(--blanc);
+            background: linear-gradient(135deg, #3b2412 0%, #5c3a1e 100%);
+            color: #ffffff;
             text-align: center;
             padding: 60px 20px;
-            border-bottom: 4px solid var(--or-lumiere);
+            border-bottom: 4px solid #c99a3e;
         }
-        .page-banner h1 { font-size: 2.2rem; margin-bottom: 12px; color: var(--blanc); }
+        .page-banner h1 { font-size: 2.2rem; margin-bottom: 12px; color: #ffffff; }
         .page-banner p { max-width: 720px; margin: 0 auto; color: #f8efe2; font-size: 1.1rem; }
 
-        .charte-box {
-            background-color: var(--blanc);
-            border-left: 5px solid var(--or-lumiere);
-            padding: 35px;
-            border-radius: 8px;
-            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
-            margin-bottom: 45px;
-            color: var(--marron-fonce);
+        .portails-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 25px;
+            margin-bottom: 55px;
         }
-        .charte-box h2 { color: var(--marron-fonce); margin-bottom: 15px; }
-        .charte-list { list-style: none; margin-top: 15px; padding: 0; }
-        .charte-list li {
-            padding: 10px 0;
-            border-bottom: 1px solid #eadfce;
+        .portail-card {
+            background-color: var(--blanc);
+            padding: 30px 25px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            border-top: 4px solid var(--bleu-nuit);
             display: flex;
-            align-items: flex-start;
-            gap: 10px;
-            color: var(--texte-marron);
+            flex-direction: column;
+            justify-content: space-between;
+            transition: transform 0.3s;
+        }
+        .portail-card:hover {
+            transform: translateY(-5px);
+            border-top-color: var(--or-lumiere);
+        }
+        .portail-card h3 { color: var(--bleu-nuit); margin: 12px 0; font-size: 1.25rem; }
+        .portail-card p { color: var(--texte-gris); font-size: 0.95rem; margin-bottom: 20px; }
+
+        .btn-portail {
+            background-color: var(--bleu-nuit);
+            color: var(--blanc);
+            text-align: center;
+            padding: 12px 18px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 0.95rem;
+            transition: background-color 0.3s;
+        }
+        .btn-portail:hover {
+            background-color: var(--or-lumiere);
+            color: var(--bleu-nuit);
+        }
+
+        .form-container {
+            background-color: var(--blanc);
+            padding: 40px 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 18px rgba(0,0,0,0.06);
+            max-width: 750px;
+            margin: 0 auto;
+            border-left: 5px solid var(--or-lumiere);
+        }
+        .form-group { margin-bottom: 20px; }
+        .form-group label {
+            display: block;
+            font-weight: bold;
+            color: var(--bleu-nuit);
+            margin-bottom: 8px;
+        }
+        .form-group input, .form-group select, .form-group textarea {
+            width: 100%;
+            padding: 12px 15px;
+            border: 1px solid #d9c5a3;
+            border-radius: 6px;
+            font-size: 1rem;
+            background-color: var(--fond-page);
+            color: #2b1a0e;
+            box-sizing: border-box;
+        }
+        .form-group input:focus, .form-group select:focus, .form-group textarea:focus {
+            outline: none;
+            border-color: var(--or-lumiere);
+            background-color: var(--blanc);
         }
     </style>
 </head>
@@ -52,57 +104,104 @@
     <div id="zoom-wrap">
         <div id="page-zoom">
             <section class="page-banner">
-                <h1>Devenir Éclaireur de Communion</h1>
-                <p>Rejoignez une chaîne fraternelle discrète et concrète pour briser l'isolement près de chez vous ou à travers le monde.</p>
-                <img src="assets/img4.jpg" alt="Une dame âgée souriante, les mains tenues avec tendresse" style="display: block; width: 100%; max-width: 760px; height: auto; margin: 24px auto 0; border-radius: 10px; border: 3px solid #c99a3e;">
+                <h1>La Porte Ouverte : Contact, Entraide &amp; Prière</h1>
+                <p>Que vous ayez besoin d'une main tendue, d'une écoute fraternelle ou que vous souhaitiez rejoindre l'œuvre de la MEDIM, choisissez l'espace qui correspond à votre démarche.</p>
             </section>
-            <main class="container">
-                <div class="charte-box">
-                    <h2>Nos engagements fraternels</h2>
-                    <ul class="charte-list">
-                        <li><span>🕊️</span><span><strong>Présence bienveillante :</strong> écouter sans juger et respecter la dignité de chaque personne accompagnée.</span></li>
-                        <li><span>🤝</span><span><strong>Gratuité et discrétion :</strong> chaque geste d'entraide est offert librement et dans la confidentialité.</span></li>
-                        <li><span>🌍</span><span><strong>Esprit de paix :</strong> bâtir des ponts entre les générations, les familles et les communautés.</span></li>
-                    </ul>
+          <main class="container">
+                <h2 class="section-title">Nos Espaces d'Accueil &amp; Formulaires</h2>
+                <p class="section-subtitle">Chaque demande est traitée avec bienveillance, discrétion et gratuité par notre équipe.</p>
+
+                <div class="portails-grid">
+                    <div class="portail-card">
+                        <div>
+                            <span style="font-size: 2rem;">🆘</span>
+                            <h3>Demander de l'Aide</h3>
+                            <p>Vous traversez une difficulté matérielle, un isolement ou vous avez besoin d'un accompagnement administratif ? Signalez-le en toute confidentialité.</p>
+                        </div>
+                        <a href="#ecrire-direct" data-sujet="aide" class="btn-portail">Accéder au formulaire d'aide</a>
+                    </div>
+
+                    <div class="portail-card">
+                        <div>
+                            <span style="font-size: 2rem;">🤝</span>
+                            <h3>Devenir Éclaireur</h3>
+                            <p>Vous souhaitez devenir Sentinelle dans votre quartier, Bâtisseur par vos talents ou Ambassadeur dans votre pays ? Rejoignez nos équipes.</p>
+                        </div>
+                        <a href="#ecrire-direct" data-sujet="benevole" class="btn-portail">M'inscrire comme bénévole</a>
+                    </div>
+
+                    <div class="portail-card">
+                        <div>
+                            <span style="font-size: 2rem;">🙏</span>
+                            <h3>Intention de Prière (CePEI)</h3>
+                            <p>Confiez une intention de prière, une épreuve familiale ou un projet concret à l'intercession de la <strong>Paroisse Jésus le Bon Berger</strong>.</p>
+                        </div>
+                        <a href="#ecrire-direct" data-sujet="priere" class="btn-portail">Confier une intention</a>
+                    </div>
+
+                    <div class="portail-card">
+                        <div>
+                            <span style="font-size: 2rem;">🎬</span>
+                            <h3>Partenaires &amp; Olympiades</h3>
+                            <p>Pour proposer un partenariat à la MEDIM, participer au Ciné-Club ou envoyer votre création aux Olympiades de la Parole.</p>
+                        </div>
+                        <a href="#ecrire-direct" data-sujet="partenaire" class="btn-portail">Participer ou devenir partenaire</a>
+                    </div>
+                </div>
+              <div id="ecrire-direct" class="form-container">
+                    <h2 style="color: #3b2412; margin-bottom: 10px;">✉️ Écrire directement à l'Association MEDIM</h2>
+                    <p style="color: #4a3728; margin-bottom: 25px;">Remplissez ce formulaire simple : votre message parviendra directement à notre secrétariat fraternel.</p>
+
+                    <form action="https://formspree.io/f/maeqpreb" method="POST">
+                        <div class="form-group">
+                            <label for="nom">Votre Nom et Prénom *</label>
+                            <input type="text" id="nom" name="nom" placeholder="Ex : Jean Dupont" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contact-info">Votre Email ou Numéro WhatsApp *</label>
+                            <input type="text" id="contact-info" name="contact" placeholder="Pour que nous puissions vous répondre" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="pays">Ville et Pays *</label>
+                            <input type="text" id="pays" name="pays" placeholder="Ex : Parakou, Bénin / Paris, France..." required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="objet">Objet de votre démarche *</label>
+                            <select id="objet" name="objet" required>
+                                <option value="aide">🆘 Demander de l'aide ou un accompagnement</option>
+                                <option value="benevole">🤝 Devenir Éclaireur / Bénévole</option>
+                                <option value="priere">🙏 Confier une intention de prière (CePEI)</option>
+                                <option value="partenaire">🎬 Partenariat / Ciné-Club / Olympiades</option>
+                                <option value="autre">✉️ Autre message fraternel</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Votre Message *</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Écrivez ici votre demande, votre intention de prière ou votre proposition..." required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn-primary" style="border: none; cursor: pointer; width: 100%; font-size: 1.05rem;">
+                            🕊️ Envoyer mon message à la MEDIM
+                        </button>
+                    </form>
                 </div>
 
-                <div class="grid-3">
-                    <div class="card">
-                        <span class="niveau-badge">Niveau 1 • Proximité</span>
-                        <div class="card-icon">🕯️</div>
-                        <h3>La Sentinelle</h3>
-                        <p>Vous veillez sur votre immeuble, votre quartier ou votre paroisse. Vous repérez les personnes isolées, passez un appel fraternel, rendez visite à un aîné ou signalez une urgence à l'association.</p>
-                        <a href="contact.html?sujet=benevole" class="card-link">M'inscrire comme Sentinelle →</a>
+                <section class="banner">
+                    <h2>Donner Aux Suivants pour la Paix</h2>
+                    <p><em class="citation-donner">« Donnez, et il vous sera donné : on versera dans votre sein une bonne mesure, serrée, secouée et qui déborde. (Luc 6:38) »</em></p>
+                    <p class="citation-compteur"></p>
+                    <p>Personne ne devrait porter son silence seul : un simple message suffit pour ouvrir la porte.</p>
+                    <div class="hero-btns">
+                        <button type="button" class="btn prev-citation">← Précédente</button>
+                        <button type="button" class="btn next-citation">Suivante →</button>
+                        <a class="btn" href="contact.html">Ouvrir la porte &amp; Nous écrire</a>
                     </div>
-
-                    <div class="card">
-                        <span class="niveau-badge">Niveau 2 • Action &amp; Talents</span>
-                        <div class="card-icon">🛠️</div>
-                        <h3>Le Bâtisseur</h3>
-                        <p>Vous mettez vos compétences concrètes au service des autres : aide aux devoirs, démarches administratives, soutien informatique, accompagnement professionnel ou animation du Ciné-Club.</p>
-                        <a href="contact.html?sujet=benevole" class="card-link">Devenir Bâtisseur →</a>
-                    </div>
-
-                    <div class="card">
-                        <span class="niveau-badge">Niveau 3 • Rayonnement Mondial</span>
-                        <div class="card-icon">🌍</div>
-                        <h3>L'Ambassadeur</h3>
-                        <p>Depuis votre ville ou votre pays à l'étranger, vous relayez la vision des Éclaireurs de Communion, rassemblez de nouveaux bénévoles locaux et coordonnez les actions avec la MEDIM.</p>
-                        <a href="contact.html?sujet=benevole" class="card-link">Devenir Ambassadeur →</a>
-                    </div>
-                </div>
+                </section>
             </main>
-            <section class="banner">
-                <h2>Donner Aux Suivants pour la Paix</h2>
-                <p><em class="citation-donner">« Donnez, et il vous sera donné : on versera dans votre sein une bonne mesure, serrée, secouée et qui déborde. (Luc 6:38) »</em></p>
-                <p class="citation-compteur"></p>
-                <p>Personne ne devrait porter son silence seul : un simple message suffit pour ouvrir la porte.</p>
-                <div class="hero-btns">
-                    <button type="button" class="btn prev-citation">← Précédente</button>
-                    <button type="button" class="btn next-citation">Suivante →</button>
-                    <a class="btn" href="contact.html">Ouvrir la porte &amp; Nous écrire</a>
-                </div>
-            </section>
 
             <footer>
                 <div style="margin-bottom: 12px;">
@@ -120,6 +219,18 @@
         </div>
     </div>
 
+    <script>
+        const selectObjet = document.getElementById('objet');
+        const sujetParam = new URLSearchParams(window.location.search).get('sujet');
+        if (sujetParam && selectObjet && selectObjet.querySelector('option[value="' + sujetParam + '"]')) {
+            selectObjet.value = sujetParam;
+        }
+        document.querySelectorAll('.btn-portail[data-sujet]').forEach((btn) => {
+            btn.addEventListener('click', () => {
+                if (selectObjet) selectObjet.value = btn.dataset.sujet;
+            });
+        });
+    </script>
     <script src="citations.js" defer></script>
     <script src="menu.js"></script>
 </body>
