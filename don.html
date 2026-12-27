@@ -4,118 +4,116 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Faire un Don — Éclaireurs de Communion (MEDIM)</title>
-<link rel="icon" type="image/png" href="logo-medim.png">
+    <link rel="icon" type="image/png" href="logo-medim.png">
     <link rel="stylesheet" href="style.css">
+    <style>
+        :root {
+            --marron-fonce: #3b2412;
+            --marron-doux: #5c3a1e;
+            --or-lumiere: #c99a3e;
+            --blanc: #ffffff;
+            --fond-page: #f8f1e4;
+            --texte-marron: #4a3728;
+        }
+        .page-banner {
+            background: linear-gradient(135deg, var(--marron-fonce) 0%, var(--marron-doux) 100%);
+            color: var(--blanc);
+            text-align: center;
+            padding: 60px 20px;
+            border-bottom: 4px solid var(--or-lumiere);
+        }
+        .page-banner h1 { font-size: 2.2rem; margin-bottom: 12px; color: var(--blanc); }
+        .page-banner p { max-width: 720px; margin: 0 auto; color: #f8efe2; font-size: 1.1rem; }
+
+        .entraide-banner {
+            background: linear-gradient(135deg, var(--marron-fonce) 0%, var(--marron-doux) 100%);
+            color: var(--blanc);
+            text-align: center;
+            padding: 40px 24px;
+            border-radius: 12px;
+            border-top: 4px solid var(--or-lumiere);
+            margin-top: 45px;
+        }
+        .entraide-banner h2 { color: var(--blanc); margin-bottom: 12px; }
+    </style>
 </head>
 <body>
+    <header class="topbar" id="topbar"></header>
 
-    <!-- MENU PRINCIPAL UNIFORMISÉ -->
-    <header>
-        <div class="nav-container">
-            <a href="index.html" class="logo" style="display: flex; align-items: center; gap: 10px;">
-    <img src="logo-medim.png" alt="Logo Officiel MEDIM" style="height: 44px; width: auto; background: #ffffff; border-radius: 50%; padding: 2px;">
-    <span>Éclaireurs de Communion</span>
-</a>
-            <nav>
-                <ul>
-                    <li><a href="index.html">Accueil</a></li>
-                    <li><a href="medim.html">Qui sommes-nous ? (MEDIM)</a></li>
-                    <li><a href="devenir-eclaireur.html">Devenir Éclaireur</a></li>
-                    <li><a href="predications.html">Prédications</a></li>
-                    <li><a href="reconciliation.html">Réconciliation</a></li>
-                    <li><a href="pelerinage.html">Pèlerinage Israël</a></li>
-                    <li><a href="boutique.html">Boutique</a></li>
-                    <li><a href="contact.html">Contact</a></li>
-                    <li><a href="don.html"  class="active" class="btn-don-menu">🤍 FAIRE UN DON</a></li>
-                    <li class="lang-box">
-                        <span>🌍</span>
-                        <div id="google_translate_element"></div>
-                    </li>
-                </ul>
-            </nav>
-        </div>
-    </header>
+    <div id="zoom-wrap">
+        <div id="page-zoom">
+            <section class="page-banner">
+                <h1>Soutenir l'Œuvre</h1>
+                <p>Chaque geste, même modeste, permet d'apporter un secours concret, discret et fraternel aux personnes en difficulté.</p>
+                <img src="assets/img5.jpg" alt="Des mains unies en signe d'entraide et de solidarité" style="display: block; width: 100%; max-width: 760px; height: auto; margin: 24px auto 0; border-radius: 10px; border: 3px solid #c99a3e;">
+            </section>
+            <main class="container">
+                <div class="manifeste-box">
+                    <h3>🤍 Pourquoi soutenir la MEDIM ?</h3>
+                    <p>
+                        Les <strong>Éclaireurs de Communion</strong> reposent sur le bénévolat et la générosité. Vos dons financent directement l'aide matérielle d'urgence aux familles, l'accompagnement scolaire des jeunes et le soutien aux personnes isolées.
+                    </p>
+                </div>
 
-    <!-- BANNIÈRE DE PAGE -->
-    <section class="hero" style="padding: 60px 20px;">
-        <h1>Soutenir l'Œuvre</h1>
-        <p>Chaque geste, même modeste, permet d'apporter un secours concret, discret et fraternel aux personnes en difficulté.</p>
-    </section>
-    <!-- CONTENU PRINCIPAL -->
-    <main class="container">
-        <div class="manifeste-box">
-            <h3>🤍 Pourquoi soutenir la MEDIM ?</h3>
-            <p>
-                Les <strong>Éclaireurs de Communion</strong> reposent sur le bénévolat et la générosité. Vos dons financent directement l'aide matérielle d'urgence aux familles, l'accompagnement scolaire des jeunes et le soutien aux personnes isolées.
-            </p>
-        </div>
+                <h2 class="section-title">Comment contribuer ?</h2>
+                <p class="section-subtitle">Choisissez le moyen le plus simple pour vous d'accompagner notre mission.</p>
 
-        <h2 class="section-title">Comment contribuer ?</h2>
-        <p class="section-subtitle">Choisissez le moyen le plus simple pour vous d'accompagner notre mission.</p>
+                <div class="grid-3">
+                    <div class="card">
+                        <div class="card-icon">📱</div>
+                        <h3>Mobile Money &amp; Transfert</h3>
+                        <p>Pour un don rapide depuis l'Afrique de l'Ouest ou l'international (MTN MoMo, Moov Money, Celtiis, Wave, Western Union, Ria).</p>
+                        <a href="contact.html#ecrire-direct" class="btn-primary" style="margin-top: 15px; width: 100%; text-align: center;">Demander les coordonnées</a>
+                    </div>
 
-        <div class="grid-3">
-            <!-- OPTION 1 : MOBILE MONEY / TRANSFERT -->
-            <div class="card">
-                <div class="card-icon">📱</div>
-                <h3>Mobile Money & Transfert</h3>
-                <p>Pour un don rapide depuis l'Afrique de l'Ouest ou l'international (MTN MoMo, Moov Money, Wave, Western Union, Ria).</p>
-                <a href="contact.html#ecrire-direct" class="btn-primary" style="margin-top: 15px; width: 100%; text-align: center;">Demander les coordonnées</a>
-            </div>
+                    <div class="card">
+                        <div class="card-icon">🏦</div>
+                        <h3>Virement Bancaire</h3>
+                        <p>Vous souhaitez effectuer un virement ponctuel ou régulier sur le compte de l'association MEDIM.</p>
+                        <a href="contact.html#ecrire-direct" class="btn-primary" style="margin-top: 15px; width: 100%; text-align: center;">Recevoir le RIB / IBAN</a>
+                    </div>
 
-            <!-- OPTION 2 : VIREMENT BANCAIRE -->
-            <div class="card">
-                <div class="card-icon">🏦</div>
-                <h3>Virement Bancaire</h3>
-                <p>Vous souhaitez effectuer un virement ponctuel ou régulier sur le compte de l'association MEDIM.</p>
-                <a href="contact.html#ecrire-direct" class="btn-primary" style="margin-top: 15px; width: 100%; text-align: center;">Recevoir le RIB / IBAN</a>
-            </div>
+                    <div class="card">
+                        <div class="card-icon">📦</div>
+                        <h3>Don en Nature &amp; Parrainage</h3>
+                        <p>Fournitures scolaires, denrées alimentaires, vêtements ou parrainage direct d'une action locale.</p>
+                        <a href="contact.html#ecrire-direct" class="btn-primary" style="margin-top: 15px; width: 100%; text-align: center;">Nous contacter</a>
+                    </div>
+                </div>
 
-            <!-- OPTION 3 : DON EN NATURE -->
-            <div class="card">
-                <div class="card-icon">📦</div>
-                <h3>Don en Nature & Parrainage</h3>
-                <p>Fournitures scolaires, denrées alimentaires, vêtements ou parrainage direct d'une action locale.</p>
-                <a href="contact.html#ecrire-direct" class="btn-primary" style="margin-top: 15px; width: 100%; text-align: center;">Nous contacter</a>
-            </div>
-        </div>
+                <div class="entraide-banner">
+                    <h2>Donner Aux Suivants pour la Paix</h2>
+                    <p style="max-width: 700px; margin: 0 auto 20px auto; color: #f8efe2;">
+                        Pour toute question concernant l'affectation des dons ou pour recevoir un reçu, notre secrétariat fraternel reste à votre entière disposition.
+                    </p>
+                    <p style="font-weight: bold; color: #e6c16d;">Email : contact@eclaireursdecommunion.org</p>
+                </div>
+                <section class="banner">
+                    <h2>Donner Aux Suivants pour la Paix</h2>
+                    <p><em class="citation-donner">« Donnez, et il vous sera donné : on versera dans votre sein une bonne mesure, serrée, secouée et qui déborde. (Luc 6:38) »</em></p>
+                    <p class="citation-compteur"></p>
+                    <p>Personne ne devrait porter son silence seul : un simple message suffit pour ouvrir la porte.</p>
+                    <div class="hero-btns">
+                        <button type="button" class="btn prev-citation">← Précédente</button>
+                        <button type="button" class="btn next-citation">Suivante →</button>
+                        <a class="btn" href="contact.html">Ouvrir la porte &amp; Nous écrire</a>
+                    </div>
+                </section>
+            </main>
 
-        <!-- MESSAGE DE TRANSPARENCE -->
-        <div class="entraide-banner" style="margin-top: 50px;">
-            <h2>Donner Aux Suivants pour la Paix</h2>
-            <p style="max-width: 700px; margin: 0 auto 20px auto; color: #ffffff !important; opacity: 1 !important;">
-                Pour toute question concernant l'affectation des dons ou pour recevoir un reçu, notre secrétariat fraternel reste à votre entière disposition.
-            </p>
-            <p style="font-weight: bold; color: var(--or-lumiere);">Email : contact@eclaireursdecommunion.org</p>
-        </div>
-
-    <section class="banner">
-  <h2>Donner Aux Suivants pour la Paix</h2>
-  <p><em class="citation-donner">« Donnez, et il vous sera donné : on versera dans votre sein une bonne mesure, serrée, secouée et qui déborde. (Luc 6:38) »</em></p>
-  <p class="citation-compteur"></p>
-  <p>Personne ne devrait porter son silence seul : un simple message suffit pour ouvrir la porte.</p>
-  <div class="hero-btns">
-    <button type="button" class="btn prev-citation">← Précédente</button>
-    <button type="button" class="btn next-citation">Suivante →</button>
-    <a class="btn" href="contact.html">Ouvrir la porte &amp; Nous écrire</a>
-  </div>
-</section>
-
-    </main>
-    
-    <!-- PIED DE PAGE UNIFORMISÉ -->
-        <footer>
-        <div style="margin-bottom: 12px;">
-            <img src="logo-medim.png" alt="Logo Officiel MEDIM" style="height: 55px; width: 55px; object-fit: contain; background: #ffffff; border-radius: 50%; padding: 3px; border: 2px solid #d4af37;">
-        </div>
-        <p><strong>Éclaireurs de Communion</strong> — Une œuvre portée par l'association <strong>MEDIM</strong> (Mission d'Entraide La Divine Miséricorde) avec le slogan <em>Donner Aux Suivants pour la Paix</em>.</p>
-        <p>
-            <a href="statuts.html">Identité & Mentions légales</a> |
-            <a href="charte.html">Charte Universelle</a> |
-            <a href="contact.html">Contact & Prière</a> |
-            <a href="don.html">Soutenir l'Œuvre</a>
-        </p>
-        <p>© 2026 Éclaireurs de Communion — Tous droits réservés.</p>
-                </footer>
+            <footer>
+                <div style="margin-bottom: 12px;">
+                    <img src="logo-medim.png" alt="Logo Officiel MEDIM" style="height: 55px; width: 55px; object-fit: contain; background: #ffffff; border-radius: 50%; padding: 3px; border: 2px solid #d4af37;">
+                </div>
+                <p><strong>Éclaireurs de Communion</strong> — Une œuvre portée par l'association <strong>MEDIM</strong> (Mission d'Entraide La Divine Miséricorde) avec le slogan <em>Donner Aux Suivants pour la Paix</em>.</p>
+                <p>
+                    <a href="statuts.html">Identité &amp; Mentions légales</a> |
+                    <a href="charte.html">Charte Universelle</a> |
+                    <a href="contact.html">Contact &amp; Prière</a> |
+                    <a href="don.html">Soutenir l'Œuvre</a>
+                </p>
+                <p>© 2026 Éclaireurs de Communion — Tous droits réservés.</p>
+            </footer>
         </div>
     </div>
 
