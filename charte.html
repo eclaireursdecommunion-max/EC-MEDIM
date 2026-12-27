@@ -7,131 +7,129 @@
     <link rel="icon" type="image/png" href="logo-medim.png">
     <link rel="stylesheet" href="style.css">
     <style>
+        :root {
+            --marron-fonce: #3b2412;
+            --marron-doux: #5c3a1e;
+            --or-lumiere: #c99a3e;
+            --blanc: #ffffff;
+            --fond-page: #f8f1e4;
+            --texte-marron: #4a3728;
+        }
         .charte-hero {
             text-align: center;
-            padding: 3rem 1.5rem;
-            background: linear-gradient(rgba(10, 25, 47, 0.92), rgba(10, 25, 47, 0.96));
-            border-bottom: 2px solid #d4af37;
+            padding: 60px 20px;
+            background: linear-gradient(135deg, var(--marron-fonce) 0%, var(--marron-doux) 100%);
+            color: var(--blanc);
+            border-bottom: 4px solid var(--or-lumiere);
         }
-        .charte-hero h1 { color: #d4af37; margin-bottom: 0.6rem; }
-        .charte-section { max-width: 950px; margin: 2.5rem auto; padding: 0 1.5rem; line-height: 1.7; }
+        .charte-hero h1 { color: var(--blanc); margin-bottom: 12px; }
+        .charte-hero p { max-width: 720px; margin: 0 auto; color: #f8efe2; font-size: 1.05rem; }
+        .charte-section { max-width: 950px; margin: 2.5rem auto; padding: 0 1.5rem; line-height: 1.7; color: var(--texte-marron); }
         .article-card {
-            background: rgba(255, 255, 255, 0.04);
-            border-left: 4px solid #d4af37;
+            background: var(--blanc);
+            border: 1px solid #d9c5a3;
+            border-left: 5px solid var(--or-lumiere);
             border-radius: 8px;
             padding: 1.4rem 1.6rem;
             margin-bottom: 1.3rem;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+            color: var(--texte-marron);
         }
-        .article-card h3 { color: #d4af37; margin-top: 0; margin-bottom: 0.5rem; }
-        .btn-or { display: inline-block; background-color: #d4af37; color: #0a192f; font-weight: bold; padding: 0.9rem 1.8rem; border-radius: 8px; text-decoration: none; margin-top: 1rem; }
+        .article-card h3 { color: var(--marron-fonce); margin-top: 0; margin-bottom: 0.5rem; }
+        .btn-or {
+            display: inline-block;
+            background-color: var(--or-lumiere);
+            color: var(--marron-fonce);
+            font-weight: bold;
+            padding: 0.9rem 1.8rem;
+            border-radius: 8px;
+            text-decoration: none;
+            margin-top: 1rem;
+        }
     </style>
 </head>
 <body>
+    <header class="topbar" id="topbar"></header>
 
-    <header>
-        <nav>
-            <a href="index.html" class="logo" style="display: inline-flex; align-items: center; gap: 10px;">
-                <img src="logo-medim.png" alt="Logo Officiel MEDIM" style="height: 45px; width: 45px; object-fit: contain; background: #ffffff; border-radius: 50%; padding: 2px;">
-                <span>Éclaireurs de Communion</span>
-            </a>
-            <ul>
-                <li><a href="index.html">Accueil</a></li>
-                <li><a href="medim.html">Qui sommes-nous ? (MEDIM)</a></li>
-                <li><a href="devenir-eclaireur.html">Devenir Éclaireur</a></li>
-                <li><a href="predications.html">Prédications</a></li>
-                <li><a href="reconciliation.html">Réconciliation</a></li>
-                <li><a href="pelerinage.html">Pèlerinage Israël</a></li>
-                <li><a href="boutique.html">Boutique</a></li>
-                <li><a href="contact.html">Contact</a></li>
-                <li><a href="don.html" class="btn-don">🤍 FAIRE UN DON</a></li>
-                <li style="display: flex; align-items: center; gap: 5px;">
-                    <span>🌍</span>
-                    <div id="google_translate_element"></div>
-                </li>
-            </ul>
-        </nav>
-    </header>
+    <div id="zoom-wrap">
+        <div id="page-zoom">
+            <section class="charte-hero">
+                <h1>🕊 Charte Universelle des Éclaireurs de Communion</h1>
+                <p><em>« Donner Aux Suivants pour la Paix — Entraide communautaire, force efficace d'antipauvreté »</em></p>
+            </section>
+            <main>
+                <section class="charte-section">
+                    <p>Tout bénévole, membre, partenaire ou sympathisant qui s'engage au sein des <strong>Éclaireurs de Communion (MEDIM)</strong> adhère aux sept (7) engagements fondamentaux suivants :</p>
 
-    <section class="charte-hero">
-        <h1>🕊 Charte Universelle des Éclaireurs de Communion</h1>
-        <p><em>« Donner Aux Suivants pour la Paix — Entraide communautaire, force efficace d'antipauvreté »</em></p>
-    </section>
+                    <div class="article-card">
+                        <h3>Article 1 — La dignité sacrée de chaque être humain</h3>
+                        <p>Nous accueillons toute personne sans distinction d'origine, d'âge, de condition sociale ou de parcours. Celui qui souffre de l'isolement ou de la précarité n'est jamais traité comme un assisté, mais comme un frère ou une sœur digne de respect.</p>
+                    </div>
 
-    <section class="charte-section">
-        <p>Tout bénévole, membre, partenaire ou sympathisant qui s'engage au sein des <strong>Éclaireurs de Communion (MEDIM)</strong> adhère aux sept (7) engagements fondamentaux suivants :</p>
+                    <div class="article-card">
+                        <h3>Article 2 — La gratuité du cœur</h3>
+                        <p>L'écoute, l'accompagnement moral, la médiation familiale et la prière offerts par les Éclaireurs de Communion sont totalement gratuits. Nous avons reçu gratuitement, nous donnons gratuitement.</p>
+                    </div>
 
-        <div class="article-card">
-            <h3>Article 1 — La dignité sacrée de chaque être humain</h3>
-            <p>Nous accueillons toute personne sans distinction d'origine, d'âge, de condition sociale ou de parcours. Celui qui souffre de l'isolement ou de la précarité n'est jamais traité comme un assisté, mais comme un frère ou une sœur digne de respect.</p>
+                    <div class="article-card">
+                        <h3>Article 3 — La discrétion et le secret absolu</h3>
+                        <p>Les confidences, les ruptures familiales et les difficultés matérielles partagées par les personnes accompagnées restent strictement confidentielles. Nous protégeons l'honneur de chacun en refusant tout spectacle ou exposition publique des personnes aidées.</p>
+                    </div>
+
+                    <div class="article-card">
+                        <h3>Article 4 — L'écoute bienveillante sans jugement</h3>
+                        <p>Un Éclaireur ne condamne pas et ne fait pas la leçon : il écoute avec patience, apaise les tensions et aide chacun à retrouver l'espérance et le chemin de la réconciliation.</p>
+                    </div>
+
+                    <div class="article-card">
+                        <h3>Article 5 — La chaîne du « Donner aux Suivants »</h3>
+                        <p>Nous croyons que la paix se bâtit lorsque chaque personne relevée devient à son tour capable d'aider son prochain. Chacun s'engage à faire circuler le bien reçu autour de lui.</p>
+                    </div>
+
+                    <div class="article-card">
+                        <h3>Article 6 — L'entraide concrète contre la pauvreté</h3>
+                        <p>La foi et la fraternité s'expriment par des actes visibles : visites aux personnes isolées, soutien scolaire et orientation des jeunes, réconciliation des foyers et solidarité matérielle envers les plus vulnérables.</p>
+                    </div>
+
+                    <div class="article-card">
+                        <h3>Article 7 — La communion et l'esprit de paix</h3>
+                        <p>Les Éclaireurs de Communion œuvrent en harmonie avec les familles, les communautés chrétiennes et tous les artisans de bonne volonté pour faire reculer la division et bâtir une société fraternelle.</p>
+                    </div>
+
+                    <div style="text-align: center; margin-top: 2rem;">
+                        <a href="devenir-eclaireur.html" class="btn-or">🤝 Adhérer à la Charte et Devenir Éclaireur</a>
+                    </div>
+                </section>
+                <section class="banner">
+                    <h2>Donner Aux Suivants pour la Paix</h2>
+                    <p><em class="citation-donner">« Donnez, et il vous sera donné : on versera dans votre sein une bonne mesure, serrée, secouée et qui déborde. (Luc 6:38) »</em></p>
+                    <p class="citation-compteur"></p>
+                    <p>Personne ne devrait porter son silence seul : un simple message suffit pour ouvrir la porte.</p>
+                    <div class="hero-btns">
+                        <button type="button" class="btn prev-citation">← Précédente</button>
+                        <button type="button" class="btn next-citation">Suivante →</button>
+                        <a class="btn" href="contact.html">Ouvrir la porte &amp; Nous écrire</a>
+                    </div>
+                </section>
+            </main>
+
+            <footer>
+                <div style="margin-bottom: 12px;">
+                    <img src="logo-medim.png" alt="Logo Officiel MEDIM" style="height: 55px; width: 55px; object-fit: contain; background: #ffffff; border-radius: 50%; padding: 3px; border: 2px solid #d4af37;">
+                </div>
+                <p><strong>Éclaireurs de Communion</strong> — Une œuvre portée par l'association <strong>MEDIM</strong> (Mission d'Entraide La Divine Miséricorde) avec le slogan <em>Donner Aux Suivants pour la Paix</em>.</p>
+                <p>
+                    <a href="statuts.html">Identité &amp; Mentions légales</a> |
+                    <a href="charte.html">Charte Universelle</a> |
+                    <a href="contact.html">Contact &amp; Prière</a> |
+                    <a href="don.html">Soutenir l'Œuvre</a>
+                </p>
+                <p>© 2026 Éclaireurs de Communion — Tous droits réservés.</p>
+            </footer>
         </div>
+    </div>
 
-        <div class="article-card">
-            <h3>Article 2 — La gratuité du cœur</h3>
-            <p>L'écoute, l'accompagnement moral, la médiation familiale et la prière offerts par les Éclaireurs de Communion sont totalement gratuits. Nous avons reçu gratuitement, nous donnons gratuitement.</p>
-        </div>
-
-        <div class="article-card">
-            <h3>Article 3 — La discrétion et le secret absolu</h3>
-            <p>Les confidences, les ruptures familiales et les difficultés matérielles partagées par les personnes accompagnées restent strictement confidentielles. Nous protégeons l'honneur de chacun en refusant tout spectacle ou exposition publique des personnes aidées.</p>
-        </div>
-
-        <div class="article-card">
-            <h3>Article 4 — L'écoute bienveillante sans jugement</h3>
-            <p>Un Éclaireur ne condamne pas et ne fait pas la leçon : il écoute avec patience, apaise les tensions et aide chacun à retrouver l'espérance et le chemin de la réconciliation.</p>
-        </div>
-
-        <div class="article-card">
-            <h3>Article 5 — La chaîne du « Donner aux Suivants »</h3>
-            <p>Nous croyons que la paix se bâtit lorsque chaque personne relevée devient à son tour capable d'aider son prochain. Chacun s'engage à faire circuler le bien reçu autour de lui.</p>
-        </div>
-
-        <div class="article-card">
-            <h3>Article 6 — L'entraide concrète contre la pauvreté</h3>
-            <p>La foi et la fraternité s'expriment par des actes visibles : visites aux personnes isolées, soutien scolaire et orientation des jeunes, réconciliation des foyers et solidarité matérielle envers les plus vulnérables.</p>
-        </div>
-
-        <div class="article-card">
-            <h3>Article 7 — La communion et l'esprit de paix</h3>
-            <p>Les Éclaireurs de Communion œuvrent en harmonie avec les familles, les communautés chrétiennes et tous les artisans de bonne volonté pour faire reculer la division et bâtir une société fraternelle.</p>
-        </div>
-
-        <div style="text-align: center; margin-top: 2rem;">
-            <a href="devenir-eclaireur.html" class="btn-or">🤝 Adhérer à la Charte et Devenir Éclaireur</a>
-        </div>
-    </section>
-<section class="banner">
-  <h2>Donner Aux Suivants pour la Paix</h2>
-  <p><em class="citation-donner">« Donnez, et il vous sera donné : on versera dans votre sein une bonne mesure, serrée, secouée et qui déborde. (Luc 6:38) »</em></p>
-  <p class="citation-compteur"></p>
-  <p>Personne ne devrait porter son silence seul : un simple message suffit pour ouvrir la porte.</p>
-  <div class="hero-btns">
-    <button type="button" class="btn prev-citation">← Précédente</button>
-    <button type="button" class="btn next-citation">Suivante →</button>
-    <a class="btn" href="contact.html">Ouvrir la porte &amp; Nous écrire</a>
-  </div>
-</section>
-
-    <footer>
-        <div style="margin-bottom: 12px;">
-            <img src="logo-medim.png" alt="Logo Officiel MEDIM" style="height: 55px; width: 55px; object-fit: contain; background: #ffffff; border-radius: 50%; padding: 3px; border: 2px solid #d4af37;">
-        </div>
-        <p><strong>Éclaireurs de Communion</strong> — Une œuvre portée par l'association <strong>MEDIM</strong> (Mission d'Entraide La Divine Miséricorde) avec le slogan <em>Donner Aux Suivants pour la Paix</em>.</p>
-        <p>
-            <a href="statuts.html">Identité & Mentions légales</a> |
-            <a href="charte.html">Charte Universelle</a> |
-            <a href="contact.html">Contact & Prière</a> |
-            <a href="don.html">Soutenir l'Œuvre</a>
-        </p>
-        <p>© 2026 Éclaireurs de Communion — Tous droits réservés.</p>
-    </footer>
-
-    <script type="text/javascript">
-        function googleTranslateElementInit() {
-            new google.translate.TranslateElement({ pageLanguage: 'fr' }, 'google_translate_element');
-        }
-    </script>
-    <script type="text/javascript" src="https://google.com"></script>
-<script src="citations.js" defer></script>
-    
+    <script src="citations.js" defer></script>
+    <script src="menu.js"></script>
 </body>
 </html>
