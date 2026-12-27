@@ -3036,3 +3036,11 @@ footer a {
   color: #e6c16d !important;
   text-decoration: underline !important;
 }
+.page-banner,
+.pelerinage-hero,
+.pred-hero,
+.recon-hero,
+.legal-hero,
+.charte-hero {
+  padding-top: 125px !important;
+}
