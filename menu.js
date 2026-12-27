@@ -104,7 +104,7 @@
     langBtn.setAttribute('aria-expanded', String(open));
   });
 
-  langPanel.addEventListener('click', (e) => {
+    langPanel.addEventListener('click', (e) => {
     const btn = e.target.closest('button[data-lang]');
     if (!btn) return;
     const lang = btn.dataset.lang;
