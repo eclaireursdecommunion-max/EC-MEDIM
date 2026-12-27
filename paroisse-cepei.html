@@ -5,19 +5,27 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Paroisse Jésus le Bon Berger (CePEI) — Vie de l'Église</title>
     <meta name="description" content="Bienvenue à la Paroisse Ecclésiastique Jésus le Bon Berger (CePEI - Association MEDIM) : horaires des cultes hebdomadaires, sermons écrits et vidéos, croisades d'évangélisation et intercession.">
+    <link rel="icon" type="image/png" href="logo-medim.png">
     <link rel="stylesheet" href="style.css">
     <style>
+        :root {
+            --marron-fonce: #3b2412;
+            --marron-doux: #5c3a1e;
+            --or-lumiere: #c99a3e;
+            --blanc: #ffffff;
+            --fond-page: #f8f1e4;
+            --texte-marron: #4a3728;
+        }
         .page-banner {
-            background: linear-gradient(135deg, var(--bleu-nuit) 0%, var(--bleu-doux) 100%);
+            background: linear-gradient(135deg, var(--marron-fonce) 0%, var(--marron-doux) 100%);
             color: var(--blanc);
             text-align: center;
             padding: 65px 20px;
             border-bottom: 4px solid var(--or-lumiere);
         }
-        .page-banner h1 { font-size: 2.2rem; margin-bottom: 12px; }
-        .page-banner p { max-width: 750px; margin: 0 auto; color: #f1f5f9; font-size: 1.1rem; }
+        .page-banner h1 { font-size: 2.2rem; margin-bottom: 12px; color: var(--blanc); }
+        .page-banner p { max-width: 750px; margin: 0 auto; color: #f8efe2; font-size: 1.1rem; }
 
-        /* Tableau des horaires de culte */
         .horaires-box {
             background-color: var(--blanc);
             padding: 35px 30px;
@@ -25,6 +33,7 @@
             box-shadow: 0 4px 18px rgba(0,0,0,0.06);
             margin-bottom: 50px;
             border-top: 4px solid var(--or-lumiere);
+            color: var(--texte-marron);
         }
         .culte-row {
             display: flex;
@@ -32,19 +41,20 @@
             justify-content: space-between;
             align-items: center;
             padding: 18px 15px;
-            border-bottom: 1px solid #e2e8f0;
+            border-bottom: 1px solid #eadfce;
             gap: 12px;
         }
         .culte-row:last-child { border-bottom: none; }
         .culte-jour {
             font-weight: bold;
-            color: var(--bleu-nuit);
+            color: var(--marron-fonce);
             font-size: 1.1rem;
             min-width: 180px;
         }
         .culte-heure {
-            background-color: #fef3c7;
-            color: var(--bleu-nuit);
+            background-color: var(--fond-page);
+            color: var(--marron-fonce);
+            border: 1px solid var(--or-lumiere);
             font-weight: bold;
             padding: 5px 14px;
             border-radius: 20px;
@@ -53,21 +63,21 @@
         .culte-desc {
             flex: 1;
             min-width: 240px;
-            color: var(--texte-gris);
+            color: var(--texte-marron);
         }
 
-        /* Sermons & Enseignements */
         .sermon-card {
             background-color: var(--blanc);
             padding: 28px;
             border-radius: 10px;
             box-shadow: 0 4px 15px rgba(0,0,0,0.05);
-            border-left: 5px solid var(--bleu-doux);
+            border-left: 5px solid var(--marron-doux);
             margin-bottom: 22px;
+            color: var(--texte-marron);
         }
         .sermon-badge {
             display: inline-block;
-            background-color: var(--bleu-nuit);
+            background-color: var(--marron-fonce);
             color: var(--or-lumiere);
             font-size: 0.8rem;
             font-weight: bold;
@@ -75,221 +85,187 @@
             border-radius: 15px;
             margin-bottom: 10px;
         }
-        .sermon-card h3 { color: var(--bleu-nuit); margin-bottom: 10px; }
+        .sermon-card h3 { color: var(--marron-fonce); margin-bottom: 10px; }
 
-        /* Croisades & Événements */
         .croisade-card {
-            background: linear-gradient(to right, #ffffff, #f8fafc);
-            border: 1px solid #cbd5e1;
+            background: var(--blanc);
+            border: 1px solid #d9c5a3;
             border-top: 4px solid var(--or-lumiere);
             padding: 30px;
             border-radius: 10px;
             margin-bottom: 25px;
+            color: var(--texte-marron);
         }
-        .croisade-card h3 { color: var(--bleu-nuit); margin-bottom: 10px; }
+        .croisade-card h3 { color: var(--marron-fonce); margin-bottom: 10px; }
+
+        .entraide-banner {
+            background: linear-gradient(135deg, var(--marron-fonce) 0%, var(--marron-doux) 100%);
+            color: var(--blanc);
+            text-align: center;
+            padding: 40px 24px;
+            border-radius: 12px;
+            border-top: 4px solid var(--or-lumiere);
+            margin: 40px 0;
+        }
+        .entraide-banner h2 { color: var(--blanc); margin-bottom: 12px; }
     </style>
 </head>
 <body>
+    <header class="topbar" id="topbar"></header>
 
-    <!-- MENU PRINCIPAL -->
-    <header>
-        <div class="nav-container">
-            <a href="index.html" class="logo">🕊 <span>Éclaireurs</span> de Communion</a>
-            <nav>
-                <ul>
-                    <li><a href="index.html">Accueil</a></li>
-                    <li><a href="medim.html" class="active">Qui sommes-nous ? (MEDIM)</a></li>
-                    <li><a href="devenir-eclaireur.html">Devenir Éclaireur</a></li>
-                    <li><a href="pelerinage.html">Pèlerinage Israël</a></li>
-                    <li><a href="contact.html">Contact</a></li>
-                    <li><a href="don.html" class="btn-don-menu">🤍 FAIRE UN DON</a></li>
-                    <li class="lang-box">
-                        <span>🌍</span>
-                        <div id="google_translate_element"></div>
-                    </li>
-                </ul>
-            </nav>
-        </div>
-    </header>
+    <div id="zoom-wrap">
+        <div id="page-zoom">
+            <section class="page-banner">
+                <h1>⛪ Paroisse Ecclésiastique « Jésus le Bon Berger »</h1>
+                <p>Centre de Prière et d'Évangélisation Internationale (CePEI) — Une maison de prière, d'enseignement de la Parole et de communion fraternelle ouverte à toutes les nations.</p>
+            </section>
+            <main class="container">
+                <h2 class="section-title">🗓️ Programme Hebdomadaire des Cultes &amp; Prières</h2>
+                <p class="section-subtitle">Rejoignez-nous sur place ou en communion de prière en ligne depuis votre pays.</p>
 
-    <!-- BANNIÈRE DE LA PAROISSE -->
-    <section class="page-banner">
-        <h1>⛪ Paroisse Ecclésiastique « Jésus le Bon Berger »</h1>
-        <p>Centre de Prière et d'Évangélisation Internationale (CePEI) — Une maison de prière, d'enseignement de la Parole et de communion fraternelle ouverte à toutes les nations.</p>
-    </section>
+                <div class="horaires-box">
+                    <div class="culte-row">
+                        <div class="culte-jour">☀️ Dimanche</div>
+                        <div class="culte-heure">09h00 – 11h30</div>
+                        <div class="culte-desc"><strong>Grand Culte Dominical de Louange et d'Adoration :</strong> Célébration, prédication de la Parole et prière pour les familles.</div>
+                    </div>
 
-    <main class="container">
+                    <div class="culte-row">
+                        <div class="culte-jour">📖 Mercredi</div>
+                        <div class="culte-heure">18h30 – 20h00</div>
+                        <div class="culte-desc"><strong>Étude Biblique &amp; Enseignement :</strong> Approfondissement des Écritures et partage fraternel (en salle et par visioconférence).</div>
+                    </div>
 
-        <!-- 1. PROGRAMMATION HEBDOMADAIRE DES CULTES -->
-        <h2 class="section-title">🗓️ Programme Hebdomadaire des Cultes & Prières</h2>
-        <p class="section-subtitle">Rejoignez-nous sur place ou en communion de prière en ligne depuis votre pays.</p>
+                    <div class="culte-row">
+                        <div class="culte-jour">🔥 Vendredi</div>
+                        <div class="culte-heure">19h00 – 21h00</div>
+                        <div class="culte-desc"><strong>Soirée d'Intercession Mondiale (CePEI) :</strong> Prière pour les malades, les personnes isolées, les projets et la paix dans les nations.</div>
+                    </div>
 
-        <div class="horaires-box">
-            <!-- CRÉNEAU 1 : DIMANCHE (Modifiez l'heure et le texte ci-dessous selon votre programme) -->
-            <div class="culte-row">
-                <div class="culte-jour">☀️ Dimanche</div>
-                <div class="culte-heure">09h00 – 11h30</div>
-                <div class="culte-desc"><strong>Grand Culte Dominical de Louange et d'Adoration :</strong> Célébration, prédication de la Parole et prière pour les familles.</div>
-            </div>
-
-            <!-- CRÉNEAU 2 : MERCREDI -->
-            <div class="culte-row">
-                <div class="culte-jour">📖 Mercredi</div>
-                <div class="culte-heure">18h30 – 20h00</div>
-                <div class="culte-desc"><strong>Étude Biblique & Enseignement :</strong> Approfondissement des Écritures et partage fraternel (en salle et par visioconférence).</div>
-            </div>
-
-            <!-- CRÉNEAU 3 : VENDREDI -->
-            <div class="culte-row">
-                <div class="culte-jour">🔥 Vendredi</div>
-                <div class="culte-heure">19h00 – 21h00</div>
-                <div class="culte-desc"><strong>Soirée d'Intercession Mondiale (CePEI) :</strong> Prière pour les malades, les personnes isolées, les projets et la paix dans les nations.</div>
-            </div>
-
-            <!-- CRÉNEAU 4 : SAMEDI -->
-            <div class="culte-row">
-                <div class="culte-jour">🕊️ Samedi</div>
-                <div class="culte-heure">16h00 – 18h00</div>
-                <div class="culte-desc"><strong>Rencontre des Jeunes, Chorale & Préparation des Éclaireurs :</strong> Répétitions, catéchèse et organisation des actions solidaires.</div>
-            </div>
-        </div>
-        <!-- 2. SERMONS TEXTUELS & ENSEIGNEMENTS VIDÉOS -->
-        <h2 class="section-title">📜 🎥 Sermons Textuels & Enseignements Vidéos</h2>
-        <p class="section-subtitle">Nourrissez votre foi au quotidien grâce aux messages et méditations de la paroisse.</p>
-
-        <div class="grid-3">
-            <!-- SERMON TEXTE 1 -->
-            <div class="sermon-card">
-                <span class="sermon-badge">📄 Sermon Textuel</span>
-                <h3>« Jésus le Bon Berger connaît chacune de ses brebis »</h3>
-                <p><strong>Référence : Jean 10, 11-16</strong> — Méditation sur la présence fidèle du Christ qui vient relever celui qui est seul ou découragé.</p>
-                <a href="contact.html#ecrire-direct" class="card-link">Recevoir le texte complet →</a>
-            </div>
-
-            <!-- SERMON TEXTE 2 -->
-            <div class="sermon-card">
-                <span class="sermon-badge">📄 Sermon Textuel</span>
-                <h3>« La charité fraternelle : rompre l'isolement »</h3>
-                <p><strong>Référence : Matthieu 25, 35-40</strong> — Comment chaque geste simple d'accueil et d'écoute devient un témoignage vivant de l'Évangile.</p>
-                <a href="contact.html#ecrire-direct" class="card-link">Recevoir le texte complet →</a>
-            </div>
-
-            <!-- ENSEIGNEMENT VIDÉO -->
-            <div class="sermon-card" style="border-left-color: var(--or-lumiere);">
-                <span class="sermon-badge">🎥 Enseignement Vidéo</span>
-                <h3>Cultes en Direct & Rediffusions Vidéos</h3>
-                <p>Retrouvez nos exhortations vidéo, temps de louange et partages bibliques diffusés depuis la paroisse pour nos frères et sœurs du monde entier.</p>
-                <a href="contact.html#ecrire-direct" class="btn-primary" style="margin-top: 12px; width: 100%; text-align: center;">Accéder aux vidéos & directs</a>
-            </div>
-        </div>
-
-                <!-- ESPACE VIDÉO YOUTUBE INTÉGRÉ -->
-        <div class="horaires-box" style="margin-top: 30px;">
-            <h3 style="color: var(--bleu-nuit); margin-bottom: 10px;">🎥 Enseignement & Célébration en Vidéo</h3>
-            <p style="color: var(--texte-gris); margin-bottom: 20px;">Regardez nos derniers messages, temps de louange et exhortations directement depuis la Paroisse Jésus le Bon Berger.</p>
-            
-            <!-- Remplacez ID_VIDEO_YOUTUBE par l'identifiant de votre vidéo YouTube -->
-            <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 10px; box-shadow: 0 4px 12px rgba(0,0,0,0.12);">
-                <iframe 
-                    style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;" 
-                    src="https://www.youtube.com/embed/ID_VIDEO_YOUTUBE" 
-                    title="Enseignement Paroisse Jésus le Bon Berger (CePEI)" 
-                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
-                    allowfullscreen>
-                </iframe>
-            </div>
-        </div>
-
-        <!-- SERMON COMPLET À LIRE SUR PLACE -->
-        <div class="sermon-card" style="border-left-color: var(--or-lumiere); margin-top: 25px;">
-            <span class="sermon-badge">📖 Prédication Complète</span>
-            <h3>« Jésus le Bon Berger : Une présence fidèle qui brise toute solitude »</h3>
-            <p style="color: var(--texte-gris); margin-bottom: 15px;"><strong>Texte biblique :</strong> Évangile selon Saint Jean, chapitre 10, versets 11 à 16.</p>
-
-            <details style="background-color: #f8fafc; padding: 18px; border-radius: 8px; border: 1px solid #cbd5e1; cursor: pointer;">
-                <summary style="font-weight: bold; color: var(--bleu-nuit); font-size: 1.05rem;">
-                    📜 Cliquer ici pour lire l'intégralité du sermon
-                </summary>
-                <div style="margin-top: 15px; color: var(--texte-principal); line-height: 1.75; cursor: text;">
-                    <p style="margin-bottom: 12px;">
-                        Bien-aimés frères et sœurs, lorsque le Seigneur Jésus déclare : <em>« Je suis le bon berger. Le bon berger donne sa vie pour ses brebis »</em>, Il nous révèle le cœur même de Dieu pour chacun d'entre nous.
-                    </p>
-                    <p style="margin-bottom: 12px;">
-                        Dans un monde où beaucoup souffrent en silence de l'isolement, des épreuves familiales ou de l'inquiétude du lendemain, le Christ ne reste pas loin de son troupeau. Il connaît chaque brebis par son nom, Il entend chaque soupir et Il vient relever celui qui est tombé.
-                    </p>
-                    <p>
-                        <strong>Application pour notre semaine :</strong> Soyons à notre tour, au sein du CePEI et des Éclaireurs de Communion, des instruments de cette tendresse du Bon Berger en visitant une personne seule, en portant un frère dans la prière et en semant la paix autour de nous. Amen.
-                    </p>
+                    <div class="culte-row">
+                        <div class="culte-jour">🕊️ Samedi</div>
+                        <div class="culte-heure">16h00 – 18h00</div>
+                        <div class="culte-desc"><strong>Rencontre des Jeunes, Chorale &amp; Préparation des Éclaireurs :</strong> Répétitions, catéchèse et organisation des actions solidaires.</div>
+                    </div>
                 </div>
-            </details>
+
+                <h2 class="section-title">📜 🎥 Sermons Textuels &amp; Enseignements Vidéos</h2>
+                <p class="section-subtitle">Nourrissez votre foi au quotidien grâce aux messages et méditations de la paroisse.</p>
+
+                <div class="grid-3">
+                    <div class="sermon-card">
+                        <span class="sermon-badge">📄 Sermon Textuel</span>
+                        <h3>« Jésus le Bon Berger connaît chacune de ses brebis »</h3>
+                        <p><strong>Référence : Jean 10, 11-16</strong> — Méditation sur la présence fidèle du Christ qui vient relever celui qui est seul ou découragé.</p>
+                        <a href="contact.html#ecrire-direct" class="card-link">Recevoir le texte complet →</a>
+                    </div>
+
+                    <div class="sermon-card">
+                        <span class="sermon-badge">📄 Sermon Textuel</span>
+                        <h3>« La charité fraternelle : rompre l'isolement »</h3>
+                        <p><strong>Référence : Matthieu 25, 35-40</strong> — Comment chaque geste simple d'accueil et d'écoute devient un témoignage vivant de l'Évangile.</p>
+                        <a href="contact.html#ecrire-direct" class="card-link">Recevoir le texte complet →</a>
+                    </div>
+
+                    <div class="sermon-card" style="border-left-color: #c99a3e;">
+                        <span class="sermon-badge">🎥 Enseignement Vidéo</span>
+                        <h3>Cultes en Direct &amp; Rediffusions Vidéos</h3>
+                        <p>Retrouvez nos exhortations vidéo, temps de louange et partages bibliques diffusés depuis la paroisse pour nos frères et sœurs du monde entier.</p>
+                        <a href="contact.html#ecrire-direct" class="btn-primary" style="margin-top: 12px; width: 100%; text-align: center;">Accéder aux vidéos &amp; directs</a>
+                    </div>
+                </div>
+                <div class="horaires-box" style="margin-top: 30px;">
+                    <h3 style="color: #3b2412; margin-bottom: 10px;">🎥 Enseignement &amp; Célébration en Vidéo</h3>
+                    <p style="color: #4a3728; margin-bottom: 20px;">Regardez nos derniers messages, temps de louange et exhortations directement depuis la Paroisse Jésus le Bon Berger.</p>
+
+                    <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 10px; box-shadow: 0 4px 12px rgba(0,0,0,0.12);">
+                        <iframe
+                            style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;"
+                            src="https://www.youtube.com/embed/ID_VIDEO_YOUTUBE"
+                            title="Enseignement Paroisse Jésus le Bon Berger (CePEI)"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                            allowfullscreen>
+                        </iframe>
+                    </div>
+                </div>
+
+                <div class="sermon-card" style="border-left-color: #c99a3e; margin-top: 25px;">
+                    <span class="sermon-badge">📖 Prédication Complète</span>
+                    <h3>« Jésus le Bon Berger : Une présence fidèle qui brise toute solitude »</h3>
+                    <p style="color: #4a3728; margin-bottom: 15px;"><strong>Texte biblique :</strong> Évangile selon Saint Jean, chapitre 10, versets 11 à 16.</p>
+
+                    <details style="background-color: #f8f1e4; padding: 18px; border-radius: 8px; border: 1px solid #d9c5a3; cursor: pointer;">
+                        <summary style="font-weight: bold; color: #3b2412; font-size: 1.05rem;">
+                            📜 Cliquer ici pour lire l'intégralité du sermon
+                        </summary>
+                        <div style="margin-top: 15px; color: #2b1a0e; line-height: 1.75; cursor: text;">
+                            <p style="margin-bottom: 12px;">
+                                Bien-aimés frères et sœurs, lorsque le Seigneur Jésus déclare : <em>« Je suis le bon berger. Le bon berger donne sa vie pour ses brebis »</em>, Il nous révèle le cœur même de Dieu pour chacun d'entre nous.
+                            </p>
+                            <p style="margin-bottom: 12px;">
+                                Dans un monde où beaucoup souffrent en silence de l'isolement, des épreuves familiales ou de l'inquiétude du lendemain, le Christ ne reste pas loin de son troupeau. Il connaît chaque brebis par son nom, Il entend chaque soupir et Il vient relever celui qui est tombé.
+                            </p>
+                            <p>
+                                <strong>Application pour notre semaine :</strong> Soyons à notre tour, au sein du CePEI et des Éclaireurs de Communion, des instruments de cette tendresse du Bon Berger en visitant une personne seule, en portant un frère dans la prière et en semant la paix autour de nous. Amen.
+                            </p>
+                        </div>
+                    </details>
+                </div>
+
+                <h2 class="section-title" style="margin-top: 55px;">🌍 Croisades, Veillées &amp; Temps Forts</h2>
+                <p class="section-subtitle">Les grands rendez-vous spirituels de la Paroisse Jésus le Bon Berger et du CePEI.</p>
+
+                <div class="croisade-card">
+                    <h3>🔥 Croisades d'Évangélisation &amp; Campagnes de Prière</h3>
+                    <p>Tout au long de l'année, la paroisse organise des <strong>croisades d'évangélisation en plein air</strong>, des <strong>veillées de prière et de délivrance</strong> ainsi que des journées de jeûne et d'intercession pour les familles et les nations.</p>
+                    <p style="margin-top: 10px;"><strong>Prochain rendez-vous :</strong> Annoncé chaque mois lors du culte dominical et sur demande auprès du secrétariat pastoral.</p>
+                </div>
+
+                <div class="croisade-card">
+                    <h3>🤝 Accompagnement Pastoral, Baptêmes &amp; Mariages</h3>
+                    <p>Notre équipe pastorale vous accompagne dans les étapes importantes de votre vie chrétienne : préparation au baptême, bénédiction de mariage, visite aux malades, écoute spirituelle et prière sur vos projets personnels ou professionnels.</p>
+                </div>
+                <div class="entraide-banner">
+                    <h2>Confier une Intention de Prière au CePEI</h2>
+                    <p style="max-width: 700px; margin: 0 auto 25px auto; color: #f8efe2;">
+                        Quelle que soit l'épreuve que vous traversez ou le projet que vous portez, la Paroisse Jésus le Bon Berger prie avec vous et pour vous en toute confidentialité.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="contact.html#ecrire-direct" class="btn-primary">🙏 Déposer une Intention de Prière</a>
+                        <a href="medim.html" class="btn-secondary">← Retour à l'Association MEDIM</a>
+                    </div>
+                </div>
+
+                <section class="banner">
+                    <h2>Donner Aux Suivants pour la Paix</h2>
+                    <p><em class="citation-donner">« Donnez, et il vous sera donné : on versera dans votre sein une bonne mesure, serrée, secouée et qui déborde. (Luc 6:38) »</em></p>
+                    <p class="citation-compteur"></p>
+                    <p>Personne ne devrait porter son silence seul : un simple message suffit pour ouvrir la porte.</p>
+                    <div class="hero-btns">
+                        <button type="button" class="btn prev-citation">← Précédente</button>
+                        <button type="button" class="btn next-citation">Suivante →</button>
+                        <a class="btn" href="contact.html">Ouvrir la porte &amp; Nous écrire</a>
+                    </div>
+                </section>
+            </main>
+
+            <footer>
+                <div style="margin-bottom: 12px;">
+                    <img src="logo-medim.png" alt="Logo Officiel MEDIM" style="height: 55px; width: 55px; object-fit: contain; background: #ffffff; border-radius: 50%; padding: 3px; border: 2px solid #d4af37;">
+                </div>
+                <p><strong>Éclaireurs de Communion</strong> — Une œuvre portée par l'association <strong>MEDIM</strong> (Mission d'Entraide La Divine Miséricorde) avec le slogan <em>Donner Aux Suivants pour la Paix</em>.</p>
+                <p>
+                    <a href="statuts.html">Identité &amp; Mentions légales</a> |
+                    <a href="charte.html">Charte Universelle</a> |
+                    <a href="contact.html">Contact &amp; Prière</a> |
+                    <a href="don.html">Soutenir l'Œuvre</a>
+                </p>
+                <p>© 2026 Éclaireurs de Communion — Tous droits réservés.</p>
+            </footer>
         </div>
-        
-        <!-- 3. CROISADES D'ÉVANGÉLISATION, VEILLÉES & VIE DE L'ÉGLISE -->
-        <h2 class="section-title" style="margin-top: 55px;">🌍 Croisades, Veillées & Temps Forts</h2>
-        <p class="section-subtitle">Les grands rendez-vous spirituels de la Paroisse Jésus le Bon Berger et du CePEI.</p>
+    </div>
 
-        <div class="croisade-card">
-            <h3>🔥 Croisades d'Évangélisation & Campagnes de Prière</h3>
-            <p>Tout au long de l'année, la paroisse organise des <strong>croisades d'évangélisation en plein air</strong>, des <strong>veillées de prière et de délivrance</strong> ainsi que des journées de jeûne et d'intercession pour les familles et les nations.</p>
-            <p style="margin-top: 10px;"><strong>Prochain rendez-vous :</strong> Annoncé chaque mois lors du culte dominical et sur demande auprès du secrétariat pastoral.</p>
-        </div>
-
-        <div class="croisade-card">
-            <h3>🤝 Accompagnement Pastoral, Baptêmes & Mariages</h3>
-            <p>Notre équipe pastorale vous accompagne dans les étapes importantes de votre vie chrétienne : préparation au baptême, bénédiction de mariage, visite aux malades, écoute spirituelle et prière sur vos projets personnels ou professionnels.</p>
-        </div>
-
-        <!-- PORTAIL D'INTERCESSION -->
-        <div class="entraide-banner">
-            <h2>Confier une Intention de Prière au CePEI</h2>
-            <p style="max-width: 700px; margin: 0 auto 25px auto; color: #ffffff !important;">
-                Quelle que soit l'épreuve que vous traversez ou le projet que vous portez, la Paroisse Jésus le Bon Berger prie avec vous et pour vous en toute confidentialité.
-            </p>
-            <div class="hero-buttons">
-                <a href="contact.html#ecrire-direct" class="btn-primary">🙏 Déposer une Intention de Prière</a>
-                <a href="medim.html" class="btn-secondary">← Retour à l'Association MEDIM</a>
-            </div>
-        </div>
-<section class="banner">
-  <h2>Donner Aux Suivants pour la Paix</h2>
-  <p><em class="citation-donner">« Donnez, et il vous sera donné : on versera dans votre sein une bonne mesure, serrée, secouée et qui déborde. (Luc 6:38) »</em></p>
-  <p class="citation-compteur"></p>
-  <p>Personne ne devrait porter son silence seul : un simple message suffit pour ouvrir la porte.</p>
-  <div class="hero-btns">
-    <button type="button" class="btn prev-citation">← Précédente</button>
-    <button type="button" class="btn next-citation">Suivante →</button>
-    <a class="btn" href="contact.html">Ouvrir la porte &amp; Nous écrire</a>
-  </div>
-</section>
-
-    </main>
-
-    <!-- PIED DE PAGE -->
-        <footer>
-        <div style="margin-bottom: 12px;">
-            <img src="logo-medim.png" alt="Logo Officiel MEDIM" style="height: 55px; width: 55px; object-fit: contain; background: #ffffff; border-radius: 50%; padding: 3px; border: 2px solid #d4af37;">
-        </div>
-        <p><strong>Éclaireurs de Communion</strong> — Une œuvre portée par l'association <strong>MEDIM</strong> (Mission d'Entraide La Divine Miséricorde) avec le slogan <em>Donner Aux Suivants pour la Paix</em>.</p>
-        <p>
-            <a href="statuts.html">Identité & Mentions légales</a> |
-            <a href="charte.html">Charte Universelle</a> |
-            <a href="contact.html">Contact & Prière</a> |
-            <a href="don.html">Soutenir l'Œuvre</a>
-        </p>
-        <p>© 2026 Éclaireurs de Communion — Tous droits réservés.</p>
-    </footer>
-
-    <!-- SCRIPT GOOGLE TRADUCTION (TOUTES LES LANGUES) -->
-    <script type="text/javascript">
-        function googleTranslateElementInit() {
-            new google.translate.TranslateElement({
-                pageLanguage: 'fr',
-                autoDisplay: false
-            }, 'google_translate_element');
-        }
-    </script>
-    <script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
-<script src="citations.js" defer></script>
-    
+    <script src="citations.js" defer></script>
+    <script src="menu.js"></script>
 </body>
 </html>
