@@ -4,165 +4,160 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Pèlerinage en Israël — Éclaireurs de Communion (MEDIM)</title>
- <link rel="icon" type="image/png" href="logo-medim.png">
+    <link rel="icon" type="image/png" href="logo-medim.png">
     <link rel="stylesheet" href="style.css">
     <style>
+        :root {
+            --marron-fonce: #3b2412;
+            --marron-doux: #5c3a1e;
+            --or-lumiere: #c99a3e;
+            --blanc: #ffffff;
+            --fond-page: #f8f1e4;
+            --texte-marron: #4a3728;
+        }
         .pelerinage-hero {
             text-align: center;
-            padding: 3rem 1.5rem;
-            background: linear-gradient(rgba(10, 25, 47, 0.9), rgba(10, 25, 47, 0.95));
-            border-bottom: 2px solid #d4af37;
+            padding: 60px 20px;
+            background: linear-gradient(135deg, var(--marron-fonce) 0%, var(--marron-doux) 100%);
+            color: var(--blanc);
+            border-bottom: 4px solid var(--or-lumiere);
         }
-        .pelerinage-hero h1 { color: #d4af37; margin-bottom: 0.8rem; }
-        .pelerinage-section { max-width: 1000px; margin: 2.5rem auto; padding: 0 1.5rem; }
-        .pelerinage-section h2 { color: #d4af37; border-left: 4px solid #d4af37; padding-left: 12px; margin-bottom: 1.2rem; }
-        .etapes-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; margin-top: 1.5rem; }
-        .etape-card { background: rgba(255, 255, 255, 0.04); border: 1px solid rgba(212, 175, 55, 0.3); border-radius: 10px; padding: 1.5rem; }
-        .etape-card h3 { color: #d4af37; margin-top: 0; }
-        .tarif-box { background: rgba(212, 175, 55, 0.08); border: 1px solid #d4af37; border-radius: 12px; padding: 2rem; margin: 1.5rem 0; }
+        .pelerinage-hero h1 { color: var(--blanc); margin-bottom: 12px; }
+        .pelerinage-hero p { max-width: 720px; margin: 8px auto; color: #f8efe2; }
+        .pelerinage-section { max-width: 1000px; margin: 2.5rem auto; padding: 0 1.5rem; color: var(--texte-marron); }
+        .pelerinage-section h2 { color: var(--marron-fonce); border-left: 4px solid var(--or-lumiere); padding-left: 12px; margin-bottom: 1.2rem; }
+        .etapes-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.5rem; margin-top: 1.5rem; }
+        .etape-card { background: var(--blanc); border: 1px solid #d9c5a3; border-top: 4px solid var(--or-lumiere); border-radius: 10px; padding: 1.5rem; color: var(--texte-marron); box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05); }
+        .etape-card h3 { color: var(--marron-fonce); margin-top: 0; }
+        .tarif-box { background: var(--blanc); border: 1px solid var(--or-lumiere); border-left: 5px solid var(--or-lumiere); border-radius: 12px; padding: 2rem; margin: 1.5rem 0; color: var(--texte-marron); box-shadow: 0 4px 14px rgba(0, 0, 0, 0.05); }
         .tarif-colonnes { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.5rem; margin-top: 1rem; }
-        .btn-or { display: inline-block; background-color: #d4af37; color: #0a192f; font-weight: bold; padding: 0.9rem 1.8rem; border: none; border-radius: 8px; cursor: pointer; font-size: 1.05rem; text-decoration: none; margin: 0.4rem; }
-        .btn-outline { display: inline-block; border: 2px solid #d4af37; color: #d4af37; font-weight: bold; padding: 0.8rem 1.6rem; border-radius: 8px; text-decoration: none; margin: 0.4rem; }
+        .tarif-colonnes h4 { color: var(--marron-fonce); }
+        .btn-or { display: inline-block; background-color: var(--or-lumiere); color: var(--marron-fonce); font-weight: bold; padding: 0.9rem 1.8rem; border: none; border-radius: 8px; cursor: pointer; font-size: 1.05rem; text-decoration: none; margin: 0.4rem; }
+        .btn-outline { display: inline-block; border: 2px solid var(--or-lumiere); color: var(--or-lumiere); font-weight: bold; padding: 0.8rem 1.6rem; border-radius: 8px; text-decoration: none; margin: 0.4rem; }
+        .btn-outline-dark { display: inline-block; border: 2px solid var(--marron-fonce); color: var(--marron-fonce); font-weight: bold; padding: 0.8rem 1.6rem; border-radius: 8px; text-decoration: none; margin: 0.4rem; }
     </style>
 </head>
 <body>
+    <header class="topbar" id="topbar"></header>
 
-    <header>
-        <nav>
-            <a href="index.html" class="logo" style="display: flex; align-items: center; gap: 10px;">
-    <img src="logo-medim.png" alt="Logo Officiel MEDIM" style="height: 44px; width: auto; background: #ffffff; border-radius: 50%; padding: 2px;">
-    <span>Éclaireurs de Communion</span>
-</a>
-            <ul>
-                <li><a href="index.html">Accueil</a></li>
-                    <li><a href="medim.html">Qui sommes-nous ? (MEDIM)</a></li>
-                    <li><a href="devenir-eclaireur.html">Devenir Éclaireur</a></li>
-                    <li><a href="predications.html">Prédications</a></li>
-                    <li><a href="reconciliation.html">Réconciliation</a></li>
-                    <li><a href="pelerinage.html" class="active">Pèlerinage Israël</a></li>
-                    <li><a href="boutique.html">Boutique</a></li>
-                    <li><a href="contact.html">Contact</a></li>
-                    <li><a href="don.html" class="btn-don-menu">🤍 FAIRE UN DON</a></li>
-                <li style="display: flex; align-items: center; gap: 5px;">
-                    <span>🌍</span>
-                    <div id="google_translate_element"></div>
-                </li>
-            </ul>
-        </nav>
-    </header>
-        <section class="pelerinage-hero">
-        <h1>✝ Pèlerinage International en Terre Sainte (Israël)</h1>
-        <p><em>« Marcher sur les pas du Christ pour raviver notre foi »</em></p>
-        <p>Une retraite spirituelle de <strong>9 jours / 8 nuits</strong> ouverte aux pèlerins du monde entier, organisée par les <strong>Éclaireurs de Communion (MEDIM)</strong>.</p>
-        <br>
-        <a href="#preinscription" class="btn-or">Je me pré-inscris</a>
-        <a href="contact.html" class="btn-outline">Nous contacter</a>
-    </section>
-
-    <section class="pelerinage-section">
-        <h2>1. Une démarche spirituelle au cœur de l'Évangile</h2>
-        <p>Partir en Terre Sainte n’est pas un simple voyage touristique : c’est une <strong>retraite spirituelle vivante</strong> au cœur du « Cinquième Évangile ». Accompagnés par un prêtre et un guide chrétien francophone, vous vivrez des temps forts de prière, d'Eucharistie et de communion fraternelle :</p>
-        <ul>
-            <li><strong>Contempler les lieux saints</strong> où Jésus a vécu, enseigné, souffert et ressuscité.</li>
-            <li><strong>Célébrer la messe quotidienne</strong> dans les grands sanctuaires (Nazareth, Galilée, Bethléem, Jérusalem).</li>
-            <li><strong>Renouveler vos grâces sacramentelles</strong> : promesses du baptême au Jourdain et promesses de mariage à Cana.</li>
-        </ul>
-    </section>
-
-    <section class="pelerinage-section">
-        <h2>2. Le planning détaillé du parcours (9 jours / 8 nuits)</h2>
-        <div class="etapes-grid">
-            <div class="etape-card">
-                <h3>🌿 Jours 1 à 3 : La Galilée</h3>
-                <p><strong>Jour 1 :</strong> Accueil à l'aéroport international Ben Gourion (Tel-Aviv) et transfert vers la Galilée.</p>
-                <p><strong>Jour 2 :</strong> <strong>Nazareth</strong> (Basilique de l’Annonciation, église Saint-Joseph) et <strong>Cana</strong>.</p>
-                <p><strong>Jour 3 :</strong> Traversée du <strong>Lac de Tibériade</strong>, Mont des Béatitudes, Tabgha et Capharnaüm.</p>
-            </div>
-            <div class="etape-card">
-                <h3>💧 Jours 4 et 5 : Le Jourdain & le Désert</h3>
-                <p><strong>Jour 4 :</strong> Ascension du <strong>Mont Thabor</strong> (Transfiguration) et descente vers <strong>Qasr el-Yahud</strong> pour le renouvellement du baptême dans le Jourdain.</p>
-                <p><strong>Jour 5 :</strong> Découverte de <strong>Jéricho</strong>, passage à la <strong>Mer Morte</strong> et montée spirituelle vers Jérusalem.</p>
-            </div>
-            <div class="etape-card">
-                <h3>✝ Jours 6 à 9 : Bethléem & Jérusalem</h3>
-                <p><strong>Jour 6 :</strong> Basilique de la Nativité et Champ des Bergers à <strong>Bethléem</strong>, puis visite d'Ein Karem.</p>
-                <p><strong>Jour 7 :</strong> <strong>Mont des Oliviers</strong>, Jardin de Gethsémani et Cénacle.</p>
-                <p><strong>Jours 8 & 9 :</strong> Chemin de Croix (Via Dolorosa), <strong>Basilique du Saint-Sépulcre</strong>, Mur des Lamentations, messe d'envoi à Emmaüs et vol retour.</p>
-            </div>
-        </div>
-    </section>
-        <section class="pelerinage-section">
-        <h2>3. Organisation, tarifs et modalités de départ</h2>
-        <div class="tarif-box">
-            <p>Ce pèlerinage est ouvert aux participants de <strong>tous les pays</strong>. Les tarifs exacts (forfait terrestre en Terre Sainte et options de vol selon votre pays de départ) ainsi que le calendrier définitif sont communiqués directement sur WhatsApp dès la constitution du groupe.</p>
-
-            <div class="tarif-colonnes">
-                <div>
-                    <h4>✅ Prestations prévues sur place :</h4>
+    <div id="zoom-wrap">
+        <div id="page-zoom">
+            <section class="pelerinage-hero">
+                <h1>✝ Pèlerinage International en Terre Sainte (Israël)</h1>
+                <p><em>« Marcher sur les pas du Christ pour raviver notre foi »</em></p>
+                <p>Une retraite spirituelle de <strong>9 jours / 8 nuits</strong> ouverte aux pèlerins du monde entier, organisée par les <strong>Éclaireurs de Communion (MEDIM)</strong>.</p>
+                <img src="assets/img8.jpg" alt="Pèlerins devant l'église de la Nativité à Bethléem" style="display: block; width: 100%; max-width: 760px; height: auto; margin: 24px auto; border-radius: 10px; border: 3px solid #c99a3e;">
+                <a href="#preinscription" class="btn-or">Je me pré-inscris</a>
+                <a href="contact.html" class="btn-outline">Nous contacter</a>
+            </section>
+            <main>
+                <section class="pelerinage-section">
+                    <h2>1. Une démarche spirituelle au cœur de l'Évangile</h2>
+                    <p>Partir en Terre Sainte n'est pas un simple voyage touristique : c'est une <strong>retraite spirituelle vivante</strong> au cœur du « Cinquième Évangile ». Accompagnés par un prêtre et un guide chrétien francophone, vous vivrez des temps forts de prière, d'Eucharistie et de communion fraternelle :</p>
                     <ul>
-                        <li>Accueil et transferts depuis l'aéroport de Tel-Aviv</li>
-                        <li>Hébergement en chambre double (hôtels 3★/4★ ou maisons religieuses)</li>
-                        <li><strong>Pension complète</strong> (petit-déjeuner, déjeuner, dîner)</li>
-                        <li>Transport en autocar grand tourisme climatisé</li>
-                        <li>Guide chrétien francophone et entrées des sites</li>
-                        <li>Réservation des célébrations dans les sanctuaires</li>
+                        <li><strong>Contempler les lieux saints</strong> où Jésus a vécu, enseigné, souffert et ressuscité.</li>
+                        <li><strong>Célébrer la messe quotidienne</strong> dans les grands sanctuaires (Nazareth, Galilée, Bethléem, Jérusalem).</li>
+                        <li><strong>Renouveler vos grâces sacramentelles</strong> : promesses du baptême au Jourdain et promesses de mariage à Cana.</li>
                     </ul>
+                    <img src="assets/img9.jpg" alt="Le lac de Tibériade en Galilée au coucher du soleil, un bateau sur l'eau dorée" style="display: block; width: 100%; max-width: 760px; height: auto; margin: 24px auto 0; border-radius: 10px; border: 3px solid #c99a3e;">
+                </section>
+
+                <section class="pelerinage-section">
+                    <h2>2. Le planning détaillé du parcours (9 jours / 8 nuits)</h2>
+                    <div class="etapes-grid">
+                        <div class="etape-card">
+                            <h3>🌿 Jours 1 à 3 : La Galilée</h3>
+                            <p><strong>Jour 1 :</strong> Accueil à l'aéroport international Ben Gourion (Tel-Aviv) et transfert vers la Galilée.</p>
+                            <p><strong>Jour 2 :</strong> <strong>Nazareth</strong> (Basilique de l'Annonciation, église Saint-Joseph) et <strong>Cana</strong>.</p>
+                            <p><strong>Jour 3 :</strong> Traversée du <strong>Lac de Tibériade</strong>, Mont des Béatitudes, Tabgha et Capharnaüm.</p>
+                        </div>
+                        <div class="etape-card">
+                            <h3>💧 Jours 4 et 5 : Le Jourdain &amp; le Désert</h3>
+                            <p><strong>Jour 4 :</strong> Ascension du <strong>Mont Thabor</strong> (Transfiguration) et descente vers <strong>Qasr el-Yahud</strong> pour le renouvellement du baptême dans le Jourdain.</p>
+                            <p><strong>Jour 5 :</strong> Découverte de <strong>Jéricho</strong>, passage à la <strong>Mer Morte</strong> et montée spirituelle vers Jérusalem.</p>
+                        </div>
+                        <div class="etape-card">
+                            <h3>✝ Jours 6 à 9 : Bethléem &amp; Jérusalem</h3>
+                            <p><strong>Jour 6 :</strong> Basilique de la Nativité et Champ des Bergers à <strong>Bethléem</strong>, puis visite d'Ein Karem.</p>
+                            <p><strong>Jour 7 :</strong> <strong>Mont des Oliviers</strong>, Jardin de Gethsémani et Cénacle.</p>
+                            <p><strong>Jours 8 &amp; 9 :</strong> Chemin de Croix (Via Dolorosa), <strong>Basilique du Saint-Sépulcre</strong>, Mur des Lamentations, messe d'envoi à Emmaüs et vol retour.</p>
+                        </div>
+                    </div>
+                </section>
+                <section class="pelerinage-section">
+                    <h2>3. Organisation, tarifs et modalités de départ</h2>
+                    <div class="tarif-box">
+                        <p>Ce pèlerinage est ouvert aux participants de <strong>tous les pays</strong>. Les tarifs exacts (forfait terrestre en Terre Sainte et options de vol selon votre pays de départ) ainsi que le calendrier définitif sont communiqués directement sur WhatsApp dès la constitution du groupe.</p>
+
+                        <div class="tarif-colonnes">
+                            <div>
+                                <h4>✅ Prestations prévues sur place :</h4>
+                                <ul>
+                                    <li>Accueil et transferts depuis l'aéroport de Tel-Aviv</li>
+                                    <li>Hébergement en chambre double (hôtels 3★/4★ ou maisons religieuses)</li>
+                                    <li><strong>Pension complète</strong> (petit-déjeuner, déjeuner, dîner)</li>
+                                    <li>Transport en autocar grand tourisme climatisé</li>
+                                    <li>Guide chrétien francophone et entrées des sites</li>
+                                    <li>Réservation des célébrations dans les sanctuaires</li>
+                                </ul>
+                            </div>
+                            <div>
+                                <h4>ℹ️ Préparation et informations :</h4>
+                                <ul>
+                                    <li>Passeport biométrique valide au moins 6 mois après la date de retour</li>
+                                    <li>Assistance pour les formalités de visa et d'assurance voyage</li>
+                                    <li>Possibilité de chambre individuelle (avec supplément)</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div style="text-align: center; margin-top: 1.5rem;">
+                            <a href="contact.html" class="btn-or">✉️ Nous contacter</a>
+                            <a href="https://wa.me/2290193773633?text=Bonjour%20Eclaireurs%20de%20Communion%2C%20je%20souhaite%20avoir%20des%20informations%20sur%20le%20Pelerinage%20en%20Israel." target="_blank" rel="noopener noreferrer" class="btn-outline-dark">💬 Écrire sur WhatsApp</a>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="pelerinage-section" id="preinscription">
+                    <h2>4. Formulaire de pré-inscription (Sans engagement)</h2>
+                    <div class="tarif-box" style="text-align: center;">
+                        <p>Enregistrez votre pré-inscription en ligne afin de rejoindre le groupe WhatsApp d'information et recevoir toutes les modalités pratiques dès l'ouverture officielle des départs.</p>
+                        <br>
+                        <a href="https://tally.so/r/4a2G85" target="_blank" rel="noopener noreferrer" class="btn-or">
+                            ✍️ Remplir le formulaire de pré-inscription
+                        </a>
+                        <p style="margin-top: 1.5rem;">
+                            Coordination internationale : <strong>+229 01 93 77 36 33</strong> (Appel / WhatsApp) — <strong>eclaireursdecommunion@gmail.com</strong>
+                        </p>
+                    </div>
+                </section>
+
+                <section class="banner">
+                    <h2>Donner Aux Suivants pour la Paix</h2>
+                    <p><em class="citation-donner">« Donnez, et il vous sera donné : on versera dans votre sein une bonne mesure, serrée, secouée et qui déborde. (Luc 6:38) »</em></p>
+                    <p class="citation-compteur"></p>
+                    <p>Personne ne devrait porter son silence seul : un simple message suffit pour ouvrir la porte.</p>
+                    <div class="hero-btns">
+                        <button type="button" class="btn prev-citation">← Précédente</button>
+                        <button type="button" class="btn next-citation">Suivante →</button>
+                        <a class="btn" href="contact.html">Ouvrir la porte &amp; Nous écrire</a>
+                    </div>
+                </section>
+            </main>
+
+            <footer>
+                <div style="margin-bottom: 12px;">
+                    <img src="logo-medim.png" alt="Logo Officiel MEDIM" style="height: 55px; width: 55px; object-fit: contain; background: #ffffff; border-radius: 50%; padding: 3px; border: 2px solid #d4af37;">
                 </div>
-                <div>
-                    <h4>ℹ️ Préparation et informations :</h4>
-                    <ul>
-                        <li>Passeport biométrique valide au moins 6 mois après la date de retour</li>
-                        <li>Assistance pour les formalités de visa et d'assurance voyage</li>
-                        <li>Possibilité de chambre individuelle (avec supplément)</li>
-                    </ul>
-                </div>
-            </div>
-
-            <div style="text-align: center; margin-top: 1.5rem;">
-                <a href="contact.html" class="btn-or">✉️ Nous contacter</a>
-                <a href="https://wa.me/2290193773633?text=Bonjour%20Eclaireurs%20de%20Communion%2C%20je%20souhaite%20avoir%20des%20informations%20sur%20le%20Pelerinage%20en%20Israel." target="_blank" rel="noopener noreferrer" class="btn-outline">💬 Écrire sur WhatsApp</a>
-            </div>
-        </div>
-    </section>
-
-    <section class="pelerinage-section" id="preinscription">
-        <h2>4. Formulaire de pré-inscription (Sans engagement)</h2>
-        <div class="tarif-box" style="text-align: center;">
-            <p>Enregistrez votre pré-inscription en ligne afin de rejoindre le groupe WhatsApp d'information et recevoir toutes les modalités pratiques dès l'ouverture officielle des départs.</p>
-            <br>
-            <a href="https://tally.so/r/4a2G85" target="_blank" rel="noopener noreferrer" class="btn-or">
-                ✍️ Remplir le formulaire de pré-inscription
-            </a>
-            <p style="margin-top: 1.5rem;">
-                Coordination internationale : <strong>+229 01 93 77 36 33</strong> (Appel / WhatsApp) — <strong>eclaireursdecommunion@gmail.com</strong>
-            </p>
-        </div>
-    </section>
-<section class="banner">
-  <h2>Donner Aux Suivants pour la Paix</h2>
-  <p><em class="citation-donner">« Donnez, et il vous sera donné : on versera dans votre sein une bonne mesure, serrée, secouée et qui déborde. (Luc 6:38) »</em></p>
-  <p class="citation-compteur"></p>
-  <p>Personne ne devrait porter son silence seul : un simple message suffit pour ouvrir la porte.</p>
-  <div class="hero-btns">
-    <button type="button" class="btn prev-citation">← Précédente</button>
-    <button type="button" class="btn next-citation">Suivante →</button>
-    <a class="btn" href="contact.html">Ouvrir la porte &amp; Nous écrire</a>
-  </div>
-</section>
-
-    <footer>
-        <div style="margin-bottom: 12px;">
-            <img src="logo-medim.png" alt="Logo Officiel MEDIM" style="height: 55px; width: 55px; object-fit: contain; background: #ffffff; border-radius: 50%; padding: 3px; border: 2px solid #d4af37;">
-        </div>
-        <p><strong>Éclaireurs de Communion</strong> — Une œuvre portée par l'association <strong>MEDIM</strong> (Mission d'Entraide La Divine Miséricorde) avec le slogan <em>Donner Aux Suivants pour la Paix</em>.</p>
-        <p>
-            <a href="statuts.html">Identité & Mentions légales</a> |
-            <a href="charte.html">Charte Universelle</a> |
-            <a href="contact.html">Contact & Prière</a> |
-            <a href="don.html">Soutenir l'Œuvre</a>
-        </p>
-        <p>© 2026 Éclaireurs de Communion — Tous droits réservés.</p>
-                </footer>
+                <p><strong>Éclaireurs de Communion</strong> — Une œuvre portée par l'association <strong>MEDIM</strong> (Mission d'Entraide La Divine Miséricorde) avec le slogan <em>Donner Aux Suivants pour la Paix</em>.</p>
+                <p>
+                    <a href="statuts.html">Identité &amp; Mentions légales</a> |
+                    <a href="charte.html">Charte Universelle</a> |
+                    <a href="contact.html">Contact &amp; Prière</a> |
+                    <a href="don.html">Soutenir l'Œuvre</a>
+                </p>
+                <p>© 2026 Éclaireurs de Communion — Tous droits réservés.</p>
+            </footer>
         </div>
     </div>
 
