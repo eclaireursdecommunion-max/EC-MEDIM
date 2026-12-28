@@ -7,6 +7,7 @@
     <title>Devenir Éclaireur — Éclaireurs de Communion</title>
   <link rel="icon" type="image/png" href="logo-medim.png">
     <link rel="stylesheet" href="style.css">
+   <link rel="stylesheet" href="/correctifs.css">
     <style>
                 .page-banner {
             background: linear-gradient(135deg, #3b2412 0%, #5c3a1e 100%);
@@ -170,18 +171,18 @@
 </main>
     
     <!-- PIED DE PAGE -->
-        <footer>
-        <div class="fname">Éclaireurs de Communion</div>
-        <p>Une œuvre portée par l'association <strong>MEDIM</strong> (Mission d'Entraide La Divine Miséricorde) avec le slogan <em>Donner Aux Suivants pour la Paix</em>.</p>
-        <div class="foot-links">
-          <a href="statuts.html">Identité &amp; Mentions légales</a>
-          <a href="charte.html">Charte Universelle</a>
-          <a href="contact.html">Contact &amp; Prière</a>
-          <a href="don.html">Soutenir l'Œuvre</a>
-          <a href="https://wa.me">💬 WhatsApp : +229 01 93 77 36 33</a>
-        </div>
-        <p class="copy">© 2026 Éclaireurs de Communion — Tous droits réservés.</p>
-                  </footer>
+        <div id="footer-commun"></div>
+<script>
+  fetch('/footer.html')
+    .then(reponse => {
+      if (!reponse.ok) throw new Error('Footer introuvable');
+      return reponse.text();
+    })
+    .then(html => {
+      document.getElementById('footer-commun').innerHTML = html;
+    })
+    .catch(() => {});
+</script>
         </div>
     </div>
 
