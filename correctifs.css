@@ -164,10 +164,6 @@ footer .foot-links a.lien-whatsapp svg {
   flex-shrink: 0;
   display: block;
 }
-section p,
-section li {
-  color: #2c241b;
-}
 
 .quote-section p,
 .quote-section blockquote,
@@ -181,5 +177,31 @@ footer .fname,
 footer .copy {
   color: #f5ecd7;
 }
-
+/* Laisse chaque section et carte garder la couleur prévue par le thème */
+section p,
+section li {
+  color: inherit;
 }
+
+/* Cible automatiquement la dernière section avant le footer (carte verte Donner Aux Suivants pour la Paix) */
+main section:last-of-type p,
+main section:last-of-type blockquote,
+main section:last-of-type cite,
+main section:last-of-type span,
+main section:last-of-type div {
+  color: #fff8e1;
+}
+
+/* Garde le texte foncé lisible dans les boutons dorés de cette carte */
+main section:last-of-type a,
+main section:last-of-type button {
+  color: #1f1a10;
+}
+
+/* Garde le pied de page clair sur fond brun */
+footer p,
+footer .fname,
+footer .copy {
+  color: #f5ecd7;
+}
+
