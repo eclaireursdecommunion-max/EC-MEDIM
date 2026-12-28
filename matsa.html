@@ -9,6 +9,7 @@
   <link rel="preconnect" href="https://gstatic.com" crossorigin>
   <link href="https://googleapis.com" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="/correctifs.css">
 </head>
 <body>
   <header class="topbar" id="topbar"></header>
@@ -135,11 +136,18 @@
         </section>
       </main>
 
-      <footer>
-        <div class="fname">Éclaireurs de Communion</div>
-        <p>Une œuvre portée par l'association <strong>MEDIM</strong> (Mission d'Entraide La Divine Miséricorde) — <em>Donner Aux Suivants pour la Paix</em>.</p>
-        <p class="copy">© 2026 Éclaireurs de Communion — Tous droits réservés.</p>
-      </footer>
+      <div id="footer-commun"></div>
+<script>
+  fetch('/footer.html')
+    .then(reponse => {
+      if (!reponse.ok) throw new Error('Footer introuvable');
+      return reponse.text();
+    })
+    .then(html => {
+      document.getElementById('footer-commun').innerHTML = html;
+    })
+    .catch(() => {});
+</script>
     </div>
   </div>
 
