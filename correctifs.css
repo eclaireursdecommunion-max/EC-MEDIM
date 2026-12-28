@@ -14,7 +14,6 @@ blockquote {
 body {
   font-size: 18px;
   line-height: 1.65;
-  color: #1a222b;
 }
 
 h1 {
@@ -151,4 +150,23 @@ footer .logo-medim img {
     height: 48px;
     max-width: 140px;
   }
+}
+footer .foot-links::after {
+  content: "";
+  flex-basis: 100%;
+  order: 1;
+}
+
+footer .foot-links a.lien-whatsapp {
+  order: 2;
+}
+footer .foot-links a.lien-whatsapp svg {
+  flex-shrink: 0;
+  display: block;
+}
+section:has(h2) p,
+section:has(h2) blockquote,
+.quote-section p,
+.quote-section blockquote {
+  color: #fff8e1;
 }
