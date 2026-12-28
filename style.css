@@ -3044,3 +3044,13 @@ footer a {
 .charte-hero {
   padding-top: 125px !important;
 }
+.hero p,
+.hero-text p,
+#view-hero p {
+  color: #f8efe2 !important;
+}
+
+.hero-text .kicker,
+#view-hero .kicker {
+  color: #e6c16d !important;
+}
