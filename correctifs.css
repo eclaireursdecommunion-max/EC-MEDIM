@@ -164,9 +164,22 @@ footer .foot-links a.lien-whatsapp svg {
   flex-shrink: 0;
   display: block;
 }
-section:has(h2) p,
-section:has(h2) blockquote,
+section p,
+section li {
+  color: #2c241b;
+}
+
 .quote-section p,
-.quote-section blockquote {
+.quote-section blockquote,
+.quote-section cite,
+.quote-section span {
   color: #fff8e1;
+}
+
+footer p,
+footer .fname,
+footer .copy {
+  color: #f5ecd7;
+}
+
 }
