@@ -236,4 +236,14 @@ footer .copy {
 .goog-te-gadget-icon {
   display: none !important;
 }
+.goog-te-gadget .goog-te-combo {
+  font-size: 15px !important;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif !important;
+  padding: 6px 12px !important;
+  border-radius: 999px !important;
+  border: 1.5px solid #e6c15a !important;
+  background-color: #2b1d12 !important;
+  color: #fff8e1 !important;
+  cursor: pointer;
+}
 
