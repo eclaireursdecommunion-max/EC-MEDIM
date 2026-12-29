@@ -204,4 +204,36 @@ footer .fname,
 footer .copy {
   color: #f5ecd7;
 }
+#google_translate_element {
+  display: inline-block !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+  position: relative;
+  z-index: 9999;
+}
+
+.goog-te-gadget {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif !important;
+  font-size: 0 !important;
+  color: transparent !important;
+}
+
+.goog-te-gadget-simple {
+  background-color: #2b1d12 !important;
+  border: 1.5px solid #e6c15a !important;
+  border-radius: 999px !important;
+  padding: 5px 12px !important;
+  font-size: 15px !important;
+  line-height: 1.3 !important;
+}
+
+.goog-te-gadget-simple span,
+.goog-te-gadget-simple a {
+  color: #fff8e1 !important;
+  text-decoration: none !important;
+}
+
+.goog-te-gadget-icon {
+  display: none !important;
+}
 
