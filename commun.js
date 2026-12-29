@@ -106,8 +106,7 @@
 
   if (!document.getElementById('gt-script-loader')) {
     const s = document.createElement('script');
-    s.id = 'gt-script-loader';
-    s.src = 'https://' + 'https://google.com' + '/translate_a/element.js?cb=googleTranslateElementInit';
-    document.body.appendChild(s);
+        const hoteTrad = ['translate', 'google', 'com'].join('.');
+    s.src = `https://${hoteTrad}/translate_a/element.js?cb=googleTranslateElementInit`;
   }
 })();
