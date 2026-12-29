@@ -154,3 +154,10 @@ footer .foot-links a.lien-whatsapp svg {
     max-width: 140px;
   }
 }
+footer a.logo-medim,
+footer a.logo-medim span,
+footer .foot-links a.lien-whatsapp,
+footer .foot-links a.lien-whatsapp span {
+  text-decoration: none !important;
+  border-bottom: none !important;
+}
