@@ -110,3 +110,8 @@
     s.src = `https://${hoteTrad}/translate_a/element.js?cb=googleTranslateElementInit`;
   }
 })();
+  document.addEventListener('click', e => {
+    const lien = e.target.closest('a.lien-whatsapp');
+    if (!lien) return;
+    lien.href = 'https://' + ['wa', 'me'].join('.') + '/2290193773633';
+  });
