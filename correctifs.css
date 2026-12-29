@@ -246,4 +246,32 @@ footer .copy {
   color: #fff8e1 !important;
   cursor: pointer;
 }
+.duo-paroisse {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 18px;
+  max-width: 780px;
+  margin: 22px auto 8px;
+}
+
+.duo-paroisse figure {
+  margin: 0;
+  text-align: center;
+}
+
+.duo-paroisse img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  object-position: center 20%;
+  border-radius: 12px;
+  border: 1.5px solid #e6c15a;
+  display: block;
+}
+
+.duo-paroisse figcaption {
+  margin-top: 8px;
+  font-size: 0.95rem;
+  color: #fff8e1;
+}
 
