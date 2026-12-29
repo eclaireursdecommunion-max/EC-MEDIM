@@ -20,170 +20,13 @@ h1 {
   font-size: clamp(1.85rem, 3.6vw, 2.6rem);
   font-weight: 700;
   line-height: 1.25;
-  color: #132220;
 }
 
-.bloc-citation {
-  background-color: #e8f3ef;
-  border-left: 5px solid #1d5c4b;
-  border-radius: 0 8px 8px 0;
-  padding: 24px 28px;
-  margin: 24px auto;
-  max-width: 780px;
+.sec p,
+.card-body p {
+  color: #2c241b;
 }
 
-.bloc-citation p {
-  font-size: 1.25rem;
-  font-weight: 600;
-  color: #1a222b;
-  line-height: 1.55;
-  margin: 0;
-}
-
-.bloc-citation cite {
-  display: block;
-  margin-top: 8px;
-  font-size: 0.95rem;
-  font-style: normal;
-  color: #4a5565;
-}
-
-footer .logo-medim {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 12px;
-  margin-bottom: 14px;
-  text-decoration: none;
-  font-weight: 700;
-  font-size: 1.2rem;
-  color: inherit;
-}
-
-footer .logo-medim img {
-  height: 64px;
-  width: auto;
-  max-width: 180px;
-  object-fit: contain;
-  display: block;
-}
-
-@media (max-width: 600px) {
-  footer .logo-medim img {
-    height: 48px;
-    max-width: 140px;
-  }
-}
-body,
-h1,
-h2,
-h3,
-p,
-a,
-li,
-blockquote {
-  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif !important;
-  font-style: normal;
-  letter-spacing: normal;
-}
-
-body {
-  font-size: 18px;
-  line-height: 1.65;
-  color: #1a222b;
-}
-
-h1 {
-  font-size: clamp(1.85rem, 3.6vw, 2.6rem);
-  font-weight: 700;
-  line-height: 1.25;
-  color: #132220;
-}
-
-.bloc-citation {
-  background-color: #e8f3ef;
-  border-left: 5px solid #1d5c4b;
-  border-radius: 0 8px 8px 0;
-  padding: 24px 28px;
-  margin: 24px auto;
-  max-width: 780px;
-}
-
-.bloc-citation p {
-  font-size: 1.25rem;
-  font-weight: 600;
-  color: #1a222b;
-  line-height: 1.55;
-  margin: 0;
-}
-
-.bloc-citation cite {
-  display: block;
-  margin-top: 8px;
-  font-size: 0.95rem;
-  font-style: normal;
-  color: #4a5565;
-}
-
-footer .logo-medim {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 12px;
-  margin-bottom: 14px;
-  text-decoration: none;
-  font-weight: 700;
-  font-size: 1.2rem;
-  color: inherit;
-}
-
-footer .logo-medim img {
-  height: 64px;
-  width: auto;
-  max-width: 180px;
-  object-fit: contain;
-  display: block;
-}
-
-@media (max-width: 600px) {
-  footer .logo-medim img {
-    height: 48px;
-    max-width: 140px;
-  }
-}
-footer .foot-links::after {
-  content: "";
-  flex-basis: 100%;
-  order: 1;
-}
-
-footer .foot-links a.lien-whatsapp {
-  order: 2;
-}
-footer .foot-links a.lien-whatsapp svg {
-  flex-shrink: 0;
-  display: block;
-}
-
-.quote-section p,
-.quote-section blockquote,
-.quote-section cite,
-.quote-section span {
-  color: #fff8e1;
-}
-
-footer p,
-footer .fname,
-footer .copy {
-  color: #f5ecd7;
-}
-/* Laisse chaque section et carte garder la couleur prévue par le thème */
-section p,
-section li {
-  color: inherit;
-}
-
-/* Cible automatiquement la dernière section avant le footer (carte verte Donner Aux Suivants pour la Paix) */
 main section:last-of-type p,
 main section:last-of-type blockquote,
 main section:last-of-type cite,
@@ -192,60 +35,11 @@ main section:last-of-type div {
   color: #fff8e1;
 }
 
-/* Garde le texte foncé lisible dans les boutons dorés de cette carte */
 main section:last-of-type a,
 main section:last-of-type button {
   color: #1f1a10;
 }
 
-/* Garde le pied de page clair sur fond brun */
-footer p,
-footer .fname,
-footer .copy {
-  color: #f5ecd7;
-}
-#google_translate_element {
-  display: inline-block !important;
-  visibility: visible !important;
-  opacity: 1 !important;
-  position: relative;
-  z-index: 9999;
-}
-
-.goog-te-gadget {
-  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif !important;
-  font-size: 0 !important;
-  color: transparent !important;
-}
-
-.goog-te-gadget-simple {
-  background-color: #2b1d12 !important;
-  border: 1.5px solid #e6c15a !important;
-  border-radius: 999px !important;
-  padding: 5px 12px !important;
-  font-size: 15px !important;
-  line-height: 1.3 !important;
-}
-
-.goog-te-gadget-simple span,
-.goog-te-gadget-simple a {
-  color: #fff8e1 !important;
-  text-decoration: none !important;
-}
-
-.goog-te-gadget-icon {
-  display: none !important;
-}
-.goog-te-gadget .goog-te-combo {
-  font-size: 15px !important;
-  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif !important;
-  padding: 6px 12px !important;
-  border-radius: 999px !important;
-  border: 1.5px solid #e6c15a !important;
-  background-color: #2b1d12 !important;
-  color: #fff8e1 !important;
-  cursor: pointer;
-}
 .duo-paroisse {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
@@ -275,3 +69,88 @@ footer .copy {
   color: #fff8e1;
 }
 
+footer p,
+footer .fname,
+footer .copy {
+  color: #f5ecd7;
+}
+
+footer .logo-medim {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 14px;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 1.2rem;
+  color: inherit;
+}
+
+footer .logo-medim img {
+  height: 64px;
+  width: auto;
+  max-width: 180px;
+  object-fit: contain;
+  display: block;
+}
+
+footer .foot-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 10px 16px;
+  margin: 18px auto;
+}
+
+footer .foot-links::after {
+  content: "";
+  flex-basis: 100%;
+  order: 1;
+}
+
+footer .foot-links a {
+  color: #f3d27a;
+  white-space: nowrap;
+}
+
+footer .foot-links a.lien-whatsapp {
+  order: 2;
+  flex: 0 0 auto;
+  width: fit-content;
+  margin: 8px auto 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 8px 18px;
+  border: 1.5px solid #e6c15a;
+  border-radius: 999px;
+  background-color: rgba(230, 193, 90, 0.14);
+  color: #fff8e1;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+footer .foot-links a.lien-whatsapp svg {
+  flex-shrink: 0;
+  display: block;
+}
+
+.gt-cache {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+@media (max-width: 600px) {
+  footer .logo-medim img {
+    height: 48px;
+    max-width: 140px;
+  }
+}
