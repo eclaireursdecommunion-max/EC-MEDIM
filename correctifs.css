@@ -256,3 +256,33 @@ footer .foot-links a.lien-whatsapp {
     flex-shrink: 0 !important;
   }
 }
+footer img[src*="logo-medim"] {
+  width: 76px !important;
+  height: 76px !important;
+  max-width: 76px !important;
+  object-fit: contain !important;
+  background-color: #ffffff !important;
+  border-radius: 50% !important;
+  padding: 5px !important;
+  border: 2px solid #e6c15a !important;
+  display: block !important;
+  margin: 0 auto 8px !important;
+}
+
+main section:last-of-type {
+  padding: 18px 16px !important;
+  border-radius: 14px !important;
+}
+
+main section:last-of-type h2,
+main section:last-of-type p,
+main section:last-of-type blockquote,
+main section:last-of-type cite,
+main section:last-of-type span {
+  color: #fff8e1 !important;
+}
+
+main section:last-of-type a,
+main section:last-of-type button {
+  color: #1f1a10 !important;
+}
