@@ -6,6 +6,7 @@
     <title>Charte Universelle — Éclaireurs de Communion (MEDIM)</title>
     <link rel="icon" type="image/png" href="logo-medim.png">
     <link rel="stylesheet" href="style.css">
+   <link rel="stylesheet" href="/correctifs.css">
     <style>
         :root {
             --marron-fonce: #3b2412;
@@ -115,17 +116,7 @@
             </main>
 
             <div id="footer-commun"></div>
-<script>
-  fetch('/footer.html')
-    .then(reponse => {
-      if (!reponse.ok) throw new Error('Footer introuvable');
-      return reponse.text();
-    })
-    .then(html => {
-      document.getElementById('footer-commun').innerHTML = html;
-    })
-    .catch(() => {});
-</script>
+<script src="/commun.js" defer></script>
 
         </div>
     </div>
